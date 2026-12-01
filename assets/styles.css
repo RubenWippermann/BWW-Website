@@ -2117,3 +2117,6 @@ html:root:root:root body :is(h1,h2,h3){hyphens:manual!important;-webkit-hyphens:
   .course-carousel .course-card .inhouse-link{font-size:.8rem}
 }
 .eco-highlight::before,.eco-highlight::after{display:none!important;content:none!important}
+
+/* WA-049 (Web-Totalprüfung 01.12.): Etikett-/Hinweistexte nicht unter 14 px */
+.eyebrow,.trust-badge{font-size:.875rem}
