@@ -54,7 +54,7 @@ BWW eignet sich für Unternehmen, Schulen, Kindertagesstätten, Verwaltungen, Ve
 - [Inhouse-Kurse](https://www.multiplikatorenstelle.de/inhouse-kurse/): Schulungen vor Ort anfragen (Orte nach Absprache)
 - [Standorte](https://www.multiplikatorenstelle.de/standorte/): Inhouse-Kurse in Städten (Orte nach Absprache)
 - [Offene Kurse Worbis](https://www.multiplikatorenstelle.de/kurse/offene-kurse-worbis/): offene Kurse am Standort
-- [BG/UK-Abrechnung](https://www.multiplikatorenstelle.de/abrechnung/): Abrechnung mit dem Unfallversicherungsträger (Kostenübernahme je nach Träger, nicht garantiert)
+- [Kosten und Nachweise](https://www.multiplikatorenstelle.de/abrechnung/): Abrechnung mit dem Unfallversicherungsträger (Kostenübernahme je nach Träger, nicht garantiert)
 - [Dozent werden](https://www.multiplikatorenstelle.de/dozent-werden/): Bewerbung als Trainer:in
 - [Wissensdatenbank](https://www.multiplikatorenstelle.de/wissen/): Fachartikel zu Recht, Organisation und Erster Hilfe
 - [Unternehmensprofil](https://www.multiplikatorenstelle.de/unternehmensprofil/): Fakten zu BWW – Ermächtigung (Kennziffer 8.2122), Kursangebot mit Preisen, Standorte, Zielgruppen (auch als PDF)
@@ -77,7 +77,7 @@ BWW eignet sich für Unternehmen, Schulen, Kindertagesstätten, Verwaltungen, Ve
 - [Betriebssanitäter werden: Ablauf und Voraussetzungen](https://www.multiplikatorenstelle.de/wissen/betriebssanitaeter-werden-ablauf-voraussetzungen/)
 - [Wie viele Brandschutzhelfer sind vorgeschrieben?](https://www.multiplikatorenstelle.de/wissen/brandschutzhelfer-anzahl/)
 - [Erste-Hilfe-Fortbildung: Intervalle und Fristen](https://www.multiplikatorenstelle.de/wissen/erste-hilfe-fortbildung-intervalle/)
-- [Kostenübernahme für Erste-Hilfe-Kurse über BG/UK](https://www.multiplikatorenstelle.de/wissen/kostenuebernahme-erste-hilfe/)
+- [Kostenübernahme für Erste-Hilfe-Kurse](https://www.multiplikatorenstelle.de/wissen/kostenuebernahme-erste-hilfe/)
 - [Erste-Hilfe-Kurs mit der BG abrechnen: Schritt für Schritt](https://www.multiplikatorenstelle.de/wissen/erste-hilfe-kurs-bg-abrechnen/)
 - [Erste-Hilfe-Aushang: Pflicht, Inhalt und wo er hängt](https://www.multiplikatorenstelle.de/wissen/erste-hilfe-aushang/)
 - [Erste-Hilfe-Beauftragter: Rolle, Pflicht und Verantwortung im Betrieb](https://www.multiplikatorenstelle.de/wissen/erste-hilfe-beauftragter/)
@@ -251,7 +251,7 @@ BWW eignet sich für Unternehmen, Schulen, Kindertagesstätten, Verwaltungen, Ve
 - [Welche Berufsgenossenschaft ist für meine Branche zuständig?](https://www.multiplikatorenstelle.de/wissen/zustaendige-berufsgenossenschaft-finden/)
 ## Preise (offene Kurse, je Teilnehmer:in)
 
-Diese Preise gelten für offene Kurse; Inhouse-Kurse (im Betrieb vor Ort, Orte nach Absprache) werden nach Teilnehmerzahl und Aufwand individuell kalkuliert. Betriebliche Formate sind über BG/UK abrechenbar.
+Diese Preise gelten für offene Kurse; Inhouse-Kurse (im Betrieb vor Ort, Orte nach Absprache) werden nach Teilnehmerzahl und Aufwand individuell kalkuliert. Betriebliche Formate sind.
 
 - Erste-Hilfe-Ausbildung (9 UE): 30 €
 - Erste-Hilfe-Fortbildung, Erste Hilfe am Kind, Erste Hilfe für Bildungs- und Betreuungseinrichtungen, Brandschutzhelfer, Notfalltraining: je 50 €
