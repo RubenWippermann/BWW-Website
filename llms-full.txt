@@ -3,9 +3,9 @@
 > Zusammenstellung der Kernseiten von www.multiplikatorenstelle.de aus deren Seitentext: Titel, Beschreibung, Hauptüberschrift und die sichtbaren häufigen Fragen mit Antworten. Termine und Preise ändern sich täglich und stehen live in der Terminliste unter https://www.multiplikatorenstelle.de/kurse/ ; Kurzfassung: https://www.multiplikatorenstelle.de/llms.txt
 
 Stand: 22.11.2026
+Kurse an diesem Ort rechnen wir bis auf Weiteres nicht mit Unfallversicherungsträgern ab.
 
 
-## Erste Hilfe & Brandschutz inhouse · Kennziffer 8.2122 | BWW
 URL: https://www.multiplikatorenstelle.de/
 BWW schult Unternehmen, Schulen, Kitas und Vereine in Erster Hilfe, Brandschutz, AED und Notfallmedizin – als Inhouse-Kurs oder offener Kurs.
 Hauptüberschrift: Leben retten – leicht gemacht.
@@ -13,8 +13,6 @@ Hauptüberschrift: Leben retten – leicht gemacht.
   Antwort: Unsere Inhouse-Kurse führen wir direkt bei euch vor Ort durch (Orte nach Absprache) – im Betrieb, in der Schule, Kita, Verwaltung oder im Verein.
 - Frage: Ab wie vielen Teilnehmenden lohnt sich ein Inhouse-Kurs?
   Antwort: Das stimmen wir individuell mit euch ab. Meist rechnet sich ein Inhouse-Kurs schon für kleinere Teams, weil ihr Anfahrt und Ausfallzeiten spart. Fragt einfach unverbindlich an.
-- Frage: Können wir den Kurs über die Berufsgenossenschaft (BG/UK) abrechnen?
-  Antwort: Viele betriebliche Erste-Hilfe-Lehrgänge lassen sich über die Unfallversicherungsträger abrechnen. Verfahren und Nachweise erklären wir euch – Details findet ihr auf unserer Seite zur BG/UK-Abrechnung .
 - Frage: Ist der Erste-Hilfe-Kurs für den Führerschein geeignet?
   Antwort: Ja. Unsere Erste-Hilfe-Ausbildung (9 UE) ist für die Führerscheinzulassung geeignet und zugleich als betrieblicher Erste-Hilfe-Kurs anerkannt.
 - Frage: Bringt ihr das Material mit?
@@ -29,37 +27,27 @@ URL: https://www.multiplikatorenstelle.de/inhouse-kurse/
 BWW bietet Inhouse-Kurse in Erster Hilfe, Brandschutz, Evakuierung, AED und Notfallmedizin für Unternehmen, Schulen, Kitas und Vereine.
 Hauptüberschrift: Wir kommen zu euch — mit Kursen, die zu eurem Alltag passen.
 
-## BG/UK-Abrechnung für Erste-Hilfe-Kurse | BWW
 URL: https://www.multiplikatorenstelle.de/abrechnung/
-Erklärung zur Kostenübernahme von Erste-Hilfe-Kursen über Berufsgenossenschaften und Unfallkassen mit Ablauf, Nachweisen und Kursbuchung.
 Hauptüberschrift: Kostenübernahme für Erste-Hilfe-Kurse verständlich erklärt.
 
 ## BWW – Unternehmensprofil & Faktenblatt
 URL: https://www.multiplikatorenstelle.de/unternehmensprofil/
-BWW-Unternehmensprofil: von der Unfallversicherung ermächtigte Ausbildungsstelle für Erste Hilfe (Kennziffer 8.2122), Inhouse-Kurse bei Ihnen vor Ort (Orte nach Absprache) für Erste Hilfe, Brandschutz und Betriebssanitäter.
 Hauptüberschrift: BWW UG (haftungsbeschränkt) – Bildungswerk für Wiederbelebung und Erste Hilfe: Unternehmensprofil der BWW UG (haftungsbeschränkt)
 
 ## Erste Hilfe für Schulen: Lehrkräfte & Schulsanitäter | BWW
 URL: https://www.multiplikatorenstelle.de/fuer-schulen/
-Lehrkräfte-Ausbildung, Schulsanitätsdienst und Erste Hilfe für Bildungseinrichtungen – für Schulen läuft die Abrechnung über die Unfallkasse, nicht die BG.
 Hauptüberschrift: Erste Hilfe für Lehrkräfte, Schulsanitätsdienst und Kollegium.
 - Frage: Wer übernimmt bei Schulen die Kosten?
-  Antwort: Bei Schulen läuft die Abrechnung in der Regel über die zuständige Unfallkasse, nicht über eine Berufsgenossenschaft – Details und die passende Unfallkasse je Bundesland stehen auf unserer Abrechnungsseite .
 - Frage: Welche Kurse eignen sich für Schulen?
   Antwort: Für Lehrkräfte die Lehrkräfte-Ausbildung LK1/LK2, für Schülerinnen und Schüler der Schulsanitätsdienst AG, und für das Kollegium allgemein Erste Hilfe in Bildungs- und Betreuungseinrichtungen.
-- Frage: Ist BWW eine ermächtigte Stelle?
-  Antwort: Ja. Für die Erste-Hilfe-Aus- und Fortbildung im Betrieb ist BWW von der Unfallversicherung ermächtigte Ausbildungsstelle für Erste Hilfe (Kennziffer 8.2122, seit 28.10.2025). Geeignete Stelle ist BWW Stelle zur Aus- und Fortbildung von Lehrkräften der Ersten Hilfe (seit 28.10.2025, Kennziffer 8.2122). Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026. Die Kennziffer könnt ihr bei eurem Unfallversicherungsträger nachprüfen.
+  Antwort: Ja. Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026.
 
-## Erste Hilfe für Behörden: Abrechnung per Unfallkasse | BWW
 URL: https://www.multiplikatorenstelle.de/fuer-behoerden/
-Erste-Hilfe-Ausbildung, Betriebssanitäter und Brandschutzhelfer für Behörden und den öffentlichen Dienst – Abrechnung über die Unfallkasse, nicht die BG.
 Hauptüberschrift: Erste Hilfe für Ämter, Verwaltung und den öffentlichen Dienst.
 - Frage: Wer übernimmt bei Behörden die Kosten?
-  Antwort: Bei Behörden und dem öffentlichen Dienst läuft die Abrechnung in der Regel über die zuständige Unfallkasse, nicht über eine Berufsgenossenschaft – Details und die passende Unfallkasse je Bundesland stehen auf unserer Abrechnungsseite .
 - Frage: Gilt das auch für Finanzämter und andere Ämter?
-  Antwort: Ja. Finanzämter, Kommunalverwaltungen und andere Ämter sind Teil des öffentlichen Dienstes und rechnen wie andere Behörden über die zuständige Unfallkasse ab.
-- Frage: Ist BWW eine ermächtigte Stelle?
-  Antwort: Ja. Für die Erste-Hilfe-Aus- und Fortbildung im Betrieb ist BWW von der Unfallversicherung ermächtigte Ausbildungsstelle für Erste Hilfe (Kennziffer 8.2122, seit 28.10.2025). Geeignete Stelle ist BWW Stelle zur Aus- und Fortbildung von Lehrkräften der Ersten Hilfe (seit 28.10.2025, Kennziffer 8.2122). Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026. Die Kennziffer könnt ihr bei eurem Unfallversicherungsträger nachprüfen.
+  Antwort: Ja.
+  Antwort: Ja. Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026.
 
 ## Lehrkräfte & Lehrbeauftragte Erste Hilfe | BWW
 URL: https://www.multiplikatorenstelle.de/fuer-ausbilder/
@@ -69,8 +57,7 @@ Hauptüberschrift: Lehrkräfte und Lehrbeauftragte Erste Hilfe: alle Stufen im �
   Antwort: Über die Lehrkräfte-Ausbildung: Themenbereich I (LK1, 24 UE) und Themenbereich II (LK2, 32 UE). Danach hältst du die Lehrbefähigung durch regelmäßige Fortbildung aufrecht.
 - Frage: Welche Voraussetzungen brauche ich für LK1?
   Antwort: In der Regel eine gültige Erste-Hilfe-Ausbildung sowie eine notfallmedizinische Qualifikation. Die genauen Zugangsvoraussetzungen stimmen wir vor der Anmeldung mit dir ab.
-- Frage: Ist BWW eine ermächtigte Stelle?
-  Antwort: Ja. Für die Erste-Hilfe-Aus- und Fortbildung im Betrieb ist BWW von der Unfallversicherung ermächtigte Ausbildungsstelle für Erste Hilfe (Kennziffer 8.2122, seit 28.10.2025). Geeignete Stelle ist BWW Stelle zur Aus- und Fortbildung von Lehrkräften der Ersten Hilfe (seit 28.10.2025, Kennziffer 8.2122). Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026. Die Kennziffer kannst du bei deinem Unfallversicherungsträger nachprüfen.
+  Antwort: Ja. Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026.
 - Frage: Wie steht es um die Anerkennung des Kurses für Lehrbeauftragte?
   Antwort: Anerkennungsstatus: Auskunft vor Buchung auf Anfrage.
 
@@ -94,9 +81,8 @@ Hauptüberschrift: Erste Hilfe für Kitas, Tagespflege und alle, die Kinder betr
 - Frage: Für wen ist der Kurs in Bildungs- und Betreuungseinrichtungen gedacht?
   Antwort: Für Erzieher:innen, Lehrkräfte, Tagespflegepersonen und Betreuungspersonal – überall dort, wo Kinder betreut werden. Der Schwerpunkt liegt auf Notfällen im Umgang mit Kindern.
 - Frage: Zählt der Kurs als Erste-Hilfe-Nachweis für Beschäftigte?
-  Antwort: Ja. Als Schulung in Erster Hilfe für Bildungs- und Betreuungseinrichtungen ist er der maßgebliche Nachweis für Beschäftigte in diesem Bereich; BWW führt ihn als ermächtigte Stelle (Kennziffer 8.2122) durch.
+  Antwort: Ja.
 - Frage: Wer trägt die Kosten?
-  Antwort: Die Aus- und Fortbildung von Beschäftigten ist über die zuständige Berufsgenossenschaft oder Unfallkasse abrechenbar, wenn sie bei einer ermächtigten Stelle absolviert wird; die Entscheidung trifft der Träger; eine Übernahme ist nicht garantiert.
 - Frage: Gibt es einen Kurs für Eltern und Betreuungspersonen?
   Antwort: Ja, den Erste-Hilfe-Kurs Baby & Kind (4 UE). Im Mittelpunkt stehen Notfälle bei Säuglingen und Kindern – von Verschlucken über Fieberkrampf bis zur Wiederbelebung.
 
@@ -139,8 +125,7 @@ Hauptüberschrift: Betriebssanitäter Aufbaukurs
   Antwort: Der Aufbaulehrgang umfasst 32 Unterrichtseinheiten nach DGUV Grundsatz 304-002 zzgl. Prüfung (in der Regel 8 Unterrichtseinheiten) und baut auf dem Grundlehrgang auf.
 - Frage: Worauf baut der Aufbaukurs auf?
   Antwort: Auf dem Betriebssanitäter-Grundkurs. Er vertieft und trainiert die berufsbezogenen Inhalte und schließt die Ausbildung zur Betriebssanitäterin oder zum Betriebssanitäter ab.
-- Frage: Ist BWW eine ermächtigte Stelle?
-  Antwort: Ja. Für die Erste-Hilfe-Aus- und Fortbildung im Betrieb ist BWW von der Unfallversicherung ermächtigte Ausbildungsstelle für Erste Hilfe (Kennziffer 8.2122, seit 28.10.2025). Geeignete Stelle ist BWW Stelle zur Aus- und Fortbildung von Lehrkräften der Ersten Hilfe (seit 28.10.2025, Kennziffer 8.2122). Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026. Die Kennziffer könnt ihr bei eurem Unfallversicherungsträger nachprüfen.
+  Antwort: Ja. Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026.
 - Frage: Wie läuft ein Inhouse-Kurs ab?
   Antwort: Wir kommen direkt zu euch (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Ihr stellt einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
 - Frage: Kann ich den Kurs online machen?
@@ -152,8 +137,7 @@ Betriebssanitäter-Fortbildung (16 UE): Auffrischung und Fallbesprechung – in 
 Hauptüberschrift: Betriebssanitäter Fortbildung
 - Frage: Wie oft müssen sich Betriebssanitäter fortbilden?
   Antwort: Betriebssanitäterinnen und Betriebssanitäter halten ihre Qualifikation durch regelmäßige Fortbildung aufrecht – in der Regel innerhalb von drei Jahren. Die Fortbildung umfasst 16 Unterrichtseinheiten.
-- Frage: Ist BWW eine ermächtigte Stelle?
-  Antwort: Ja. Für die Erste-Hilfe-Aus- und Fortbildung im Betrieb ist BWW von der Unfallversicherung ermächtigte Ausbildungsstelle für Erste Hilfe (Kennziffer 8.2122, seit 28.10.2025). Geeignete Stelle ist BWW Stelle zur Aus- und Fortbildung von Lehrkräften der Ersten Hilfe (seit 28.10.2025, Kennziffer 8.2122). Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026. Die Kennziffer könnt ihr bei eurem Unfallversicherungsträger nachprüfen.
+  Antwort: Ja. Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026.
 - Frage: Wie läuft ein Inhouse-Kurs ab?
   Antwort: Wir kommen direkt zu euch (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Ihr stellt einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
 - Frage: Kann ich den Kurs online machen?
@@ -169,8 +153,7 @@ Hauptüberschrift: Betriebssanitäter Grundkurs
   Antwort: Nach DGUV Vorschrift 1 § 27 sind Betriebssanitäter erforderlich, wenn mehr als 1.500 Versicherte anwesend sind, bei mehr als 250 bis 1.500 abhängig von Art, Schwere und Zahl der Unfälle, und auf Baustellen ab mehr als 100 gleichzeitig Beschäftigten.
 - Frage: Was ist die Voraussetzung für die Ausbildung?
   Antwort: Ein gültiger Erste-Hilfe-Nachweis. Der Grundkurs vermittelt die erweiterte Versorgung; darauf baut der Aufbaukurs auf.
-- Frage: Ist BWW eine ermächtigte Stelle?
-  Antwort: Ja. Für die Erste-Hilfe-Aus- und Fortbildung im Betrieb ist BWW von der Unfallversicherung ermächtigte Ausbildungsstelle für Erste Hilfe (Kennziffer 8.2122, seit 28.10.2025). Geeignete Stelle ist BWW Stelle zur Aus- und Fortbildung von Lehrkräften der Ersten Hilfe (seit 28.10.2025, Kennziffer 8.2122). Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026. Die Kennziffer könnt ihr bei eurem Unfallversicherungsträger nachprüfen.
+  Antwort: Ja. Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026.
 - Frage: Wie läuft ein Inhouse-Kurs ab?
   Antwort: Wir kommen direkt zu euch (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Ihr stellt einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
 - Frage: Kann ich den Kurs online machen?
@@ -193,14 +176,13 @@ Hauptüberschrift: Brandschutzhelfer
 
 ## Betriebliche Ersthelfer ausbilden: Inhouse-Kurse bei Ihnen vor Ort (Orte nach Absprache) | BWW
 URL: https://www.multiplikatorenstelle.de/kurse/erste-hilfe-ausbildung/
-Ersthelfer-Ausbildung im Betrieb, 9 UE, ermächtigt (8.2122). Wir kommen zu euch (Orte nach Absprache). Jetzt Inhouse-Angebot anfragen.
+Wir kommen zu euch (Orte nach Absprache). Jetzt Inhouse-Angebot anfragen.
 Hauptüberschrift: Betriebliche Ersthelfer ausbilden – Inhouse-Kurs bei euch vor Ort
 - Frage: Weitere Kurse hinzufügen (Erste-Hilfe-Ausbildung ist vorausgewählt) Kursart(en) * (mindestens eine auswählen) Erste-Hilfe-Ausbildung Erste-Hilfe-Fortbildung Erste Hilfe am Kind (Baby/Kleinkind) Erste-Hilfe-Schulung in Bildungs- und Betreuungseinrichtungen Reanimation & AED-Training AED-Einweisung Brandschutzhelfer Evakuierungshelfer Betriebssanitäter Grundausbildung Betriebssanitäter Aufbaulehrgang Betriebssanitäter Fortbildung Notfalltraining (Gesundheitswesen) Schulsanitäter-Ausbildung Sanitätshelfer-Ausbildung Lehrkräfte-Ausbildung (Themenbereich I & II) Lehrkräfte-Fortbildung Sonstiges / Beratung Nachricht Abweichende Rechnungsadresse angeben (optional) Rechnungsadresse Bitte frei lassen Ja, schickt mir gelegentlich Kurs-Infos & Neuigkeiten per E-Mail (jederzeit abbestellbar). Ich habe die Datenschutzerklärung gelesen und stimme der Verarbeitung meiner Daten zur Bearbeitung der Anfrage zu. Anfrage senden Wir melden uns i. d. R. innerhalb eines Werktags. Am Telefon hilft auch Bella, unsere KI-Assistentin. Häufige Fragen Häufige Fragen zur Ersthelfer-Ausbildung im Betrieb Wie viele Ersthelfer braucht ein Betrieb?
   Antwort: Nach § 26 DGUV Vorschrift 1 ist bei 2 bis zu 20 anwesenden Versicherten 1 Ersthelfer nötig. Bei mehr als 20 anwesenden Versicherten sind es 5 % in Verwaltungs- und Handelsbetrieben und 10 % in sonstigen Betrieben. Quelle: DGUV, Betriebliche Ersthelfer.
 - Frage: Wie lange dauert die Erste-Hilfe-Ausbildung?
   Antwort: Die Erste-Hilfe-Ausbildung umfasst 9 Unterrichtseinheiten à 45 Minuten und findet in der Regel an einem Tag statt.
 - Frage: Wer trägt die Kosten für betriebliche Ersthelfende?
-  Antwort: Die Aus- und Fortbildung betrieblicher Ersthelfender ist über die zuständige Berufsgenossenschaft oder Unfallkasse abrechenbar; die Entscheidung trifft der Träger; eine Übernahme ist nicht garantiert. Voraussetzung ist eine ermächtigte Stelle – BWW ist unter der Kennziffer 8.2122 ermächtigt, die ihr bei eurem Unfallversicherungsträger nachprüfen könnt.
 - Frage: Wie oft muss die Erste-Hilfe-Ausbildung aufgefrischt werden?
   Antwort: Die Auffrischung erfolgt in der Regel alle zwei Jahre in Form einer Fortbildung mit 9 Unterrichtseinheiten. Danach gilt der Nachweis wieder für zwei Jahre.
 - Frage: Wie viele Personen können an einem Kurs teilnehmen?
@@ -227,16 +209,14 @@ Hauptüberschrift: Erste-Hilfe-Kurs Baby & Kind
 
 ## Erste-Hilfe-Schulung für Kita & Schule (EHB) | BWW
 URL: https://www.multiplikatorenstelle.de/kurse/erste-hilfe-bildungseinrichtungen/
-Erste Hilfe für Kitas & Schulen (9 UE), über BG/UK abrechenbar: Kindernotfälle in Präsenz, Bescheinigung digital direkt nach dem Kurs. Inhouse.
+Inhouse.
 Hauptüberschrift: Erste-Hilfe-Schulung für Kita & Schule (Bildungs- und Betreuungseinrichtungen)
 - Frage: Für wen ist dieser Kurs gedacht?
   Antwort: Für Erzieher:innen, Lehrkräfte, Tagespflegepersonen und Betreuungspersonal – überall dort, wo Kinder betreut werden. Der Schwerpunkt liegt auf Notfällen im Umgang mit Kindern.
 - Frage: Zählt der Kurs als betrieblicher Erste-Hilfe-Nachweis?
-  Antwort: Ja. Als Schulung in Erster Hilfe für Bildungs- und Betreuungseinrichtungen ist er der maßgebliche Nachweis für Beschäftigte in diesem Bereich; BWW führt ihn als ermächtigte Stelle (Kennziffer 8.2122) durch.
+  Antwort: Ja.
 - Frage: Wer trägt die Kosten?
-  Antwort: Die Aus- und Fortbildung von Beschäftigten ist über die zuständige Berufsgenossenschaft oder Unfallkasse abrechenbar, wenn sie bei einer ermächtigten Stelle absolviert wird; die Entscheidung trifft der Träger; eine Übernahme ist nicht garantiert.
-- Frage: Ist BWW eine ermächtigte Stelle?
-  Antwort: Ja. Für die Erste-Hilfe-Aus- und Fortbildung im Betrieb ist BWW von der Unfallversicherung ermächtigte Ausbildungsstelle für Erste Hilfe (Kennziffer 8.2122, seit 28.10.2025). Geeignete Stelle ist BWW Stelle zur Aus- und Fortbildung von Lehrkräften der Ersten Hilfe (seit 28.10.2025, Kennziffer 8.2122). Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026. Die Kennziffer könnt ihr bei eurem Unfallversicherungsträger nachprüfen.
+  Antwort: Ja. Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026.
 - Frage: Wie läuft ein Inhouse-Kurs ab?
   Antwort: Wir kommen direkt zu euch (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Ihr stellt einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
 - Frage: Kann ich den Kurs online machen?
@@ -251,9 +231,7 @@ Hauptüberschrift: Erste-Hilfe-Fortbildung
 - Frage: Was passiert, wenn die zwei Jahre überschritten sind?
   Antwort: Ist der Nachweis deutlich abgelaufen, verlangt die zuständige Stelle in der Regel eine erneute Erste-Hilfe-Ausbildung statt der Fortbildung. Plant die Auffrischung deshalb rechtzeitig vor Fristablauf.
 - Frage: Wer trägt die Kosten?
-  Antwort: Die Aus- und Fortbildung betrieblicher Ersthelfender ist über die zuständige Berufsgenossenschaft oder Unfallkasse abrechenbar – Voraussetzung ist eine ermächtigte Stelle wie BWW (Kennziffer 8.2122); die Entscheidung trifft der Träger; eine Übernahme ist nicht garantiert.
-- Frage: Ist BWW eine ermächtigte Stelle?
-  Antwort: Ja. Für die Erste-Hilfe-Aus- und Fortbildung im Betrieb ist BWW von der Unfallversicherung ermächtigte Ausbildungsstelle für Erste Hilfe (Kennziffer 8.2122, seit 28.10.2025). Geeignete Stelle ist BWW Stelle zur Aus- und Fortbildung von Lehrkräften der Ersten Hilfe (seit 28.10.2025, Kennziffer 8.2122). Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026. Die Kennziffer könnt ihr bei eurem Unfallversicherungsträger nachprüfen.
+  Antwort: Ja. Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026.
 - Frage: Wie läuft ein Inhouse-Kurs ab?
   Antwort: Wir kommen direkt zu euch (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Ihr stellt einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
 - Frage: Kann ich den Kurs online machen?
@@ -302,8 +280,7 @@ Hauptüberschrift: Lehrkräfte-Ausbildung LK1
   Antwort: Für angehende Erste-Hilfe-Ausbilderinnen und -Ausbilder, die künftig selbst Erste-Hilfe-Kurse durchführen möchten.
 - Frage: Welche Voraussetzungen brauche ich?
   Antwort: In der Regel eine gültige Erste-Hilfe-Ausbildung sowie eine notfallmedizinische Qualifikation; die genauen Zugangsvoraussetzungen stimmen wir vor der Anmeldung mit euch ab. BWW bildet auch Lehrkräfte aus.
-- Frage: Ist BWW eine ermächtigte Stelle?
-  Antwort: Ja. Für die Erste-Hilfe-Aus- und Fortbildung im Betrieb ist BWW von der Unfallversicherung ermächtigte Ausbildungsstelle für Erste Hilfe (Kennziffer 8.2122, seit 28.10.2025). Geeignete Stelle ist BWW Stelle zur Aus- und Fortbildung von Lehrkräften der Ersten Hilfe (seit 28.10.2025, Kennziffer 8.2122). Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026. Die Kennziffer könnt ihr bei eurem Unfallversicherungsträger nachprüfen.
+  Antwort: Ja. Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026.
 - Frage: Wie läuft ein Inhouse-Kurs ab?
   Antwort: Wir kommen direkt zu euch (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Ihr stellt einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
 - Frage: Kann ich den Kurs online machen?
@@ -315,8 +292,7 @@ Erste-Hilfe-Lehrkräfte-Ausbildung, Themenbereich II (32 UE): vertiefte Didaktik
 Hauptüberschrift: Lehrkräfte-Ausbildung LK2
 - Frage: Worauf baut die Ausbildung LK2 auf?
   Antwort: Sie richtet sich an Lehrkräfte mit abgeschlossenem Themenbereich I bzw. angehende Ausbilderinnen und Ausbilder und vertieft die didaktisch-methodischen und fachlichen Inhalte der Erste-Hilfe-Ausbildung.
-- Frage: Ist BWW eine ermächtigte Stelle?
-  Antwort: Ja. Für die Erste-Hilfe-Aus- und Fortbildung im Betrieb ist BWW von der Unfallversicherung ermächtigte Ausbildungsstelle für Erste Hilfe (Kennziffer 8.2122, seit 28.10.2025). Geeignete Stelle ist BWW Stelle zur Aus- und Fortbildung von Lehrkräften der Ersten Hilfe (seit 28.10.2025, Kennziffer 8.2122). Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026. Die Kennziffer könnt ihr bei eurem Unfallversicherungsträger nachprüfen.
+  Antwort: Ja. Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026.
 - Frage: Wie läuft ein Inhouse-Kurs ab?
   Antwort: Wir kommen direkt zu euch (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Ihr stellt einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
 - Frage: Kann ich den Kurs online machen?
@@ -328,8 +304,7 @@ Lehrkräfte-Ausbildung Sanitätsdienst (48 UE): für Schulsanitätsdienst und Sa
 Hauptüberschrift: Lehrkräfte-Ausbildung Sanitätsdienst
 - Frage: An wen richtet sich diese Ausbildung?
   Antwort: An Lehrkräfte und Leiterinnen und Leiter von Sanitätsdiensten, die andere in Sanitäts- und Erste-Hilfe-Themen ausbilden. BWW führt sie durch.
-- Frage: Ist BWW eine ermächtigte Stelle?
-  Antwort: Ja. Für die Erste-Hilfe-Aus- und Fortbildung im Betrieb ist BWW von der Unfallversicherung ermächtigte Ausbildungsstelle für Erste Hilfe (Kennziffer 8.2122, seit 28.10.2025). Geeignete Stelle ist BWW Stelle zur Aus- und Fortbildung von Lehrkräften der Ersten Hilfe (seit 28.10.2025, Kennziffer 8.2122). Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026. Die Kennziffer könnt ihr bei eurem Unfallversicherungsträger nachprüfen.
+  Antwort: Ja. Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026.
 - Frage: Wie läuft ein Inhouse-Kurs ab?
   Antwort: Wir kommen direkt zu euch (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Ihr stellt einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
 - Frage: Kann ich den Kurs online machen?
@@ -343,8 +318,7 @@ Hauptüberschrift: Lehrkräfte-Fortbildung LKF1 / LKF2 / LKF3
   Antwort: Innerhalb der Gültigkeit der Lehrberechtigung, mindestens alle drei Jahre, im Umfang von mindestens 16 Unterrichtseinheiten – davon 8 medizinisch-fachlich und 8 pädagogisch (DGUV Grundsatz 304-003).
 - Frage: Was passiert, wenn die Lehrberechtigung abgelaufen ist?
   Antwort: Dann reichen die 16 Unterrichtseinheiten nicht: Bei abgelaufener Lehrberechtigung ist eine Fortbildung im Umfang von mindestens 32 Unterrichtseinheiten zu absolvieren. Plant die Fortbildung deshalb mit Puffer.
-- Frage: Ist BWW eine ermächtigte Stelle?
-  Antwort: Ja. Für die Erste-Hilfe-Aus- und Fortbildung im Betrieb ist BWW von der Unfallversicherung ermächtigte Ausbildungsstelle für Erste Hilfe (Kennziffer 8.2122, seit 28.10.2025). Geeignete Stelle ist BWW Stelle zur Aus- und Fortbildung von Lehrkräften der Ersten Hilfe (seit 28.10.2025, Kennziffer 8.2122). Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026. Die Kennziffer könnt ihr bei eurem Unfallversicherungsträger nachprüfen.
+  Antwort: Ja. Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026.
 - Frage: Wie läuft ein Inhouse-Kurs ab?
   Antwort: Wir kommen direkt zu euch (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Ihr stellt einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
 - Frage: Kann ich den Kurs online machen?
@@ -363,7 +337,6 @@ Hauptüberschrift: Notfalltraining
 - Frage: Kann ich den Kurs online machen?
   Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei euch oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
 
-## Erste-Hilfe-Kurse in Worbis online buchen · 8.2122 | BWW
 URL: https://www.multiplikatorenstelle.de/kurse/offene-kurse-worbis/
 Offene Erste-Hilfe-Kurse und Einzelplätze in Leinefelde-Worbis online buchen – für Führerschein, Betriebe und private Sicherheit. Alle freien Termine.
 Hauptüberschrift: Einzelplätze einfach online buchen.
@@ -432,4 +405,3 @@ Quelle: öffentliche Terminliste der BWW-Buchung, Stand 31.10.2026. Preise gelte
 - Telefon: +49 5527 7487518 (am Telefon meldet sich Bella, eine KI-Assistentin)
 - E-Mail: info@multiplikatorenstelle.de
 - Inhouse-Anfrage: https://www.multiplikatorenstelle.de/inhouse-kurse/#anfrage
-- Ermächtigung: von der Unfallversicherung ermächtigte Ausbildungsstelle für Erste Hilfe (Aus- und Fortbildung in Erster Hilfe), Kennziffer 8.2122, seit 28.10.2025
