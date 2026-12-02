@@ -2,7 +2,7 @@
 
 > Zusammenstellung der Kernseiten von www.multiplikatorenstelle.de aus deren Seitentext: Titel, Beschreibung, Hauptüberschrift und die sichtbaren häufigen Fragen mit Antworten. Termine und Preise ändern sich täglich und stehen live in der Terminliste unter https://www.multiplikatorenstelle.de/kurse/ ; Kurzfassung: https://www.multiplikatorenstelle.de/llms.txt
 
-Stand: 22.11.2026
+Stand: 02.12.2026
 Kurse an diesem Ort rechnen wir bis auf Weiteres nicht mit Unfallversicherungsträgern ab.
 
 
@@ -61,7 +61,7 @@ Hauptüberschrift: Lehrkräfte und Lehrbeauftragte Erste Hilfe: alle Stufen im �
 - Frage: Wie steht es um die Anerkennung des Kurses für Lehrbeauftragte?
   Antwort: Anerkennungsstatus: Auskunft vor Buchung auf Anfrage.
 
-## Betriebssanitäter werden: alle Stufen & Termine | BWW
+## Betriebssanitäter & Sanitätshelfer Ausbildung | BWW
 URL: https://www.multiplikatorenstelle.de/fuer-sanitaetsdienst/
 Betriebssanitäter-Grundkurs, Aufbau und Fortbildung sowie Sanitätshelfer: alle Stufen im Überblick, Dauer, Voraussetzungen und freie Termine bei BWW.
 Hauptüberschrift: Betriebssanitäter: alle Stufen von der Grundausbildung bis zur Fortbildung.
@@ -99,10 +99,10 @@ Hauptüberschrift: Notfalltraining und Erste Hilfe für Pflegeteams.
 - Frage: Kann ich den Kurs online machen?
   Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei euch oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
 
-## Kurse: Erste Hilfe, Brandschutz, Betriebssanitäter | BWW
+## Brandschutzhelfer, Betriebssanitäter, Erste Hilfe: Kurse | BWW
 URL: https://www.multiplikatorenstelle.de/kurse/
-Alle BWW Kursformate: Erste-Hilfe-Ausbildung, Fortbildung, Baby & Kind, Brandschutzhelfer, Betriebssanitäter, Lehrkräfte und Notfalltraining.
-Hauptüberschrift: Der passende Kurs für Team, Betrieb, Führerschein und Notfallmedizin.
+Erste-Hilfe-Ausbildung und -Fortbildung, Brandschutzhelfer, Betriebssanitäter, Lehrkräfte: alle BWW-Kurse im Überblick, freie Termine direkt buchen.
+Hauptüberschrift: Erste-Hilfe-Kurse und mehr: der passende Kurs für Team, Betrieb, Führerschein und Notfallmedizin.
 
 ## AED-Einweisung für Unternehmen & Teams – inhouse | BWW
 URL: https://www.multiplikatorenstelle.de/kurse/aed-einweisung/
@@ -143,9 +143,9 @@ Hauptüberschrift: Betriebssanitäter Fortbildung
 - Frage: Kann ich den Kurs online machen?
   Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei euch oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
 
-## Betriebssanitäter Grundkurs – inhouse & offen | BWW
+## Betriebssanitäter Ausbildung: Grundkurs 63 UE | BWW
 URL: https://www.multiplikatorenstelle.de/kurse/betriebssanitaeter-grundkurs/
-Betriebssanitäter-Grundkurs (63 UE zzgl. Prüfung, DGUV 304-002) für Betriebe mit Sanitäterpflicht – in Präsenz, Bescheinigung digital danach.
+Betriebssanitäter-Grundkurs (63 UE zzgl. Prüfung) für Betriebe mit Sanitäterpflicht: in Präsenz, inhouse oder offen, Bescheinigung digital danach.
 Hauptüberschrift: Betriebssanitäter Grundkurs
 - Frage: Wie lange dauert der Betriebssanitäter-Grundkurs?
   Antwort: Der Grundlehrgang umfasst 63 Unterrichtseinheiten nach DGUV Grundsatz 304-002, dazu kommt die Prüfung (in der Regel 8 Unterrichtseinheiten).
@@ -159,10 +159,10 @@ Hauptüberschrift: Betriebssanitäter Grundkurs
 - Frage: Kann ich den Kurs online machen?
   Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei euch oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
 
-## Brandschutzhelfer für Betriebe – inhouse (ASR A2.2) | BWW
+## Brandschutzhelfer Ausbildung: 4 UE nach ASR A2.2 | BWW
 URL: https://www.multiplikatorenstelle.de/kurse/brandschutzhelfer/
-Brandschutzhelfer-Ausbildung (4 UE, ASR A2.2): Alarmierung, Fluchtwege, Löschübung – in Präsenz, Bescheinigung digital danach. Inhouse & offen.
-Hauptüberschrift: Brandschutzhelfer
+Brandschutzhelfer-Ausbildung nach ASR A2.2 (4 UE): Alarmierung, Fluchtwege, Löschübung. In Präsenz, inhouse oder offen, Bescheinigung digital danach.
+Hauptüberschrift: Brandschutzhelfer-Ausbildung
 - Frage: Wie viele Brandschutzhelfer braucht ein Betrieb?
   Antwort: Nach der ASR A2.2 sind bei normaler Brandgefährdung in der Regel 5 % der Beschäftigten als Brandschutzhelfer ausreichend – nicht als Mindestpflicht, ab der nach oben zu rechnen wäre. Maßgeblich ist die Gefährdungsbeurteilung; bei erhöhter Gefährdung können mehr nötig sein.
 - Frage: Was lernen die Teilnehmenden?
@@ -351,9 +351,9 @@ Hauptüberschrift: Einzelplätze einfach online buchen.
 - Frage: Was gilt, wenn die letzte Fortbildung länger als zwei Jahre zurückliegt?
   Antwort: Die Vorschrift lässt hier nach Angabe der DGUV einen gewissen Handlungsspielraum. Liegen Ausbildung oder letzte Fortbildung länger als zwei Jahre zurück, kann die Person zunächst weiter als Ersthelfende eingesetzt werden; die Fortbildung muss zum nächstmöglichen Zeitpunkt erfolgen.
 
-## Sanitätshelfer-Ausbildung (SanH) – 6 Tage in 2 Blöcken | BWW
+## Sanitätshelfer werden: Ausbildung (SanH), 48 UE | BWW
 URL: https://www.multiplikatorenstelle.de/kurse/sanitaetshelfer-ausbildung/
-Sanitätshelfer-Ausbildung: 48 Unterrichtseinheiten an 6 Tagen in zwei Blöcken à 3 Tagen, in Präsenz. Für den Sanitätsdienst – 300 € je Teilnehmer:in.
+Sanitätshelfer werden: 48 Unterrichtseinheiten an 6 Tagen in zwei Blöcken à 3 Tagen, in Präsenz. Für den Sanitätsdienst – 300 € je Teilnehmer:in.
 Hauptüberschrift: Sanitätshelfer-Ausbildung
 - Frage: Wie lange dauert die Sanitätshelfer-Ausbildung?
   Antwort: Die Ausbildung umfasst 48 Unterrichtseinheiten an sechs Tagen, aufgeteilt in zwei Blöcke à drei Tage. Beide Blöcke gehören zu einem Lehrgang und liegen rund eine Woche auseinander.
