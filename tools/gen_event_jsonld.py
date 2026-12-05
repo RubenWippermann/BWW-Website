@@ -15,6 +15,7 @@ import json, re, sys, os, hashlib, urllib.request
 from datetime import datetime, date
 from zoneinfo import ZoneInfo
 
+LETZTE_UPCOMING = []   # kuenftige Termine des zuletzt abgerufenen Feeds (fuer den Preis im Title)
 FEED = os.environ.get("BWW_FEED") or "https://software-wippermann.de/api/kurse?org=bww&mit_abgesagten=1"
 TZ = ZoneInfo("Europe/Berlin")
 # Veranstalter: PRIMÄR aus dem Feld feed["veranstalter"] lesen (autoritativ, mandantenspezifisch).
@@ -123,6 +124,8 @@ def build_graph():
     organizer = organizer_from(data if isinstance(data, dict) else {})
     today = datetime.now(TZ).date()
     upcoming = [k for k in kurse if not is_past(k, today)]        # Vergangenheit build-seitig raus
+    global LETZTE_UPCOMING
+    LETZTE_UPCOMING = upcoming
     events = [to_event(k, organizer) for k in upcoming]
     # Bewegungs-Erkennung je Termin-ID (NICHT Voll-Hash). Grund (gemessen 2026-08-17): mein Feed
     # ist serverseitig zukunftsgefiltert (ab_datum=2020 liefert keine Vergangenheit) -> ein Hash
@@ -182,6 +185,14 @@ def _fail_closed(args, reason, n_days):
         sys.stderr.write(f"[ABBRUCH] {reason} — kein Ziel/kein --write, nichts geschrieben.\n"); sys.exit(3)
     with open(target, encoding="utf-8") as f:
         html = f.read()
+    if target.replace("\\", "/").endswith(PREIS_ZIEL):
+        ohne = preis_anwenden(html, None)
+        if ohne != html:
+            with open(target, "w", encoding="utf-8") as f:
+                f.write(ohne)
+            print(f"::warning::Preis im Title ENTFERNT (fail-closed): {reason}.")
+            sys.stderr.write(f"[FAIL-CLOSED Preis] {reason}; Preis aus Title/Meta/Seite entfernt, exit 0 -> Deploy pusht.\n")
+            sys.exit(0)
     ga = existing_bake_generated_at(html)
     if ga == "no_block":
         sys.stderr.write(f"[ABBRUCH] {reason} — kein gebackener Block vorhanden, nichts stale, letzter Stand bleibt.\n"); sys.exit(3)
@@ -374,6 +385,47 @@ def run_kursseiten(kdir, write):
             open(p, "w", encoding="utf-8").write(out)
     sys.stderr.write(f"[kursseiten] {n} Seiten mit CourseInstance\n")
 
+# --- Dynamischer Preis im Title (Jurist 284 (2), 05.12.2026) ---------------------------------------
+# "ab N EUR" nur, wenn der Preis JETZT aus dem Feed kommt: guenstigster kuenftiger, nicht abgesagter,
+# nicht ausgebuchter Termin eines fuehrerscheingeeigneten Kurses in Leinefelde-Worbis (Endpreis je Person
+# laut Feld "preis"). Kein Termin / Feed tot -> Preis WEG (fail-closed), nie ein alter Preis.
+# Gleicher Wert steht sichtbar auf der Seite (Marker BWW-FEED-PREIS). Kein "guenstig"-Wort.
+PREIS_ZIEL = "kurse/offene-kurse-worbis/index.html"
+PSTART = "<!-- BWW-FEED-PREIS:START (auto-generiert) -->"
+PEND = "<!-- BWW-FEED-PREIS:END -->"
+_TITEL = "Erste-Hilfe-Kurs Führerschein Worbis (Eichsfeld)"
+
+def fuehrerschein_preis(upcoming):
+    preise = []
+    for k in upcoming:
+        if not k.get("fuehrerschein_geeignet"):
+            continue
+        if not re.search(r"worbis|leinefelde", k.get("stadt") or "", re.I):
+            continue
+        if k.get("ausgebucht") or (k.get("eventStatus") and k.get("eventStatus") != "scheduled"):
+            continue
+        try:
+            p = float(k.get("preis"))
+        except (TypeError, ValueError):
+            continue
+        if p > 0:
+            preise.append(p)
+    if not preise:
+        return None
+    p = min(preise)
+    return int(p) if p == int(p) else None   # nur ganze Euro (sonst lieber kein Preis)
+
+def preis_anwenden(html, preis):
+    """Setzt/entfernt den Preis in Title, og/twitter-Title, Meta-Description und sichtbarem Satz. Idempotent."""
+    zusatz = f" ab {preis} €" if preis else ""
+    t = re.escape(_TITEL)
+    html = re.sub(r"(<title>" + t + r")(?: ab \d+ €)?( \| BWW)", lambda m: m.group(1) + zusatz + m.group(2), html)
+    html = re.sub(r'((?:property="og:title"|name="twitter:title") content="' + t + r")(?: ab \d+ €)?( \| BWW)", lambda m: m.group(1) + zusatz + m.group(2), html)
+    html = re.sub(r"Führerschein-Kurs(?: ab \d+ €)?, Einzelplätze", "Führerschein-Kurs" + zusatz + ", Einzelplätze", html)
+    sicht = (f'<p class="preis-hinweis">Führerschein-Kurs (Erste-Hilfe-Ausbildung): ab {preis} € pro Person (Endpreis).</p>' if preis else "")
+    html = re.sub(re.escape(PSTART) + r".*?" + re.escape(PEND), lambda m: PSTART + sicht + PEND, html, flags=re.S)
+    return html
+
 # Seiten, die KEINE sichtbare Terminliste tragen: dort kein Event-Graph (siehe main). Pfadende, "/"-getrennt.
 OHNE_SICHTBARE_TERMINE = ("kurse/offene-kurse-worbis/index.html",)
 
@@ -443,6 +495,8 @@ def main():
         out = strip(html)
     else:
         out = inject(html, block, gen_at)
+    if target.replace("\\", "/").endswith(PREIS_ZIEL):
+        out = preis_anwenden(out, fuehrerschein_preis(LETZTE_UPCOMING))
     write = "--write" in args
     if write:
         with open(target, "w", encoding="utf-8") as f:
