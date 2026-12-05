@@ -15,6 +15,7 @@ import json, re, sys, os, hashlib, urllib.request
 from datetime import datetime, date
 from zoneinfo import ZoneInfo
 
+LETZTE_ORG = None      # Veranstalter des zuletzt abgerufenen Feeds
 LETZTE_UPCOMING = []   # kuenftige Termine des zuletzt abgerufenen Feeds (fuer den Preis im Title)
 FEED = os.environ.get("BWW_FEED") or "https://software-wippermann.de/api/kurse?org=bww&mit_abgesagten=1"
 TZ = ZoneInfo("Europe/Berlin")
@@ -124,8 +125,9 @@ def build_graph():
     organizer = organizer_from(data if isinstance(data, dict) else {})
     today = datetime.now(TZ).date()
     upcoming = [k for k in kurse if not is_past(k, today)]        # Vergangenheit build-seitig raus
-    global LETZTE_UPCOMING
+    global LETZTE_UPCOMING, LETZTE_ORG
     LETZTE_UPCOMING = upcoming
+    LETZTE_ORG = organizer
     events = [to_event(k, organizer) for k in upcoming]
     # Bewegungs-Erkennung je Termin-ID (NICHT Voll-Hash). Grund (gemessen 2026-08-17): mein Feed
     # ist serverseitig zukunftsgefiltert (ab_datum=2020 liefert keine Vergangenheit) -> ein Hash
@@ -185,8 +187,17 @@ def _fail_closed(args, reason, n_days):
         sys.stderr.write(f"[ABBRUCH] {reason} — kein Ziel/kein --write, nichts geschrieben.\n"); sys.exit(3)
     with open(target, encoding="utf-8") as f:
         html = f.read()
+    if ist_llms(target):
+        ohne = llms_anwenden(html, None)
+        if ohne != html:
+            with open(target, "w", encoding="utf-8") as f:
+                f.write(ohne)
+        print(f"::warning::llms.txt Terminabschnitt GELEERT (fail-closed): {reason}.")
+        sys.stderr.write(f"[FAIL-CLOSED llms] {reason}; Abschnitt geleert, exit 0 -> Deploy pusht.\n")
+        sys.exit(0)
     if target.replace("\\", "/").endswith(PREIS_ZIEL):
-        ohne = preis_anwenden(html, None)
+        llms_nachziehen(target, None)
+        ohne = termine_anwenden(preis_anwenden(html, None), None)
         if ohne != html:
             with open(target, "w", encoding="utf-8") as f:
                 f.write(ohne)
@@ -328,6 +339,9 @@ def _de(d):
     return f"{t}.{m}.{y}"
 
 def liste_html(termine, limit=4):
+    return LSTART + termin_zeilen(termine, limit) + LEND
+
+def termin_zeilen(termine, limit=4):
     import html as H
     rows = []
     for k in sorted(termine, key=lambda x: (x.get("datum") or "", x.get("uhrzeit") or ""))[:limit]:
@@ -339,7 +353,7 @@ def liste_html(termine, limit=4):
                     f'<span class="termin-date"><b>{d}</b>{zeit}</span>'
                     f'<span class="termin-info"><b>{H.escape(anzeige_titel(k.get("titel") or ""))}</b>{ort}</span>'
                     f'<span class="termin-meta">{preis}<small>Termin ansehen / buchen</small></span><span class="termin-cta">Buchen →</span></a>')
-    return LSTART + "".join(rows) + LEND
+    return "".join(rows)
 
 def inject_liste(html, termine):
     """Mit Terminen: Liste zwischen Markern, Platzhaltertext entfaellt. Ohne Termine: Marker entfernt, 'Termine auf Anfrage.' bleibt."""
@@ -442,6 +456,102 @@ def preis_anwenden(html, preis, termin=None):
     html = re.sub(re.escape(PSTART) + r".*?" + re.escape(PEND), lambda m: PSTART + sicht + PEND, html, flags=re.S)
     return html
 
+# ---- Offene Kurse Worbis: sichtbare Liste der naechsten 3 buchbaren Termine + passendes Event-Schema (BL-05.12-Z15).
+# Schema nur zu SICHTBAREM Text: Liste und JSON-LD entstehen aus derselben Auswahl, im selben Marker.
+# Fail-closed: Feed tot / 0 Termine / keine buchbaren Termine -> Marker leer (Liste und Schema weg).
+TSTART = "<!-- BWW-FEED-TERMINE:START (auto-generiert) -->"
+TEND = "<!-- BWW-FEED-TERMINE:END -->"
+N_SICHTBAR = 3
+OFFER_AVAILABILITY = "https://schema.org/InStock"
+
+def buchbare_worbis_termine(upcoming):
+    """Kuenftige, nicht abgesagte, nicht ausgebuchte Termine in Leinefelde-Worbis mit Buchungslink, ganzzahligem
+    Preis > 0 und gueltigem Datum, nach Datum/Uhrzeit sortiert. Alles Unklare faellt heraus (fail-closed)."""
+    out = []
+    for k in upcoming:
+        if not re.search(r"worbis|leinefelde", k.get("stadt") or "", re.I):
+            continue
+        if k.get("ausgebucht") is not False:
+            continue
+        if k.get("eventStatus") and k.get("eventStatus") != "scheduled":
+            continue
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", k.get("datum") or "") or not k.get("buchungs_url") or not (k.get("titel") or "").strip():
+            continue
+        try:
+            p = float(k.get("preis"))
+        except (TypeError, ValueError):
+            continue
+        if p > 0 and p == int(p):
+            out.append(k)
+    return sorted(out, key=lambda x: (x["datum"], x.get("uhrzeit") or ""))
+
+def termine_block(upcoming, organizer, limit=N_SICHTBAR):
+    """Inhalt fuer den Marker BWW-FEED-TERMINE: sichtbare Liste + Event-JSON-LD derselben Termine, oder ''."""
+    sel = buchbare_worbis_termine(upcoming)[:limit]
+    if not sel or organizer is None:
+        return ""
+    events = []
+    for k in sel:
+        ev = to_event(k, organizer)
+        ev["offers"] = dict(ev["offers"], availability=OFFER_AVAILABILITY)
+        events.append(ev)
+    ld = json.dumps({"@context": "https://schema.org", "@graph": events}, ensure_ascii=False, indent=1)
+    return ('<section class="section" id="naechste-termine"><div class="section-head"><span class="eyebrow">Nächste Termine</span>'
+            '<h2>Die nächsten buchbaren Termine in Leinefelde-Worbis</h2></div>'
+            '<div class="termine-list">' + termin_zeilen(sel, limit) + '</div></section>\n'
+            '<script type="application/ld+json">\n' + ld + '\n</script>')
+
+def termine_anwenden(html, upcoming, organizer=None):
+    """Setzt/leert den Marker. Fehlt der Marker auf der Seite, bleibt die Seite unveraendert. Idempotent (kein Zeitstempel)."""
+    inhalt = termine_block(upcoming, organizer) if upcoming else ""
+    return re.sub(re.escape(TSTART) + r".*?" + re.escape(TEND), lambda m: TSTART + inhalt + TEND, html, flags=re.S)
+
+# ---- llms.txt: Bot-gespeister Abschnitt "Offene Kurse in Leinefelde-Worbis" (nur Feed-Fakten, keine Anerkennungs-/BG-Aussagen).
+LLSTART = "<!-- BWW-FEED-LLMS:START (auto-generiert) -->"
+LLEND = "<!-- BWW-FEED-LLMS:END -->"
+
+def llms_abschnitt(upcoming, today=None):
+    sel = buchbare_worbis_termine(upcoming) if upcoming else []
+    if not sel:
+        return ""
+    today = today or datetime.now(TZ).date()
+    arten = {}
+    for k in sel:                                   # sel ist nach Datum sortiert -> erster je Art = naechster Termin
+        a = arten.setdefault(k.get("kursart") or anzeige_titel(k["titel"]), {"next": k, "min": int(float(k["preis"]))})
+        a["min"] = min(a["min"], int(float(k["preis"])))
+    zeilen = []
+    for a in arten.values():
+        k = a["next"]
+        uhr = f", {k['uhrzeit']} Uhr" if re.fullmatch(r"\d{2}:\d{2}", k.get("uhrzeit") or "") else ""
+        zeilen.append(f"- {anzeige_titel(k['titel'])}: nächster Termin {_de(k['datum'])}{uhr}, ab {a['min']} €")
+    adr = next((k.get("adresse") for k in sel if (k.get("adresse") or "").strip()), None)
+    ort = f"Kursort: {adr.strip()}" if adr else "Kursort: Leinefelde-Worbis"
+    return ("## Offene Kurse in Leinefelde-Worbis\n\n"
+            f"Stand: {today.isoformat()} (aus dem Buchungssystem). Buchbare Termine: {len(sel)}.\n{ort}\n\n"
+            + "\n".join(zeilen) +
+            "\n\nAlle Termine und Buchung: https://www.multiplikatorenstelle.de/kurse/offene-kurse-worbis/\n")
+
+def llms_anwenden(text, upcoming):
+    inhalt = llms_abschnitt(upcoming)
+    return re.sub(re.escape(LLSTART) + r".*?" + re.escape(LLEND), lambda m: LLSTART + ("\n" + inhalt if inhalt else "") + LLEND, text, flags=re.S)
+
+def llms_nachziehen(target, upcoming):
+    """Beim Lauf fuer die Worbis-Kursseite wird die llms.txt der Site-Wurzel mitgepflegt (kein eigener Workflow-Schritt noetig).
+    upcoming=None -> Abschnitt leeren (fail-closed)."""
+    root = target.replace("\\", "/")[:-len(PREIS_ZIEL)]
+    p = root + "llms.txt"
+    if not os.path.exists(p):
+        return
+    with open(p, encoding="utf-8") as f:
+        alt = f.read()
+    neu = llms_anwenden(alt, upcoming)
+    if neu != alt:
+        with open(p, "w", encoding="utf-8") as f:
+            f.write(neu)
+
+def ist_llms(target):
+    return os.path.basename((target or "").replace("\\", "/")) == "llms.txt"
+
 # Seiten, die KEINE sichtbare Terminliste tragen: dort kein Event-Graph (siehe main). Pfadende, "/"-getrennt.
 OHNE_SICHTBARE_TERMINE = ("kurse/offene-kurse-worbis/index.html",)
 
@@ -462,7 +572,7 @@ def main():
             with open(target, encoding="utf-8") as f:
                 html = f.read()
             with open(target, "w", encoding="utf-8") as f:
-                f.write(strip(html))
+                f.write(llms_anwenden(html, None) if ist_llms(target) else termine_anwenden(strip(html), None))
             if "--stamp" in args:
                 sp = args[args.index("--stamp") + 1]
                 if os.path.exists(sp):
@@ -503,21 +613,34 @@ def main():
 
     with open(target, encoding="utf-8") as f:
         html = f.read()
+    if ist_llms(target):
+        out = llms_anwenden(html, LETZTE_UPCOMING)
+        if "--write" in args:
+            with open(target, "w", encoding="utf-8") as f:
+                f.write(out)
+            sys.stderr.write(f"[geschrieben: {target}, {len(buchbare_worbis_termine(LETZTE_UPCOMING))} buchbare Termine]\n")
+        else:
+            sys.stdout.write(out)
+        return
     gen_at = datetime.now(TZ).isoformat(timespec="seconds")   # (①) Block traegt seinen Erzeugungszeitpunkt
     if target.replace("\\", "/").endswith(OHNE_SICHTBARE_TERMINE):
-        # Schema nur zu sichtbarem Text (BL 18.11.): diese Seite zeigt keine Terminliste, nur Kurzinfo und
-        # Links. Der Graph wird deshalb nicht geschrieben und ein vorhandener Block entfernt. Der
+        # Schema nur zu sichtbarem Text (BL 18.11.): der volle Event-Graph (EVENTS-Marker) wird hier nicht geschrieben und
+        # ein vorhandener Block entfernt. Stattdessen traegt die Seite Liste + Schema der naechsten 3 Termine im
+        # Marker BWW-FEED-TERMINE (siehe termine_anwenden), beides aus derselben Auswahl. Der
         # Frischestempel (unten) bleibt unveraendert: er ist die Frischewache des ganzen Jobs.
         out = strip(html)
     else:
         out = inject(html, block, gen_at)
     if target.replace("\\", "/").endswith(PREIS_ZIEL):
         out = preis_anwenden(out, fuehrerschein_preis(LETZTE_UPCOMING), naechster_fuehrerschein_termin(LETZTE_UPCOMING))
+        out = termine_anwenden(out, LETZTE_UPCOMING, LETZTE_ORG)
     write = "--write" in args
     if write:
         with open(target, "w", encoding="utf-8") as f:
             f.write(out)
         sys.stderr.write(f"[geschrieben: {target}, {n} Events]\n")
+        if target.replace("\\", "/").endswith(PREIS_ZIEL):
+            llms_nachziehen(target, LETZTE_UPCOMING)
     else:
         sys.stdout.write(out)
         sys.stderr.write(f"[DRY-RUN {target}: {n} Events, kein Schreiben]\n")
