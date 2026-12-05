@@ -499,6 +499,8 @@ def termine_block(upcoming, organizer, limit=N_SICHTBAR):
     return ('<section class="section" id="naechste-termine"><div class="section-head"><span class="eyebrow">Nächste Termine</span>'
             '<h2>Die nächsten buchbaren Termine in Leinefelde-Worbis</h2></div>'
             '<div class="termine-list">' + termin_zeilen(sel, limit) + '</div>'
+            '<p class="form-hint termine-veranstalter">Veranstalter: BWW UG (haftungsbeschränkt), Worbiser Straße 2, 37115 Duderstadt · <a href="/impressum/">Impressum</a> · <a href="/agb/">AGB</a> · <a href="/widerruf/">Widerrufsbelehrung</a>. Preise je Person.</p>'
+            '<p class="form-hint termine-veranstalter">Ob und in welcher Höhe dein Unfallversicherungsträger (Berufsgenossenschaft, Unfallkasse) die Kosten übernimmt, entscheidet der Träger. Wir sagen keine Kostenübernahme zu; bitte klär das vor der Buchung mit deinem Träger. Kontakt für Fragen: Telefon 05527 7487518, E-Mail info@multiplikatorenstelle.de.</p>'
             '<p class="termine-mehr"><a href="/kurse/#live-termine">Alle offenen Termine ansehen</a></p></section>\n'
             '<script type="application/ld+json">\n' + ld + '\n</script>')
 
