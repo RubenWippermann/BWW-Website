@@ -461,7 +461,7 @@ def preis_anwenden(html, preis, termin=None):
 # Fail-closed: Feed tot / 0 Termine / keine buchbaren Termine -> Marker leer (Liste und Schema weg).
 TSTART = "<!-- BWW-FEED-TERMINE:START (auto-generiert) -->"
 TEND = "<!-- BWW-FEED-TERMINE:END -->"
-N_SICHTBAR = 10
+N_SICHTBAR = 6
 OFFER_AVAILABILITY = "https://schema.org/InStock"
 
 def buchbare_worbis_termine(upcoming):
