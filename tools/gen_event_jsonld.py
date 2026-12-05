@@ -461,7 +461,7 @@ def preis_anwenden(html, preis, termin=None):
 # Fail-closed: Feed tot / 0 Termine / keine buchbaren Termine -> Marker leer (Liste und Schema weg).
 TSTART = "<!-- BWW-FEED-TERMINE:START (auto-generiert) -->"
 TEND = "<!-- BWW-FEED-TERMINE:END -->"
-N_SICHTBAR = 3
+N_SICHTBAR = 10
 OFFER_AVAILABILITY = "https://schema.org/InStock"
 
 def buchbare_worbis_termine(upcoming):
@@ -498,7 +498,8 @@ def termine_block(upcoming, organizer, limit=N_SICHTBAR):
     ld = json.dumps({"@context": "https://schema.org", "@graph": events}, ensure_ascii=False, indent=1)
     return ('<section class="section" id="naechste-termine"><div class="section-head"><span class="eyebrow">Nächste Termine</span>'
             '<h2>Die nächsten buchbaren Termine in Leinefelde-Worbis</h2></div>'
-            '<div class="termine-list">' + termin_zeilen(sel, limit) + '</div></section>\n'
+            '<div class="termine-list">' + termin_zeilen(sel, limit) + '</div>'
+            '<p class="termine-mehr"><a href="/kurse/#live-termine">Alle offenen Termine ansehen</a></p></section>\n'
             '<script type="application/ld+json">\n' + ld + '\n</script>')
 
 def termine_anwenden(html, upcoming, organizer=None):
