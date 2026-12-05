@@ -395,6 +395,18 @@ PSTART = "<!-- BWW-FEED-PREIS:START (auto-generiert) -->"
 PEND = "<!-- BWW-FEED-PREIS:END -->"
 _TITEL = "Erste-Hilfe-Kurs Führerschein Worbis (Eichsfeld)"
 
+def naechster_fuehrerschein_termin(upcoming):
+    """Frühester künftiger, nicht abgesagter, nicht ausgebuchter Führerschein-Termin in Worbis (datum, uhrzeit) oder None."""
+    kand = []
+    for k in upcoming:
+        if not k.get("fuehrerschein_geeignet") or not re.search(r"worbis|leinefelde", k.get("stadt") or "", re.I):
+            continue
+        if k.get("ausgebucht") or (k.get("eventStatus") and k.get("eventStatus") != "scheduled"):
+            continue
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", k.get("datum") or ""):
+            kand.append((k["datum"], (k.get("uhrzeit") or "")[:5]))
+    return min(kand) if kand else None
+
 def fuehrerschein_preis(upcoming):
     preise = []
     for k in upcoming:
@@ -415,14 +427,18 @@ def fuehrerschein_preis(upcoming):
     p = min(preise)
     return int(p) if p == int(p) else None   # nur ganze Euro (sonst lieber kein Preis)
 
-def preis_anwenden(html, preis):
+def preis_anwenden(html, preis, termin=None):
     """Setzt/entfernt den Preis in Title, og/twitter-Title, Meta-Description und sichtbarem Satz. Idempotent."""
     zusatz = f" ab {preis} €" if preis else ""
     t = re.escape(_TITEL)
     html = re.sub(r"(<title>" + t + r")(?: ab \d+ €)?( \| BWW)", lambda m: m.group(1) + zusatz + m.group(2), html)
     html = re.sub(r'((?:property="og:title"|name="twitter:title") content="' + t + r")(?: ab \d+ €)?( \| BWW)", lambda m: m.group(1) + zusatz + m.group(2), html)
     html = re.sub(r"Führerschein-Kurs(?: ab \d+ €)?, Einzelplätze", "Führerschein-Kurs" + zusatz + ", Einzelplätze", html)
-    sicht = (f'<p class="preis-hinweis">Führerschein-Kurs (Erste-Hilfe-Ausbildung): ab {preis} € pro Person.</p>' if preis else "")
+    nt = ""
+    if preis and termin:
+        d = termin[0].split("-")
+        nt = f" Nächster Termin: {d[2]}.{d[1]}.{d[0]}" + (f", {termin[1]} Uhr" if re.fullmatch(r"\d{2}:\d{2}", termin[1] or "") else "") + " in Leinefelde-Worbis."
+    sicht = (f'<p class="preis-hinweis">Führerschein-Kurs (Erste-Hilfe-Ausbildung): ab {preis} € pro Person.{nt}</p>' if preis else "")
     html = re.sub(re.escape(PSTART) + r".*?" + re.escape(PEND), lambda m: PSTART + sicht + PEND, html, flags=re.S)
     return html
 
@@ -496,7 +512,7 @@ def main():
     else:
         out = inject(html, block, gen_at)
     if target.replace("\\", "/").endswith(PREIS_ZIEL):
-        out = preis_anwenden(out, fuehrerschein_preis(LETZTE_UPCOMING))
+        out = preis_anwenden(out, fuehrerschein_preis(LETZTE_UPCOMING), naechster_fuehrerschein_termin(LETZTE_UPCOMING))
     write = "--write" in args
     if write:
         with open(target, "w", encoding="utf-8") as f:
