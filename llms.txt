@@ -34,7 +34,31 @@ BWW eignet sich für Unternehmen, Schulen, Kindertagesstätten, Verwaltungen, Ve
 - Lehrbeauftragter Erste Hilfe (LBEH): Qualifizierungskurs für künftige Lehrbeauftragte (mind. 120 UE, 14 Tage) und Lehrbeauftragten-Fortbildung (24 UE, 3 Tage); Anerkennungsstatus: Auskunft vor Buchung auf Anfrage
 - Lehrkräfte-Ausbildung Sanitätsdienst in zwei Teilen: Ausbildung Lehrkraft betrieblicher Sanitätsdienst (16 UE, 2 Tage) und Arbeitsschutzschulung Lehrkraft Betriebssanitätsdienst (8 UE, 1 Tag)
 
-<!-- BWW-FEED-LLMS:START (auto-generiert) --><!-- BWW-FEED-LLMS:END -->
+<!-- BWW-FEED-LLMS:START (auto-generiert) -->
+## Offene Kurse in Leinefelde-Worbis
+
+Stand: 2026-12-05 (aus dem Buchungssystem). Buchbare Termine: 82.
+Kursort: Nordhäuser Straße 38, 37339 Leinefelde-Worbis
+
+- Erste-Hilfe-Schulung in Bildungs- und Betreuungseinrichtungen: nächster Termin 08.12.2026, 09:00 Uhr, ab 50 €
+- Erste Hilfe für Babys & Kleinkinder (Abendkurs): nächster Termin 09.12.2026, 18:00 Uhr, ab 50 €
+- Brandschutzhelfer: nächster Termin 10.12.2026, 09:00 Uhr, ab 50 €
+- Lehrkräftefortbildung – Schwerpunkt Kindernotfälle: nächster Termin 12.12.2026, 09:00 Uhr, ab 100 €
+- Notfalltraining (4 Std.): nächster Termin 20.12.2026, 10:00 Uhr, ab 50 €
+- Betriebliche Erste Hilfe Ausbildung: nächster Termin 16.01.2027, 09:00 Uhr, ab 30 €
+- Lehrkräfte-Ausbildung – Themenbereich 1 (24 UE): nächster Termin 31.01.2027, 10:00 Uhr, ab 150 €
+- Betriebliche Erste Hilfe Fortbildung: nächster Termin 23.02.2027, 09:00 Uhr, ab 50 €
+- Lehrkräfte-Ausbildung – Themenbereich 2 (32 UE): nächster Termin 13.03.2027, 10:00 Uhr, ab 200 €
+- Sanitätshelfer (6 Tage): nächster Termin 30.03.2027, 10:00 Uhr, ab 300 €
+- Lehrbeauftragter Erste Hilfe: pädagogische Qualifizierung: nächster Termin 17.04.2027, 10:00 Uhr, ab 700 €
+- Lehrbeauftragten-Fortbildung (24 UE): nächster Termin 07.05.2027, 10:00 Uhr, ab 150 €
+- Lehrkräftequalifikation betrieblicher Sanitätsdienst: fachdidaktische Lehrkräfteschulung: nächster Termin 30.06.2027, 09:00 Uhr, ab 100 €
+- Lehrkräftequalifikation betrieblicher Sanitätsdienst: Sicherheit und Gesundheit im Betrieb: nächster Termin 02.07.2027, 09:00 Uhr, ab 50 €
+- Betriebssanitäter Grundausbildung: nächster Termin 13.07.2027, 09:00 Uhr, ab 450 €
+- Betriebssanitäter Aufbaulehrgang: nächster Termin 26.07.2027, 09:00 Uhr, ab 250 €
+
+Alle Termine und Buchung: https://www.multiplikatorenstelle.de/kurse/offene-kurse-worbis/
+<!-- BWW-FEED-LLMS:END -->
 
 ## Wichtige Seiten
 
