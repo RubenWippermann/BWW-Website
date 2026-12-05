@@ -422,7 +422,7 @@ def preis_anwenden(html, preis):
     html = re.sub(r"(<title>" + t + r")(?: ab \d+ €)?( \| BWW)", lambda m: m.group(1) + zusatz + m.group(2), html)
     html = re.sub(r'((?:property="og:title"|name="twitter:title") content="' + t + r")(?: ab \d+ €)?( \| BWW)", lambda m: m.group(1) + zusatz + m.group(2), html)
     html = re.sub(r"Führerschein-Kurs(?: ab \d+ €)?, Einzelplätze", "Führerschein-Kurs" + zusatz + ", Einzelplätze", html)
-    sicht = (f'<p class="preis-hinweis">Führerschein-Kurs (Erste-Hilfe-Ausbildung): ab {preis} € pro Person (Endpreis).</p>' if preis else "")
+    sicht = (f'<p class="preis-hinweis">Führerschein-Kurs (Erste-Hilfe-Ausbildung): ab {preis} € pro Person.</p>' if preis else "")
     html = re.sub(re.escape(PSTART) + r".*?" + re.escape(PEND), lambda m: PSTART + sicht + PEND, html, flags=re.S)
     return html
 
