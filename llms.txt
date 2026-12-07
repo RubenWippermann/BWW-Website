@@ -37,7 +37,7 @@ BWW eignet sich für Unternehmen, Schulen, Kindertagesstätten, Verwaltungen, Ve
 <!-- BWW-FEED-LLMS:START (auto-generiert) -->
 ## Offene Kurse in Leinefelde-Worbis
 
-Stand: 2026-12-06 (aus dem Buchungssystem). Buchbare Termine: 82.
+Stand: 2026-12-07 (aus dem Buchungssystem). Buchbare Termine: 82.
 Kursort: Nordhäuser Straße 38, 37339 Leinefelde-Worbis
 
 - Erste-Hilfe-Schulung in Bildungs- und Betreuungseinrichtungen: nächster Termin 08.12.2026, 09:00 Uhr, ab 50 €
