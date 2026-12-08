@@ -1,11 +1,11 @@
 /* Stimmen unserer Teilnehmenden (Block bleibt verborgen, solange keine Bewertungen geladen sind) */
 .stimmen[hidden]{display:none!important}
 .stimmen-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem;max-width:1150px;margin:1.6rem auto 0}
-.stimme{margin:0;background:#fff;border:1px solid rgba(37,112,78,.15);border-radius:var(--r-l);padding:1.4rem 1.5rem;display:flex;flex-direction:column;gap:.7rem;box-shadow:0 14px 40px rgba(16,39,31,.07)}
-.stimme-sterne{color:#a06a00;letter-spacing:.12em;font-size:var(--t-0)}
-.stimme blockquote{margin:0;color:#243a31;line-height:1.55;overflow-wrap:break-word}
+.stimme{margin:0;background:#fff;background:oklch(100% 0 none);border:1px solid rgba(37,112,78,.15);border:1px solid oklch(48.93% 0.0921 160.17 / 0.15);border-radius:var(--r-l);padding:1.4rem 1.5rem;display:flex;flex-direction:column;gap:.7rem;box-shadow:0 14px 40px rgba(16,39,31,.07);box-shadow:0 14px 40px oklch(25.09% 0.0332 168.84 / 0.07)}
+.stimme-sterne{color:#a06a00;color:oklch(56.76% 0.1203 74.06);letter-spacing:.12em;font-size:var(--t-0)}
+.stimme blockquote{margin:0;color:#243a31;color:oklch(32.68% 0.0323 166.87);line-height:1.55;overflow-wrap:break-word}
 .stimme blockquote p{margin:0}
-.stimme figcaption{font-weight:600;color:#10271f;font-size:var(--t-s);margin-top:auto}
+.stimme figcaption{font-weight:600;color:#10271f;color:oklch(25.09% 0.0332 168.84);font-size:var(--t-s);margin-top:auto}
 .stimmen .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media(max-width:900px){.stimmen-grid{grid-template-columns:1fr}}
 /* 4 Stimmen: 2x2 statt 3+1 (Design 10.11., BWW-02) */
