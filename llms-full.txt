@@ -228,7 +228,7 @@ Hauptüberschrift: Erste-Hilfe-Fortbildung
 - Frage: Wie oft muss die Erste-Hilfe-Fortbildung absolviert werden?
   Antwort: Betriebliche Ersthelfende frischen ihre Ausbildung in der Regel alle zwei Jahre auf. Die Fortbildung umfasst 9 Unterrichtseinheiten; danach gilt der Nachweis wieder für zwei Jahre.
 - Frage: Was passiert, wenn die zwei Jahre überschritten sind?
-  Antwort: Ist der Nachweis deutlich abgelaufen, verlangt die zuständige Stelle in der Regel eine erneute Erste-Hilfe-Ausbildung statt der Fortbildung. Plant die Auffrischung deshalb rechtzeitig vor Fristablauf.
+  Antwort: Für benannte betriebliche Ersthelfer gilt: Nach Überschreiten der Zweijahresfrist wird nach der DGUV Regel 100-001 (Ziff. 4.8.3) in der Regel eine erneute Teilnahme an einer Erste-Hilfe-Ausbildung notwendig. Plant die Auffrischung deshalb rechtzeitig vor Fristablauf.
 - Frage: Wer trägt die Kosten?
   Antwort: Ja. Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026.
 - Frage: Wie läuft ein Inhouse-Kurs ab?
