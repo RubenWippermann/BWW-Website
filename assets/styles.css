@@ -1645,3 +1645,15 @@ html:root body .film>.film-toggle{position:absolute;right:8px;bottom:8px;width:4
 @media(prefers-reduced-transparency:reduce){html:root body .film>.film-toggle{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}}
 /* Illustrationen stehen in hell und dunkel auf derselben hellen Fläche (sonst weiße Säume, multiply unsichtbar) */
 html:root:root:root body img[data-film]{background:#f5f5f7!important;border-radius:var(--r-l)!important;padding:clamp(12px,2vw,28px)!important;box-sizing:border-box}
+
+/* === Ruhige Ebene (08.12., /apple-design, Leitfaden Punkt 3): keine Farbwolken, Ranke, Lichtkegel, Leucht-Balken, Zierleisten, schweren Schatten === */
+html:root:root body :is(.fx-aurora,.fx-blob,.fx-spot,.fx-vine,.fx-progress){display:none!important}
+html:root:root body .fx-ch{animation:none!important;transform:none!important}
+html:root:root:root body main .split p{border-left:0!important;padding-left:0!important}
+html:root:root:root body main :is(.key-facts,.article-note,.anerkennung-card,.answer-lead){border-left-width:1px!important;border-left-color:rgba(37,112,78,.18)!important;background-image:none!important;box-shadow:none!important;border-radius:var(--r-m)!important}
+html:root:root:root body main :is(.feature-card,.course-card,.proof-strip span,.check-grid p){box-shadow:none!important;border:1px solid rgba(29,29,31,.1)!important}
+html:root:root:root body main .page-hero>.film{align-self:center;justify-self:center;width:100%;max-width:500px}
+/* Videoweiß liegt knapp unter Reinweiß: anheben, damit unter multiply kein Rechteck sichtbar wird */
+.film>video{filter:brightness(1.03)}
+/* Filmbilder im Seitenkopf: Höhe folgt der Breite (vorher fest 210 px, Figuren winzig) */
+html:root:root:root body main .page-hero .film>img[data-film]{width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:4/3!important;object-fit:contain}
