@@ -348,7 +348,7 @@ Hauptüberschrift: Einzelplätze einfach online buchen.
 - Frage: Kann ich den Kurs online machen?
   Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei euch oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
 - Frage: Was gilt, wenn die letzte Fortbildung länger als zwei Jahre zurückliegt?
-  Antwort: Die Vorschrift lässt hier nach Angabe der DGUV einen gewissen Handlungsspielraum. Liegen Ausbildung oder letzte Fortbildung länger als zwei Jahre zurück, kann die Person zunächst weiter als Ersthelfende eingesetzt werden; die Fortbildung muss zum nächstmöglichen Zeitpunkt erfolgen.
+  Antwort: Nach Überschreiten der Zweijahresfrist wird nach der DGUV Regel 100-001 (Ziff. 4.8.3) in der Regel eine erneute Teilnahme an einer Erste-Hilfe-Ausbildung notwendig. Ob in eurem Fall eine Fortbildung genügt, klärt ihr vorab mit eurem Unfallversicherungsträger oder der zuständigen Stelle; wir beraten euch gern bei der Kurswahl.
 
 ## Sanitätshelfer werden: Ausbildung (SanH), 48 UE | BWW
 URL: https://www.multiplikatorenstelle.de/kurse/sanitaetshelfer-ausbildung/
