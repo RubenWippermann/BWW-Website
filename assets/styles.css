@@ -1632,3 +1632,16 @@ html:root:root:root body :is(h1,h2,h3){hyphens:manual!important;-webkit-hyphens:
 
 /* dezente Bewegung (Ruben 11.12.), nur ohne reduced-motion */
 @media(prefers-reduced-motion:no-preference){.btn{transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease}.btn:active{transform:scale(.97)}@media(hover:hover){.btn:hover{transform:translateY(-2px)}}details[open]>:not(summary){animation:wm-auf .28s ease both}@keyframes wm-auf{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}}
+
+/* === Illustrations-Filme (08.12.): Video deckungsgleich auf der Standbild-Karte, Weiß geht per multiply in der Fläche auf === */
+.film{position:relative;display:block;isolation:isolate}
+.film>img{display:block;width:100%}
+.film>video{position:absolute;inset:clamp(12px,2vw,28px);width:calc(100% - 2*clamp(12px,2vw,28px));height:calc(100% - 2*clamp(12px,2vw,28px));object-fit:contain;mix-blend-mode:multiply;opacity:0;transition:opacity .45s ease-out;pointer-events:none}
+.film.film-on>video{opacity:1}
+.film.film-on>img{object-position:-200vw 0!important}
+html:root body .film>.film-toggle{position:absolute;right:8px;bottom:8px;width:44px;height:44px;min-height:44px;padding:0;margin:0;border:1px solid rgba(0,0,0,.1);border-radius:50%;background:rgba(255,255,255,.82);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);cursor:pointer;box-shadow:none}
+.film-toggle::before{content:"";position:absolute;left:16px;top:15px;width:4px;height:12px;border-radius:1px;background:#25704e;box-shadow:8px 0 0 #25704e}
+.film-toggle.is-paused::before{left:18px;top:14px;width:0;height:0;background:none;box-shadow:none;border-style:solid;border-width:7px 0 7px 11px;border-color:transparent transparent transparent #25704e}
+@media(prefers-reduced-transparency:reduce){html:root body .film>.film-toggle{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}}
+/* Illustrationen stehen in hell und dunkel auf derselben hellen Fläche (sonst weiße Säume, multiply unsichtbar) */
+html:root:root:root body img[data-film]{background:#f5f5f7!important;border-radius:var(--r-l)!important;padding:clamp(12px,2vw,28px)!important;box-sizing:border-box}
