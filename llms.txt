@@ -37,10 +37,9 @@ BWW eignet sich für Unternehmen, Schulen, Kindertagesstätten, Verwaltungen, Ve
 <!-- BWW-FEED-LLMS:START (auto-generiert) -->
 ## Offene Kurse in Leinefelde-Worbis
 
-Stand: 2026-12-08 (aus dem Buchungssystem). Buchbare Termine: 81.
+Stand: 2026-12-09 (aus dem Buchungssystem). Buchbare Termine: 80.
 Kursort: Nordhäuser Straße 38, 37339 Leinefelde-Worbis
 
-- Erste Hilfe für Babys & Kleinkinder (Abendkurs): nächster Termin 09.12.2026, 18:00 Uhr, ab 50 €
 - Brandschutzhelfer: nächster Termin 10.12.2026, 09:00 Uhr, ab 50 €
 - Lehrkräftefortbildung – Schwerpunkt Kindernotfälle: nächster Termin 12.12.2026, 09:00 Uhr, ab 100 €
 - Erste-Hilfe-Schulung in Bildungs- und Betreuungseinrichtungen: nächster Termin 19.12.2026, 09:00 Uhr, ab 50 €
@@ -48,6 +47,7 @@ Kursort: Nordhäuser Straße 38, 37339 Leinefelde-Worbis
 - Betriebliche Erste Hilfe Ausbildung: nächster Termin 16.01.2027, 09:00 Uhr, ab 30 €
 - Lehrkräfte-Ausbildung – Themenbereich 1 (24 UE): nächster Termin 31.01.2027, 10:00 Uhr, ab 150 €
 - Betriebliche Erste Hilfe Fortbildung: nächster Termin 23.02.2027, 09:00 Uhr, ab 50 €
+- Erste Hilfe für Babys & Kleinkinder (Abendkurs): nächster Termin 23.02.2027, 18:00 Uhr, ab 50 €
 - Lehrkräfte-Ausbildung – Themenbereich 2 (32 UE): nächster Termin 13.03.2027, 10:00 Uhr, ab 200 €
 - Sanitätshelfer (6 Tage): nächster Termin 30.03.2027, 10:00 Uhr, ab 300 €
 - Lehrbeauftragter Erste Hilfe: pädagogische Qualifizierung: nächster Termin 17.04.2027, 10:00 Uhr, ab 700 €

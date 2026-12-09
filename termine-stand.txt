@@ -1,5 +1,5 @@
-2026-12-08T16:32:48+01:00	82
+2026-12-09T18:57:09+01:00	81
 # startdate_ausgezeichnet=ja
 # bewegung_zuletzt=2026-12-03
-# unveraendert_seit_tagen=5
+# unveraendert_seit_tagen=6
 # spaetester_termin=2027-12-19
