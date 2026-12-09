@@ -1626,3 +1626,6 @@ html:root:root:root body :is(h1,h2,h3){hyphens:manual!important;-webkit-hyphens:
 
 /* WA-049 (Web-Totalprüfung 01.12.): Etikett-/Hinweistexte nicht unter 14 px */
 .eyebrow,.trust-badge{font-size:var(--t-s)}
+/* Design-Regel 5: Strichstaerke der Icons folgt dem Schriftgewicht (400 -> 1.5, 900 -> 2.5) */
+.check-grid .ic,.footer-contact .ic,.sustain-emoji .ic{stroke-width:1.5}
+.menu-toggle .ic{stroke-width:2.5}
