@@ -58,7 +58,7 @@ Hauptüberschrift: Lehrkräfte und Lehrbeauftragte Erste Hilfe: alle Stufen im �
   Antwort: In der Regel eine gültige Erste-Hilfe-Ausbildung sowie eine notfallmedizinische Qualifikation. Die genauen Zugangsvoraussetzungen stimmen wir vor der Anmeldung mit dir ab.
   Antwort: Ja. Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026.
 - Frage: Wie steht es um die Anerkennung des Kurses für Lehrbeauftragte?
-  Antwort: Anerkennungsstatus: Auskunft vor Buchung auf Anfrage.
+  Antwort: Ob dieser Kurs bei eurem Arbeitgeber, eurer Schule oder eurem Träger anerkannt wird, klärt bitte vor der Buchung dort.
 
 ## Betriebssanitäter & Sanitätshelfer Ausbildung | BWW
 URL: https://www.multiplikatorenstelle.de/fuer-sanitaetsdienst/
@@ -256,9 +256,9 @@ URL: https://www.multiplikatorenstelle.de/kurse/lehrbeauftragten-fortbildung/
 Lehrbeauftragten-Fortbildung (LBEHF): 24 UE an 3 Tagen, davon 16 UE pädagogisch und 8 UE fachlich. 150 €, online buchbar.
 Hauptüberschrift: Fortbildung für Lehrbeauftragte
 - Frage: Wie oft ist die Fortbildung nötig?
-  Antwort: Der DGUV Grundsatz 304-003 (Ausgabe April 2022, Abschnitt 2.2.2) sieht für Lehrbeauftragte einer Ausbildungsstelle vor, dass sie mindestens alle 3 Jahre im Umfang von mindestens 24 Unterrichtseinheiten fortgebildet werden, davon mindestens 16 pädagogisch und 8 medizinisch-fachlich. Unsere Fortbildung umfasst 24 Unterrichtseinheiten an drei Kurstagen. Anerkennungsstatus: Auskunft vor Buchung auf Anfrage.
+  Antwort: Der DGUV Grundsatz 304-003 (Ausgabe April 2022, Abschnitt 2.2.2) sieht für Lehrbeauftragte einer Ausbildungsstelle vor, dass sie mindestens alle 3 Jahre im Umfang von mindestens 24 Unterrichtseinheiten fortgebildet werden, davon mindestens 16 pädagogisch und 8 medizinisch-fachlich. Unsere Fortbildung umfasst 24 Unterrichtseinheiten an drei Kurstagen. Ob dieser Kurs bei eurem Arbeitgeber, eurer Schule oder eurem Träger anerkannt wird, klärt bitte vor der Buchung dort.
 - Frage: Wie steht es um die Anerkennung des Kurses?
-  Antwort: Anerkennungsstatus: Auskunft vor Buchung auf Anfrage.
+  Antwort: Ob dieser Kurs bei eurem Arbeitgeber, eurer Schule oder eurem Träger anerkannt wird, klärt bitte vor der Buchung dort.
 - Frage: Kann ich den Kurs online machen?
   Antwort: Nein. Der Kurs findet in Präsenz statt. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
 
@@ -269,7 +269,7 @@ Hauptüberschrift: Lehrbeauftragter Erste Hilfe
 - Frage: Welche Voraussetzungen gelten für Lehrbeauftragte?
   Antwort: Für die Teilnahme an diesem Kurs setzen wir voraus: medizinisch-fachlich mindestens eine Erste-Hilfe-Ausbildung (9 UE) und eine Sanitätsausbildung mit bestandener Prüfung (48 UE), pädagogisch die Qualifikation als Lehrkraft Erste Hilfe sowie eine pädagogische Schulung von insgesamt mindestens 120 UE. Vor Abschluss der 120 UE ist in der Regel ein Nachweis über 12 Aus- oder Fortbildungen in Erster Hilfe (nicht älter als 3 Jahre) zu erbringen.
 - Frage: Wie steht es um die Anerkennung des Kurses?
-  Antwort: Anerkennungsstatus: Auskunft vor Buchung auf Anfrage.
+  Antwort: Ob dieser Kurs bei eurem Arbeitgeber, eurer Schule oder eurem Träger anerkannt wird, klärt bitte vor der Buchung dort.
 - Frage: Kann ich den Kurs online machen?
   Antwort: Nein. Der Kurs findet in Präsenz statt. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
 
@@ -389,7 +389,7 @@ Quelle: öffentliche Terminliste der BWW-Buchung, Stand 31.10.2026. Preise gelte
 - Lehrkräfte-Ausbildung – Themenbereich 1 (LK1): 150 € je Person, https://www.multiplikatorenstelle.de/kurse/lehrkraefte-ausbildung-lk1/
 - Lehrkräfte-Ausbildung – Themenbereich 2 (LK2): 200 € je Person, https://www.multiplikatorenstelle.de/kurse/lehrkraefte-ausbildung-lk2/
 - Lehrkräftefortbildung – Schwerpunkt Kindernotfälle (LKF): 100 € je Person, https://www.multiplikatorenstelle.de/kurse/lehrkraefte-fortbildung/
-- Lehrbeauftragter Erste Hilfe (LBEH), Qualifizierungskurs für künftige Lehrbeauftragte; Anerkennungsstatus: Auskunft vor Buchung auf Anfrage: 700 € je Person, https://www.multiplikatorenstelle.de/kurse/lehrbeauftragter-erste-hilfe/
+- Lehrbeauftragter Erste Hilfe (LBEH), Qualifizierungskurs für künftige Lehrbeauftragte; Ob dieser Kurs bei eurem Arbeitgeber, eurer Schule oder eurem Träger anerkannt wird, klärt bitte vor der Buchung dort: 700 € je Person, https://www.multiplikatorenstelle.de/kurse/lehrbeauftragter-erste-hilfe/
 - Lehrbeauftragten-Fortbildung (LBEHF): 150 € je Person, https://www.multiplikatorenstelle.de/kurse/lehrbeauftragten-fortbildung/
 - Lehrkräftequalifikation betrieblicher Sanitätsdienst: fachdidaktische Lehrkräfteschulung (LKBSQ): 100 € je Person, https://www.multiplikatorenstelle.de/kurse/lehrkraefte-ausbildung-sanitaetsdienst/
 - Lehrkräftequalifikation betrieblicher Sanitätsdienst: Sicherheit und Gesundheit im Betrieb (LKBSAS): 50 € je Person, https://www.multiplikatorenstelle.de/kurse/lehrkraefte-ausbildung-sanitaetsdienst/
