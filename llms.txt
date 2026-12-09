@@ -11,7 +11,7 @@ BWW eignet sich für Unternehmen, Schulen, Kindertagesstätten, Verwaltungen, Ve
 - Die Erste-Hilfe-Ausbildung darf nur durch eine vom Unfallversicherungsträger ermächtigte Stelle durchgeführt werden – BWW ist eine solche Stelle (DGUV Vorschrift 1 § 26 Abs. 2).
 - In Verwaltungs- und Handelsbetrieben müssen mindestens 5 %, in sonstigen Betrieben mindestens 10 % der anwesenden Versicherten als betriebliche Ersthelfer ausgebildet sein (DGUV Vorschrift 1 § 26 Abs. 1).
 - Betriebliche Ersthelfer frischen ihre Ausbildung alle zwei Jahre auf; die Fortbildung umfasst 9 Unterrichtseinheiten (DGUV Vorschrift 1 § 26 Abs. 3).
-- Die Lehrgangsgebühren für benannte betriebliche Ersthelfer trägt in der Regel der zuständige Unfallversicherungsträger (§ 23 SGB VII); eine Übernahme ist nicht garantiert und hängt vom Träger ab.
+- Ob und in welcher Höhe ein Unfallversicherungsträger (Berufsgenossenschaft, Unfallkasse) die Kosten eines Erste-Hilfe-Kurses übernimmt, entscheidet der Träger. Je nach Träger ist vor dem Kurs ein Antrag oder eine Anmeldung nötig. Wir sagen keine Kostenübernahme zu; klärt das bitte vorab mit eurem Träger. (Grundlage: § 23 SGB VII)
 - BWW führt Inhouse-Kurse bei Ihnen vor Ort durch (Orte nach Absprache); offene Kurse finden im Eichsfeld (Raum Worbis/Duderstadt) statt. Firmensitz: Worbiser Straße 2, 37115 Duderstadt (Niedersachsen).
 - Die Erste-Hilfe-Ausbildung nach § 26 DGUV Vorschrift 1 ist der Schulung in Erster Hilfe für den Führerschein gleichwertig (§ 19 Fahrerlaubnis-Verordnung).
 - Brandschutzhelfer: In der Regel ist ein Anteil von 5 % der Beschäftigten als Brandschutzhelfer auszubilden (ASR A2.2).
@@ -335,7 +335,7 @@ Diese Preise gelten für offene Kurse; Inhouse-Kurse (im Betrieb vor Ort, Orte n
 - [Wie wird ein Erste-Hilfe-Lehrgang dokumentiert, und wie lange wird aufbewahrt?](https://www.multiplikatorenstelle.de/wissen/lehrgangsdokumentation-erste-hilfe/)
 - [Wie wird eine Lehrkräfteschulung dokumentiert?](https://www.multiplikatorenstelle.de/wissen/lehrgangsdokumentation-lehrkraefteschulung/)
 - [Was deckt die Pauschgebühr der Unfallversicherung ab?](https://www.multiplikatorenstelle.de/wissen/standard-lehrgang-leistungen/)
-- [Wer zahlt, wenn angemeldete Personen nicht zum Kurs kommen?](https://www.multiplikatorenstelle.de/wissen/nichterscheinen-storno-erste-hilfe/)
+- [Was gilt, wenn angemeldete Personen nicht zum Kurs kommen?](https://www.multiplikatorenstelle.de/wissen/nichterscheinen-storno-erste-hilfe/)
 - [Zahlt die Unfallversicherung den Erste-Hilfe-Kurs für Gesundheitsberufe?](https://www.multiplikatorenstelle.de/wissen/erste-hilfe-kurs-gesundheitsberufe-kosten/)
 - [Wann gelten Angehörige einschlägiger Gesundheitsberufe als in Erster Hilfe fortgebildet?](https://www.multiplikatorenstelle.de/wissen/gesundheitsberufe-als-fortgebildet-erste-hilfe/)
 - [Wie wird die Hospitation für Lehrkräfte im betrieblichen Sanitätsdienst nachgewiesen?](https://www.multiplikatorenstelle.de/wissen/hospitation-lehrkraft-betrieblicher-sanitaetsdienst/)
