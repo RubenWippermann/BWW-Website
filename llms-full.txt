@@ -65,7 +65,7 @@ Hauptüberschrift: Betriebssanitäter: alle Stufen von der Grundausbildung bis z
 - Frage: Wie lange dauert der Betriebssanitäter-Grundkurs?
   Antwort: Der Grundlehrgang umfasst 63 Unterrichtseinheiten nach DGUV Grundsatz 304-002, dazu kommt die Prüfung (in der Regel 8 Unterrichtseinheiten).
 - Frage: Was ist die Voraussetzung für die Ausbildung?
-  Antwort: Ein gültiger Erste-Hilfe-Nachweis. Der Grundkurs vermittelt die erweiterte Versorgung; darauf baut der Aufbaukurs auf.
+  Antwort: Eine Erste-Hilfe-Ausbildung oder -Fortbildung, die zu Beginn des Lehrgangs nicht länger als zwei Jahre zurückliegt. Der Grundkurs vermittelt die erweiterte Versorgung; darauf baut der Aufbaukurs auf.
 - Frage: Wie lange dauert die Sanitätshelfer-Ausbildung?
   Antwort: 48 Unterrichtseinheiten an sechs Tagen, aufgeteilt in zwei Blöcke à drei Tage. Beide Blöcke gehören zu einem Lehrgang und liegen rund eine Woche auseinander; erst nach beiden Blöcken ist die Ausbildung abgeschlossen.
 - Frage: Wann braucht ein Betrieb Betriebssanitäter?
@@ -150,7 +150,7 @@ Hauptüberschrift: Betriebssanitäter Grundkurs
 - Frage: Wann braucht ein Betrieb Betriebssanitäter?
   Antwort: Nach DGUV Vorschrift 1 § 27 sind Betriebssanitäter erforderlich, wenn mehr als 1.500 Versicherte anwesend sind, bei mehr als 250 bis 1.500 abhängig von Art, Schwere und Zahl der Unfälle, und auf Baustellen ab mehr als 100 gleichzeitig Beschäftigten.
 - Frage: Was ist die Voraussetzung für die Ausbildung?
-  Antwort: Ein gültiger Erste-Hilfe-Nachweis. Der Grundkurs vermittelt die erweiterte Versorgung; darauf baut der Aufbaukurs auf.
+  Antwort: Eine Erste-Hilfe-Ausbildung oder -Fortbildung, die zu Beginn des Lehrgangs nicht länger als zwei Jahre zurückliegt. Der Grundkurs vermittelt die erweiterte Versorgung; darauf baut der Aufbaukurs auf.
   Antwort: Ja. Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026.
 - Frage: Wie läuft ein Inhouse-Kurs ab?
   Antwort: Wir kommen direkt zu euch (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Ihr stellt einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
