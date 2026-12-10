@@ -349,10 +349,14 @@ def termin_zeilen(termine, limit=4):
         zeit = f"<small>{H.escape(k['uhrzeit'])} Uhr</small>" if k.get("uhrzeit") else ""
         preis = f"<b>{int(k['preis'])} €</b>" if k.get("preis") is not None else "<b></b>"
         ort = f"<small class=\"termin-ort\">{H.escape(k['stadt'])}</small>" if k.get("stadt") else ""
-        rows.append('<a class="termin-row" href="' + H.escape(mit_quelle(k["buchungs_url"])) + '" rel="noopener">'
+        # Ausgebucht (SEO-Pruefung 10.12.): kein Buchungslink, sondern Warteliste
+        ziel, hinweis, knopf = k["buchungs_url"], "Termin ansehen / buchen", "Buchen →"
+        if k.get("ausgebucht"):
+            ziel, hinweis, knopf = f"https://software-wippermann.de/warteliste?org=bww&termin={k['id']}", "Ausgebucht", "Warteliste →"
+        rows.append('<a class="termin-row" href="' + H.escape(mit_quelle(ziel)) + '" rel="noopener">'
                     f'<span class="termin-date"><b>{d}</b>{zeit}</span>'
                     f'<span class="termin-info"><b>{H.escape(anzeige_titel(k.get("titel") or ""))}</b>{ort}</span>'
-                    f'<span class="termin-meta">{preis}<small>Termin ansehen / buchen</small></span><span class="termin-cta">Buchen →</span></a>')
+                    f'<span class="termin-meta">{preis}<small>{hinweis}</small></span><span class="termin-cta">{knopf}</span></a>')
     return "".join(rows)
 
 def inject_liste(html, termine):
@@ -637,6 +641,13 @@ def main():
     if target.replace("\\", "/").endswith(PREIS_ZIEL):
         out = preis_anwenden(out, fuehrerschein_preis(LETZTE_UPCOMING), naechster_fuehrerschein_termin(LETZTE_UPCOMING))
         out = termine_anwenden(out, LETZTE_UPCOMING, LETZTE_ORG)
+    if target.replace("\\", "/").endswith("kurse/index.html"):
+        # Kursuebersicht ohne Skript: die naechsten Termine mit freien Plaetzen stehen im HTML
+        frei = [k for k in LETZTE_UPCOMING if k.get("buchungs_url") and k.get("datum") and not k.get("ausgebucht")
+                and (k.get("eventStatus") in (None, "scheduled"))]
+        m = _LIVE.search(out)
+        if m and frei:
+            out = out[:m.start()] + m.group(1) + liste_html(frei, 8) + out[m.end():]
     write = "--write" in args
     if write:
         with open(target, "w", encoding="utf-8") as f:
