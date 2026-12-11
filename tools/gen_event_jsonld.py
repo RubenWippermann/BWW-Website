@@ -641,13 +641,14 @@ def main():
     if target.replace("\\", "/").endswith(PREIS_ZIEL):
         out = preis_anwenden(out, fuehrerschein_preis(LETZTE_UPCOMING), naechster_fuehrerschein_termin(LETZTE_UPCOMING))
         out = termine_anwenden(out, LETZTE_UPCOMING, LETZTE_ORG)
-    if target.replace("\\", "/").endswith("kurse/index.html"):
-        # Kursuebersicht ohne Skript: die naechsten Termine mit freien Plaetzen stehen im HTML
+    ziel = target.replace("\\", "/")
+    if ziel.endswith("kurse/index.html") or ziel in ("index.html", "site/index.html"):
+        # Kursuebersicht und Startseite ohne Skript: die naechsten Termine mit freien Plaetzen stehen im HTML
         frei = [k for k in LETZTE_UPCOMING if k.get("buchungs_url") and k.get("datum") and not k.get("ausgebucht")
                 and (k.get("eventStatus") in (None, "scheduled"))]
         m = _LIVE.search(out)
         if m and frei:
-            out = out[:m.start()] + m.group(1) + liste_html(frei, 8) + out[m.end():]
+            out = out[:m.start()] + m.group(1) + liste_html(frei, 8 if ziel.endswith("kurse/index.html") else 4) + out[m.end():]
     write = "--write" in args
     if write:
         with open(target, "w", encoding="utf-8") as f:
