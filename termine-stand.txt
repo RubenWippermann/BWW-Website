@@ -1,4 +1,4 @@
-2026-12-11T11:22:22+01:00	80
+2026-12-11T21:57:22+01:00	80
 # startdate_ausgezeichnet=ja
 # bewegung_zuletzt=2026-12-03
 # unveraendert_seit_tagen=8
