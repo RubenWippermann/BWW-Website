@@ -1657,3 +1657,6 @@ html:root:root:root body main .page-hero>.film{align-self:center;justify-self:ce
 .film>video{filter:brightness(1.03)}
 /* Filmbilder im Seitenkopf: Höhe folgt der Breite (vorher fest 210 px, Figuren winzig) */
 html:root:root:root body main .page-hero .film>img[data-film]{width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:4/3!important;object-fit:contain}
+
+/* Illustrationen im Dunkelmodus: helle ruhige Karte statt schwarzem Kasten, kein Abdunkeln (BL 11.12.) */
+@media(prefers-color-scheme:dark){html:root:root:root body img.bww-ill{background:#f5f5f7!important;filter:none!important;border-radius:var(--r-l)!important;box-sizing:border-box}}
