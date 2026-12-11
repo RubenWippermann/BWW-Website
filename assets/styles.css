@@ -1629,3 +1629,6 @@ html:root:root:root body :is(h1,h2,h3){hyphens:manual!important;-webkit-hyphens:
 /* Design-Regel 5: Strichstaerke der Icons folgt dem Schriftgewicht (400 -> 1.5, 900 -> 2.5) */
 .check-grid .ic,.footer-contact .ic,.sustain-emoji .ic{stroke-width:1.5}
 .menu-toggle .ic{stroke-width:2.5}
+
+/* dezente Bewegung (Ruben 11.12.), nur ohne reduced-motion */
+@media(prefers-reduced-motion:no-preference){.btn{transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease}.btn:active{transform:scale(.97)}@media(hover:hover){.btn:hover{transform:translateY(-2px)}}details[open]>:not(summary){animation:wm-auf .28s ease both}@keyframes wm-auf{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}}
