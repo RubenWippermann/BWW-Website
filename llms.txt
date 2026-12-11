@@ -6,6 +6,12 @@ Stand: 2026-12-02
 
 BWW eignet sich für Unternehmen, Schulen, Kindertagesstätten, Verwaltungen, Vereine und Privatpersonen (z. B. Führerschein). BWW ist Ausbildungsstelle Erste Hilfe (Kennziffer 8.2122) für Aus- und Fortbildung in Erster Hilfe (Qualitätssicherung Erste Hilfe/QSEH, DGUV Grundsatz 304-001). Ob und in welchem Umfang ein Unfallversicherungsträger (Berufsgenossenschaft bzw. Unfallkasse) die Kosten der betrieblichen Ersthelfer-Aus- und -Fortbildung übernimmt, hängt vom Träger ab; eine Übernahme ist nicht garantiert. Nachhaltigkeit: BWW pflanzt einen Baum pro Kurs (auf Wunsch pro Teilnehmer:in).
 
+## Begriff: Multiplikatorenstelle
+- Eine Multiplikatorenstelle ist eine Einrichtung, deren Eignung zur Aus- und Fortbildung von Lehrkräften in Erster Hilfe die Qualitätssicherungsstelle Erste Hilfe (QSEH) der gesetzlichen Unfallversicherung nach DGUV Grundsatz 304-003 festgestellt hat. BWW ist als solche Stelle geeignet (Kennziffer 8.2122).
+- Abgrenzung: Ermächtigte Stellen (DGUV Grundsatz 304-001) bilden Ersthelfer aus; Multiplikatorenstellen (304-003) bilden die Lehrkräfte aus und fort.
+- Lehrkraft Erste Hilfe: pädagogisch mindestens 56 UE (bei BWW 24 + 32 UE), medizinisch Erste-Hilfe-Kurs plus mindestens 48 UE; Fortbildung alle 3 Jahre, 16 UE.
+- Details und Quellen: https://www.multiplikatorenstelle.de/multiplikatorenstelle/ · https://www.multiplikatorenstelle.de/ausbilder-werden/erste-hilfe-lehrkraft/
+
 ## Kernfakten
 - BWW ist Ausbildungsstelle Erste Hilfe (Kennziffer 8.2122) für Aus- und Fortbildung in Erster Hilfe (Ermächtigung nach DGUV Grundsatz 304-001 durch den Unfallversicherungsträger).
 - Die Erste-Hilfe-Ausbildung darf nur durch eine vom Unfallversicherungsträger ermächtigte Stelle durchgeführt werden – BWW ist eine solche Stelle (DGUV Vorschrift 1 § 26 Abs. 2).
