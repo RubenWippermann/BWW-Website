@@ -22,3 +22,6 @@ test('medizinnahe Wissensseiten tragen den Medizin-Hinweis', () => {
   }
   assert.ok(geprueft > 30, 'zu wenige medizinnahe Seiten gefunden');
 });
+test('Facebook-Link bleibt draußen, bis die FB-Seite einen Impressum-Link hat', () => {
+  for (const f of ['index.html', 'impressum/index.html', 'kurse/index.html']) assert.ok(!/facebook\.com/.test(readFileSync(join(R, f), 'utf8')), f);
+});
