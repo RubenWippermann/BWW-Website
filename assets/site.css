@@ -99,3 +99,11 @@
 .path-card{min-height:0!important}
 @media(max-width:940px){body{padding-bottom:96px}}
 :where(p,li)>svg:not([width]):not([class]){display:inline-block;width:1.1em;height:1.1em;vertical-align:-.15em}
+
+/* 18.12.: Cookie-Hinweis mobil kompakt (höchstens 80 px, einzeilige Anordnung Text + Knopf, Knopf 44 px) */
+@media(max-width:560px){
+  html:root:root:root body .privacy-note{flex-wrap:nowrap!important;flex-direction:row!important;align-items:center!important;justify-content:space-between!important;gap:.6rem!important;row-gap:0!important;padding:.4rem .5rem .4rem .8rem!important;max-height:80px;box-sizing:border-box}
+  html:root:root:root body .privacy-note>span{font-size:.78rem;line-height:1.3;flex:1 1 auto}
+  html:root:root:root body .privacy-note a{display:inline!important;min-height:0!important}
+  html:root:root:root body .privacy-note button{flex:0 0 auto;min-height:44px;min-width:44px;padding:.35rem .9rem}
+}
