@@ -86,7 +86,7 @@ function cleanLabel(t) { return anzeigeTitel(t).replace(/\s*\([^)]*\)/g, '').tri
     '.tf-ansicht button[aria-pressed=true]{background:#16321f;color:#fff}' +
     '.tf-ansicht button:focus-visible,.tk-nav button:focus-visible,.tk-tag-btn:focus-visible{outline:3px solid #25704e;outline-offset:2px}' +
     '.termine-filter.tf-v2 .tf-ansicht{grid-column:1/-1;justify-self:start}' +
-    '.tk-legende{display:flex;flex-wrap:wrap;gap:.2rem .7rem;margin:0 0 .7rem;padding:0;list-style:none;font-size:.8rem;color:#16321f}' +
+    '.tk-leg{margin:0 0 .8rem}.tk-leg summary{display:flex;align-items:center;min-height:44px;cursor:pointer;font-weight:600;font-size:.9rem;color:#16321f}.tk-leg summary:focus-visible{outline:3px solid #25704e;outline-offset:2px}.tk-legende{display:flex;flex-wrap:wrap;gap:.2rem .7rem;margin:0 0 .7rem;padding:0;list-style:none;font-size:.8rem;color:#16321f}' +
     '.tk-legende li{display:inline-flex;align-items:center;gap:.4rem}' +
     '.tk-punkt{width:12px;height:12px;border-radius:3px;flex:none}' +
     '.tk-hinweis{margin:0 0 .9rem;font-size:var(--t-s,.9rem);color:#3b4a43}' +
@@ -196,6 +196,7 @@ function cleanLabel(t) { return anzeigeTitel(t).replace(/\s*\([^)]*\)/g, '').tri
   /* ---------- Legende + Kalender-Monatsansicht ---------- */
   function legendeBauen(ul, f) {
     if (!ul) return; var seen = {}, out = [];
+    var det = ul.parentNode; if (det && det.tagName === 'DETAILS' && !det.__user) det.open = window.innerWidth >= 720;
     f.forEach(function (k) { if (!seen[k.kursart]) { seen[k.kursart] = 1; out.push(k); } });
     var hatVoll = f.some(function (k) { return k.ausgebucht; });
     ul.innerHTML = (hatVoll ? '<li class="tk-voll-legende"><span class="tk-punkt" aria-hidden="true" style="background:#fff;border:1px dashed #16321f"></span>gestrichelt = ausgebucht</li>' : '') + out.map(function (k) { return '<li><span class="tk-punkt" aria-hidden="true" style="background:' + artFarbe(k.kursart) + '"></span>' + esc(artKurz(k)) + '</li>'; }).join('');
@@ -221,6 +222,8 @@ function cleanLabel(t) { return anzeigeTitel(t).replace(/\s*\([^)]*\)/g, '').tri
       var sel = box.__sel && box.__sel.slice(0, 7) === cur && tage[box.__sel] ? box.__sel : null;
       if (!sel) { for (var d = 1; d <= tageImMonat; d++) { var kk = cur + '-' + pad(d); if (tage[kk]) { sel = kk; break; } } }
       box.__sel = sel; box.__mon = cur;
+      var imMonat = []; Object.keys(tage).forEach(function (dk) { if (dk.slice(0, 7) === cur) imMonat = imMonat.concat(tage[dk]); });
+      legendeBauen(box.parentNode.querySelector('.tk-legende'), imMonat);
       var h = '<div class="tk-nav"><button type="button" class="tk-zurueck" aria-label="Vorheriger Monat"' + (i0 <= 0 ? ' disabled' : '') + '>‹</button>' +
         '<h3 class="tk-monat" aria-live="polite">' + MON_LANG[m - 1] + ' ' + y + '</h3>' +
         '<button type="button" class="tk-weiter" aria-label="Nächster Monat"' + (i0 >= mk.length - 1 ? ' disabled' : '') + '>›</button></div>' +
@@ -286,7 +289,7 @@ function cleanLabel(t) { return anzeigeTitel(t).replace(/\s*\([^)]*\)/g, '').tri
         (hasBg ? '<label class="tf-bg"><input type="checkbox" class="tf-bgchk"> Nur BG/UK-abrechenbar</label>' : '') + '<span class="tf-ansicht" role="group" aria-label="Ansicht wählen"><button type="button" data-ansicht="liste" aria-pressed="true">Liste</button><button type="button" data-ansicht="kalender" aria-pressed="false">Kalender</button></span><span class="tf-count" aria-live="polite"></span></div>';
     }
     stilEinfuegen();
-    el.innerHTML = bar + '<ul class="tk-legende" aria-label="Farben der Kursarten"></ul>' +
+    el.innerHTML = bar + '<details class="tk-leg"><summary>Farben erklären</summary><ul class="tk-legende" aria-label="Farben der Kursarten"></ul></details>' +
       '<p class="tk-hinweis">Hospitieren für angehende Ausbilder:innen: bei jedem Termin möglich.</p>' +
       '<div class="termine-rows"></div><div class="tk" hidden></div>';
     var stadtSel = el.querySelector('.tf-stadt'), artSel = el.querySelector('.tf-art');
@@ -304,12 +307,13 @@ function cleanLabel(t) { return anzeigeTitel(t).replace(/\s*\([^)]*\)/g, '').tri
       kalFilter = f; if (ansicht === 'kalender') kalBauen(el.querySelector('.tk'), f);
     }
     var ansicht = 'liste', kalFilter = [];
+    var legDet = el.querySelector('.tk-leg'); if (legDet) legDet.addEventListener('toggle', function () { if (document.activeElement && document.activeElement.parentNode === legDet) legDet.__user = true; });
     Array.prototype.forEach.call(el.querySelectorAll('.tf-ansicht button'), function (b) {
       b.addEventListener('click', function () {
         ansicht = b.getAttribute('data-ansicht');
         Array.prototype.forEach.call(el.querySelectorAll('.tf-ansicht button'), function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
         var kal = el.querySelector('.tk'); el.querySelector('.tk-hinweis').hidden = ansicht === 'kalender'; rowsEl.hidden = ansicht === 'kalender'; kal.hidden = ansicht !== 'kalender';
-        if (ansicht === 'kalender') kalBauen(kal, kalFilter);
+        if (ansicht === 'kalender') kalBauen(kal, kalFilter); else legendeBauen(el.querySelector('.tk-legende'), kalFilter);
       });
     });
     if (artSel) artSel.addEventListener('change', apply);
