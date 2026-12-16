@@ -290,7 +290,7 @@ function cleanLabel(t) { return anzeigeTitel(t).replace(/\s*\([^)]*\)/g, '').tri
     }
     stilEinfuegen();
     el.innerHTML = bar + '<details class="tk-leg"><summary>Farben erklären</summary><ul class="tk-legende" aria-label="Farben der Kursarten"></ul></details>' +
-      '<p class="tk-hinweis">Hospitieren für angehende Ausbilder:innen: bei jedem Termin möglich.</p>' +
+      '<p class="tk-hinweis">Hospitieren für angehende Ausbilder:innen: bei freien Terminen über den Link „Hospitieren“.</p>' +
       '<div class="termine-rows"></div><div class="tk" hidden></div>';
     var stadtSel = el.querySelector('.tf-stadt'), artSel = el.querySelector('.tf-art');
     var rowsEl = el.querySelector('.termine-rows'), countEl = el.querySelector('.tf-count');
