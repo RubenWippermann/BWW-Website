@@ -105,6 +105,13 @@ def mit_quelle(url):
         return url
     return url + ("&" if "?" in url else "?") + "quelle=" + QUELLE
 
+LOGO_URL = "https://www.multiplikatorenstelle.de/media/bww-logo-transparent.png"
+SEITENBILD = LOGO_URL   # wird je Seite aus og:image gesetzt, sonst Logo
+
+def seitenbild_aus(html):
+    m = re.search(r'<meta[^>]+property="og:image"[^>]+content="([^"]+)"', html)
+    return m.group(1) if m else LOGO_URL
+
 def to_event(k, organizer):
     ev = {
         "@type": "EducationEvent",
@@ -117,6 +124,8 @@ def to_event(k, organizer):
         "location": {"@type": "Place", "name": k.get("stadt"),
                      "address": parse_addr(k.get("adresse"), k.get("stadt"))},
         "organizer": organizer,
+        "performer": organizer,   # veranstaltende Organisation, keine Namen erfunden (BL 16.12.)
+        "image": SEITENBILD,
         "offers": {
             "@type": "Offer",
             "price": f"{int(k['preis'])}.00",
@@ -632,6 +641,11 @@ def main():
 
     with open(target, encoding="utf-8") as f:
         html = f.read()
+    global SEITENBILD
+    SEITENBILD = seitenbild_aus(html)
+    for ev in graph["@graph"]:
+        ev["image"] = SEITENBILD
+    block = json.dumps(graph, ensure_ascii=False, indent=1)
     if ist_llms(target):
         out = llms_anwenden(html, LETZTE_UPCOMING)
         if "--write" in args:
