@@ -86,4 +86,16 @@
 @media(max-width:900px){.stimmen-grid{grid-template-columns:1fr}}
 /* 4 Stimmen: 2x2 statt 3+1 (Design 10.11., BWW-02) */
 @media(min-width:901px){.stimmen-grid:has(>:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}}
-.aeo-kurz{max-width:860px}.aeo-antwort{font-size:var(--t-1);line-height:1.6;color:var(--ink)}.aeo-fakten{width:100%;border-collapse:collapse;margin-top:16px;font-size:var(--t-0)}.aeo-fakten caption{text-align:left;color:var(--muted);font-size:var(--t-s);padding-bottom:6px}.aeo-fakten th,.aeo-fakten td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}.aeo-fakten th{width:38%;font-weight:600;color:var(--ink)}
+.aeo-kurz{max-width:860px}.aeo-antwort{font-size:var(--t-1);line-height:1.6;color:var(--ink)}.aeo-fakten{width:100%;border-collapse:collapse;margin-top:16px;font-size:var(--t-0)}.aeo-fakten caption{text-align:left;color:var(--muted);font-size:var(--t-s);padding-bottom:6px}.aeo-fakten th,.aeo-fakten td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}.aeo-fakten th{width:38%;font-weight:600;color:var(--ink)}/* Layout 16.12.: Abstände, Knöpfe, Doppelungen (Rubens Flächenprüfung) */
+.course-card-meta span,.course-card-meta .ccm-status{text-transform:none!important;letter-spacing:0!important}
+.course-card-meta .ccm-status.is-free{display:none!important}
+.course-card.has-preis .course-card-meta .ccm-price,.course-card:has(.kurs-preis) .course-card-meta .ccm-price{display:none!important}
+.course-carousel .course-card{min-height:0!important}
+.course-carousel{padding-bottom:12px!important}
+.course-card .text-link{padding:.6rem .95rem!important;line-height:1.3!important}
+.section{padding-top:clamp(40px,5.5vw,80px)!important;padding-bottom:clamp(40px,5.5vw,80px)!important}
+.section-head{margin-bottom:clamp(22px,3vw,36px)!important}
+.section.compact{padding-top:clamp(40px,5.5vw,80px)!important}
+.path-card{min-height:0!important}
+@media(max-width:940px){body{padding-bottom:96px}}
+:where(p,li)>svg:not([width]):not([class]){display:inline-block;width:1.1em;height:1.1em;vertical-align:-.15em}
