@@ -2,7 +2,7 @@
 
 > BWW (BWW UG, haftungsbeschränkt; Geschäftsbezeichnung: BWW – Bildungswerk für Wiederbelebung und Erste Hilfe) ist ein deutscher Anbieter für praxisnahe Erste-Hilfe-, Brandschutz- und Notfallmedizin-Schulungen. Kurse finden als Inhouse-Schulung direkt beim Kunden vor Ort statt (Orte nach Absprache) sowie als offene Kurse am Standort Leinefelde-Worbis/Duderstadt. Alle Trainerinnen und Trainer kommen aus dem Rettungsdienst. Buchung und Nachweise laufen digital. Sitz: Worbiser Straße 2, 37115 Duderstadt, Deutschland. Telefon: +49 5527 748 7518 (am Telefon meldet sich Bella, eine KI-Assistentin). E-Mail: info@multiplikatorenstelle.de.
 
-Stand: 2026-12-02
+Stand: 2026-12-16
 
 BWW eignet sich für Unternehmen, Schulen, Kindertagesstätten, Verwaltungen, Vereine und Privatpersonen (z. B. Führerschein). BWW ist Ausbildungsstelle Erste Hilfe (Kennziffer 8.2122) für Aus- und Fortbildung in Erster Hilfe (Qualitätssicherung Erste Hilfe/QSEH, DGUV Grundsatz 304-001). Ob und in welchem Umfang ein Unfallversicherungsträger (Berufsgenossenschaft bzw. Unfallkasse) die Kosten der betrieblichen Ersthelfer-Aus- und -Fortbildung übernimmt, hängt vom Träger ab; eine Übernahme ist nicht garantiert. Nachhaltigkeit: BWW pflanzt einen Baum pro Kurs (auf Wunsch pro Teilnehmer:in).
 
@@ -298,7 +298,7 @@ Alle Termine und Buchung: https://www.multiplikatorenstelle.de/kurse/offene-kurs
 - [Welche Berufsgenossenschaft ist für meine Branche zuständig?](https://www.multiplikatorenstelle.de/wissen/zustaendige-berufsgenossenschaft-finden/)
 ## Preise (offene Kurse, je Teilnehmer:in)
 
-Diese Preise gelten für offene Kurse; Inhouse-Kurse (im Betrieb vor Ort, Orte nach Absprache) werden nach Teilnehmerzahl und Aufwand individuell kalkuliert. Betriebliche Formate sind.
+Diese Preise gelten für offene Kurse; Inhouse-Kurse (im Betrieb vor Ort, Orte nach Absprache) werden nach Teilnehmerzahl und Aufwand individuell kalkuliert.
 
 - Erste-Hilfe-Ausbildung (9 UE): 30 €
 - Erste-Hilfe-Fortbildung, Erste Hilfe am Kind, Erste Hilfe für Bildungs- und Betreuungseinrichtungen, Brandschutzhelfer, Notfalltraining: je 50 €
@@ -306,6 +306,29 @@ Diese Preise gelten für offene Kurse; Inhouse-Kurse (im Betrieb vor Ort, Orte n
 - Betriebssanitäter-Aufbaukurs: 250 € · Betriebssanitäter-Grundkurs: 450 €
 - Sanitätshelfer-Ausbildung: 300 €
 - Lehrbeauftragter Erste Hilfe: 700 € · Lehrbeauftragten-Fortbildung: 150 € · Lehrkraft betrieblicher Sanitätsdienst (16 UE): 100 € · Arbeitsschutzschulung Lehrkraft Betriebssanitätsdienst (8 UE): 50 € · Lehrkräfte-Fortbildung Schwerpunkt Kindernotfälle: 100 €
+
+## Kurse in Zahlen (Umfang, 1 UE = 45 Minuten)
+
+| Kurs | Umfang | Preis offener Kurs |
+|---|---|---|
+| Erste-Hilfe-Ausbildung | 9 UE, 1 Tag | 30 € |
+| Erste-Hilfe-Fortbildung | 9 UE, 1 Tag, alle 2 Jahre | 50 € |
+| Erste Hilfe Bildungs- und Betreuungseinrichtungen | 9 UE, 1 Tag | 50 € |
+| Erste Hilfe Baby und Kind | 4 UE | 50 € |
+| Brandschutzhelfer | 4 UE mit Löschübung | 50 € |
+| Notfalltraining | 4 UE | 50 € |
+| AED-Einweisung, Evakuierungshelfer | je 4 UE | inhouse auf Anfrage |
+| Betriebssanitäter Grundlehrgang | 63 UE plus Prüfung (i. d. R. 8 UE) | 450 € |
+| Betriebssanitäter Aufbaulehrgang | 32 UE plus Prüfung | 250 € |
+| Betriebssanitäter Fortbildung | 16 UE, empfohlen innerhalb von 3 Jahren | auf Anfrage |
+| Sanitätshelfer | 48 UE, 6 Tage in 2 Blöcken | 300 € |
+| Lehrkräfte-Ausbildung LK1 / LK2 | 24 UE / 32 UE (zusammen 56 UE) | 150 € / 200 € |
+| Lehrkräfte-Fortbildung | 16 UE, alle 3 Jahre | 100 € |
+| Lehrkräfte-Ausbildung Sanitätsdienst | 48 UE, danach TB1 24 UE und TB2 32 UE | siehe Termine |
+| Lehrbeauftragter Erste Hilfe | 120 UE, 14 Tage | 700 € |
+| Lehrbeauftragten-Fortbildung | 24 UE, 3 Tage | 150 € |
+
+Kinderreanimation: In Erste-Hilfe-Kursen nennen wir beide Werte, das Verhältnis 30:2 nach DGUV-Lehrmeinung (didaktisch) und medizinisch 15:2.
 
 ## Kontakt & Buchung
 
