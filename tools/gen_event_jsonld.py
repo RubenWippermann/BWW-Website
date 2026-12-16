@@ -85,6 +85,18 @@ def anzeige_titel(t):
     s = str("" if t is None else t)
     return re.split(r"\s+[·•]\s+", s, 1)[0].strip() or s
 
+# Zwei verschiedene Lehrgaenge mit gleichem Software-Titel (Ruben 09.12.2026): oeffentlich klar trennen,
+# damit 17.04.-19.09.2027 und 24.08.-10.09.2027 nicht wie eine Ueberlappung wirken. Schluessel = Termin-id.
+TITEL_ZUSATZ = {
+    "901bb0f8779245ad7fd666845d05ad2f": "berufsbegleitend an Wochenenden",
+    "89ebe143a8e9f8e85453b3401b2f9e8c": "Kompaktlehrgang in Blockform",
+}
+
+def termin_titel(k):
+    t = anzeige_titel(k.get("titel") or "")
+    z = TITEL_ZUSATZ.get(k.get("id"))
+    return f"{t} ({z})" if z else t
+
 QUELLE = "multiplikatorenstelle"   # Herkunft der Buchung (Software wertet quelle aus); KEINE utm_* setzen (Software speichert utm sticky)
 
 def mit_quelle(url):
@@ -97,7 +109,7 @@ def to_event(k, organizer):
     ev = {
         "@type": "EducationEvent",
         "@id": f"https://www.multiplikatorenstelle.de/kurse/offene-kurse-worbis/#{k['id']}",
-        "name": anzeige_titel(k["titel"]),
+        "name": termin_titel(k),
         "startDate": iso(k.get("datum"), k.get("uhrzeit")),
         "endDate": iso(k.get("datum_ende") or k.get("datum"), k.get("uhrzeit_ende")),
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -355,7 +367,7 @@ def termin_zeilen(termine, limit=4):
             ziel, hinweis, knopf = f"https://software-wippermann.de/warteliste?org=bww&termin={k['id']}", "Ausgebucht", "Warteliste →"
         rows.append('<a class="termin-row" href="' + H.escape(mit_quelle(ziel)) + '" rel="noopener">'
                     f'<span class="termin-date"><b>{d}</b>{zeit}</span>'
-                    f'<span class="termin-info"><b>{H.escape(anzeige_titel(k.get("titel") or ""))}</b>{ort}</span>'
+                    f'<span class="termin-info"><b>{H.escape(termin_titel(k))}</b>{ort}</span>'
                     f'<span class="termin-meta">{preis}<small>{hinweis}</small></span><span class="termin-cta">{knopf}</span></a>')
     return "".join(rows)
 
