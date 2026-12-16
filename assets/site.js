@@ -183,7 +183,10 @@ function pad(){var r=b.getBoundingClientRect();bd.style.paddingBottom=Math.max(0
 function gone(){clearTimeout(auto);if(ro)ro.disconnect();window.removeEventListener('resize',pad);bd.style.paddingBottom='';b.remove();}
 function arm(){auto=setTimeout(function(){if(b.contains(document.activeElement)){arm();return;}gone();},8000);}
 b.querySelector('button').addEventListener('click',function(){gone();try{localStorage.setItem('bww-privacy-ok','1');}catch(e){}});
-if(bd){bd.insertBefore(b,bd.firstChild);pad();if(window.ResizeObserver){ro=new ResizeObserver(pad);ro.observe(b);}window.addEventListener('resize',pad);arm();}})();
+function zeige(){if(bd){bd.insertBefore(b,bd.firstChild);pad();if(window.ResizeObserver){ro=new ResizeObserver(pad);ro.observe(b);}window.addEventListener('resize',pad);arm();}}
+/* erst nach load + Leerlauf: sonst erzwingt getBoundingClientRect beim Parsen ein frühes Layout (Ladezeit mobil 16.12.) */
+function spaet(){(window.requestIdleCallback||function(f){setTimeout(f,300)})(zeige,{timeout:2500});}
+if(document.readyState==='complete')spaet();else window.addEventListener('load',spaet,{once:true});})();
 
 /* Dezente Scroll-Reveals (progressive Enhancement, respektiert reduce-motion, Sicherheits-Fallback) */
 (function(){
