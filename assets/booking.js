@@ -76,6 +76,7 @@ function cleanLabel(t) { return anzeigeTitel(t).replace(/\s*\([^)]*\)/g, '').tri
   function artKurz(k) { var e = KURS_STIL[k.kursart]; return e ? e[1] : cleanLabel(k.titel).slice(0, 22); }
   var ANSICHT_CSS = '' +
     '.termin-row{position:relative}' +
+    'html:root:root:root body main .termin-item .termin-art{color:var(--kc)!important;font-weight:700}' +
     '.termin-streifen{position:absolute;left:0;top:0;bottom:0;width:6px;border-radius:var(--glas-radius,12px) 0 0 var(--glas-radius,12px);pointer-events:none}' +
     '.termin-item{display:block}.termin-item.has-hosp .termin-row{padding-bottom:3.2rem}' +
     '.termin-item.has-hosp{position:relative}' +
@@ -145,12 +146,11 @@ function cleanLabel(t) { return anzeigeTitel(t).replace(/\s*\([^)]*\)/g, '').tri
       : '';
     var farbe = artFarbe(k.kursart);
     var streifen = '<span class="termin-streifen" aria-hidden="true" style="background:' + farbe + '"></span>';
-    var artMarke = '<small class="termin-art" style="color:' + farbe + ';font-weight:700">' + esc(artKurz(k)) + '</small>';
+    var artMarke = '<small class="termin-art" style="--kc:' + farbe + '">' + esc(artKurz(k)) + '</small>';
     inner = streifen + inner.replace('<span class="termin-info">', '<span class="termin-info">' + artMarke);
-    var voll_kz = voll ? ' ist-voll' : '';
     if (voll) {
       // Ausgebucht: echte Warteliste (POST /api/warteliste), kein Link zur Buchung, keine Hospitation
-      return '<div class="termin-item' + voll_kz + '" data-kid="' + esc(k.id || '') + '"><div class="termin-row is-full">' + inner +
+      return '<div class="termin-item" data-kid="' + esc(k.id || '') + '"><div class="termin-row is-full">' + inner +
         '<button type="button" class="termin-cta waitlist-toggle" data-termin="' + esc(k.id) + '" data-titel="' + esc(anzeigeTitel(k.titel)) + '" data-datum="' + esc(fmtRange(k)) + (k.stadt ? ' · ' + esc(k.stadt) : '') + '">Warteliste →</button></div></div>';
     }
     return '<div class="termin-item' + (hosp ? ' has-hosp' : '') + '" data-kid="' + esc(k.id || '') + '"><a class="termin-row" href="' + esc(burl) + '"' +
@@ -205,7 +205,14 @@ function cleanLabel(t) { return anzeigeTitel(t).replace(/\s*\([^)]*\)/g, '').tri
   var MON_LANG = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'];
   function kalTage(k) {
     var arr = (k.termine || []).map(function (x) { return x && x.datum; }).filter(Boolean);
-    if (!arr.length && k.datum) arr = [k.datum];
+    if (!arr.length && k.datum) {
+      arr = [k.datum];
+      var a = /^(\d{4})-(\d{2})-(\d{2})$/.exec(k.datum), e = /^(\d{4})-(\d{2})-(\d{2})$/.exec(k.datum_ende || '');
+      if (a && e && k.datum_ende > k.datum) {   // mehrtägig ohne termine[]: alle Tage von datum bis datum_ende
+        var t0 = Date.UTC(+a[1], +a[2] - 1, +a[3]), t1 = Date.UTC(+e[1], +e[2] - 1, +e[3]);
+        for (var t = t0 + 86400000, n = 0; t <= t1 && n < 60; t += 86400000, n++) { var d = new Date(t); arr.push(d.getUTCFullYear() + '-' + pad(d.getUTCMonth() + 1) + '-' + pad(d.getUTCDate())); }
+      }
+    }
     return arr.filter(function (d, i) { return arr.indexOf(d) === i; });
   }
   function pad(n) { return (n < 10 ? '0' : '') + n; }
