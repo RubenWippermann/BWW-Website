@@ -13,7 +13,7 @@
 
     var io = new IntersectionObserver(function (e) {
       if (!e[0].isIntersecting) { if (box.v) box.v.pause(); return; }
-      if (!box.v) build(); else if (!box.stopped) box.v.play();
+      if (box.failed) return; if (!box.v) build(); else if (!box.stopped) box.v.play();
     }, { threshold: 0.35 });
     io.observe(box);
 
@@ -29,7 +29,7 @@
       b.addEventListener("click", function () { box.stopped = !box.stopped; if (box.stopped) v.pause(); else v.play(); label(); });
       v.addEventListener("playing", function () { box.classList.add("film-on"); if (!b.parentNode) { box.appendChild(b); label(); } }, { once: true });
       box.appendChild(v);
-      var p = v.play(); if (p) p.catch(function () {});
+      var p = v.play(); if (p) p.catch(function () { /* Start abgelehnt (z. B. Stromsparmodus): Video entfernen, das Standbild bleibt, kein Knopf */ if (v.parentNode) box.removeChild(v); box.v = null; box.failed = true; });
     }
   });
 })();
