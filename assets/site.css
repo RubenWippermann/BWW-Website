@@ -108,3 +108,7 @@
   html:root:root:root body .privacy-note button{flex:0 0 auto;min-height:44px;min-width:44px;padding:.35rem .9rem}
 }
 @media(max-width:1200px){body.menu-open .site-header{flex-wrap:nowrap}}
+
+/* a11y 18.12.: Klickflaeche >=44 px per Padding (Layout unveraendert) */
+.bww-form .checks label{min-height:44px;box-sizing:border-box}
+a.aushang-link{padding-block:13px}
