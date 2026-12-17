@@ -107,3 +107,4 @@
   html:root:root:root body .privacy-note a{display:inline!important;min-height:0!important}
   html:root:root:root body .privacy-note button{flex:0 0 auto;min-height:44px;min-width:44px;padding:.35rem .9rem}
 }
+@media(max-width:1200px){body.menu-open .site-header{flex-wrap:nowrap}}
