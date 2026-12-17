@@ -112,3 +112,14 @@
 /* a11y 18.12.: Klickflaeche >=44 px per Padding (Layout unveraendert) */
 .bww-form .checks label{min-height:44px;box-sizing:border-box}
 a.aushang-link{padding-block:13px}
+
+/* Agentur-Look 18.12. (T-1351): einfarbige Überschriften, flache Token-Farben statt Verläufen,
+   eine dezente Schattenstufe, ein Radius, Eyebrow in Normalschreibung. Nur vorhandene Tokens. */
+:root:root:root,:root[data-theme]:root{--shadow:0 1px 2px rgba(0,0,0,.08);--r-m:12px;--r-l:12px;--r-xl:12px;--r-s:8px}
+:root .hero-copy h1 .hl-green,:root h1 .hl-green,:root h2 .hl-green{color:inherit;background:none;-webkit-text-fill-color:currentColor}
+:root .page-hero{background:var(--deep)}
+:root .site-header .nav-cta,:root .site-header .nav-cta:hover,:root .process-steps li .step-no{background:var(--green)}
+:root .eyebrow{text-transform:none;letter-spacing:0;font-weight:700}
+:root .eyebrow::before{content:none}
+:root .card,:root .btn,:root .btn-primary,:root .nav-cta,:root .fx-progress,:root .hero-panel,:root .cta-band{box-shadow:none}
+:root .breadcrumbs,:root .course-card span,:root .fact-k,:root .footer h3,:root .knowledge-card span,:root .metric span,:root .metric-tag,:root .path-card span,:root .site-footer h2,:root .site-footer h4,:root .site-header nav,:root .status-badge,:root .traeger-badge{text-transform:none;letter-spacing:0}
