@@ -5,7 +5,7 @@ Zieht den Software-Feed und schreibt schema.org-Event+Offer-Auszeichnung
 zwischen idempotente Marker in eine statische Kursseite.
 
 Constraints (mit Software-Ressort vereinbart 2026-08-10):
-  * NUR Datum + Preis  -> KEINE `availability` (plaetze_frei ist noch nicht belastbar)
+  * Datum + Preis; `availability` nur aus `ausgebucht` (InStock/SoldOut); plaetze_frei nur sichtbar, wenn der Feed eine Zahl liefert
   * `?mit_abgesagten=1` abrufen; eventStatus cancelled -> schema EventCancelled
   * buchungs_url UNVERAENDERT uebernehmen (traegt org -> Zahlungsrouting)
   * stabile `id` als Schluessel
@@ -112,6 +112,10 @@ def seitenbild_aus(html):
     m = re.search(r'<meta[^>]+property="og:image"[^>]+content="([^"]+)"', html)
     return m.group(1) if m else LOGO_URL
 
+def verfuegbarkeit(k):
+    """schema.org-Verfuegbarkeit nur aus `ausgebucht` (belastbar). plaetze_frei bleibt aussen vor (Absprache Software 10.08.)."""
+    return "https://schema.org/SoldOut" if k.get("ausgebucht") else "https://schema.org/InStock"
+
 def to_event(k, organizer):
     ev = {
         "@type": "EducationEvent",
@@ -132,7 +136,7 @@ def to_event(k, organizer):
             "priceCurrency": "EUR",
             "url": mit_quelle(k["buchungs_url"]),   # traegt org + quelle (Herkunftsauswertung)
             "category": "Kursgebühr pro Person",
-            # BEWUSST OHNE availability (plaetze_frei noch nicht belastbar)
+            "availability": verfuegbarkeit(k),   # nur aus `ausgebucht` (belastbar), nie aus plaetze_frei
         },
     }
     return {kk: vv for kk, vv in ev.items() if vv is not None}
@@ -281,7 +285,8 @@ def course_block(html, url, upcoming, organizer):
             "endDate": iso(k.get("datum_ende") or k.get("datum"), k.get("uhrzeit_ende")),
             "location": {"@type": "Place", "name": k.get("stadt"), "address": parse_addr(k.get("adresse"), k.get("stadt"))},
             "offers": {"@type": "Offer", "price": f"{int(k['preis'])}.00", "priceCurrency": "EUR",
-                       "url": mit_quelle(k["buchungs_url"]), "category": "Kursgebühr pro Person"},
+                       "url": mit_quelle(k["buchungs_url"]), "category": "Kursgebühr pro Person",
+                       "availability": verfuegbarkeit(k)},
         })
     node = {"@context": "https://schema.org", "@type": "Course", "@id": url + "#kurs",
             "url": url, "provider": organizer, "hasCourseInstance": inst}
@@ -374,6 +379,9 @@ def termin_zeilen(termine, limit=4):
         ziel, hinweis, knopf = k["buchungs_url"], "Termin ansehen / buchen", "Buchen →"
         if k.get("ausgebucht"):
             ziel, hinweis, knopf = f"https://software-wippermann.de/warteliste?org=bww&termin={k['id']}", "Ausgebucht", "Warteliste →"
+        frei = k.get("plaetze_frei")
+        if isinstance(frei, int) and frei > 0 and not k.get("ausgebucht"):
+            hinweis += f" · {frei} Platz frei" if frei == 1 else f" · {frei} Plätze frei"   # nur wenn der Feed die Zahl liefert
         rows.append('<a class="termin-row" href="' + H.escape(mit_quelle(ziel)) + '" rel="noopener">'
                     f'<span class="termin-date"><b>{d}</b>{zeit}</span>'
                     f'<span class="termin-info"><b>{H.escape(termin_titel(k))}</b>{ort}</span>'
