@@ -179,11 +179,13 @@ document.addEventListener('DOMContentLoaded',()=>{if(document.getElementById('ca
 var b=document.createElement('div');b.className='privacy-note';b.setAttribute('role','region');b.setAttribute('aria-label','Datenschutzhinweis');
 b.innerHTML='<span>Diese Website nutzt <b>keine Tracking-Cookies</b>. Mehr in der <a href="/datenschutz/">Datenschutzerklärung.</a></span><button type="button">Verstanden</button>';
 var bd=document.body,ro=null,auto=null;
-function pad(){var r=b.getBoundingClientRect();bd.style.paddingBottom=Math.max(0,Math.ceil(window.innerHeight-r.top))+'px';}
-function gone(){clearTimeout(auto);if(ro)ro.disconnect();window.removeEventListener('resize',pad);bd.style.paddingBottom='';b.remove();}
+/* Layout 20.12.: Gibt es die Buchungsleiste, wird der Hinweis Teil davon (eine Leiste statt zwei gestapelter); unten bleibt Platz frei. */
+var sb=document.querySelector('.sticky-book');
+function pad(){var r=(sb||b).getBoundingClientRect();bd.style.paddingBottom=Math.max(0,Math.ceil(window.innerHeight-r.top))+'px';}
+function gone(){clearTimeout(auto);if(ro)ro.disconnect();if(sb){sb.classList.remove('mit-hinweis');}else{window.removeEventListener('resize',pad);bd.style.paddingBottom='';}b.remove();}
 function arm(){auto=setTimeout(function(){if(b.contains(document.activeElement)){arm();return;}gone();},8000);}
 b.querySelector('button').addEventListener('click',function(){gone();try{localStorage.setItem('bww-privacy-ok','1');}catch(e){}});
-function zeige(){if(bd){bd.insertBefore(b,bd.firstChild);pad();if(window.ResizeObserver){ro=new ResizeObserver(pad);ro.observe(b);}window.addEventListener('resize',pad);arm();}}
+function zeige(){if(bd){if(sb){sb.classList.add('mit-hinweis');sb.insertBefore(b,sb.firstChild);}else bd.insertBefore(b,bd.firstChild);pad();if(window.ResizeObserver){ro=new ResizeObserver(pad);ro.observe(sb||b);}window.addEventListener('resize',pad);arm();}}
 /* erst nach load + Leerlauf: sonst erzwingt getBoundingClientRect beim Parsen ein frühes Layout (Ladezeit mobil 16.12.) */
 function spaet(){(window.requestIdleCallback||function(f){setTimeout(f,300)})(zeige,{timeout:2500});}
 if(document.readyState==='complete')spaet();else window.addEventListener('load',spaet,{once:true});})();

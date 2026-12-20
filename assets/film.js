@@ -19,7 +19,9 @@
 
     function build() {
       var v = box.v = document.createElement("video");
-      v.muted = true; v.loop = true; v.playsInline = true;
+      v.muted = true; v.loop = true; v.playsInline = true; v.autoplay = true;
+      /* Attribute zusätzlich setzen: iOS/Android starten stumme Filme nur mit muted + playsinline im Markup (Layout 20.12.) */
+      v.setAttribute("autoplay", ""); v.setAttribute("muted", ""); v.setAttribute("loop", ""); v.setAttribute("playsinline", "");
       v.setAttribute("aria-hidden", "true"); v.tabIndex = -1;
       v.src = img.getAttribute("data-film");
       v.addEventListener("error", function () { box.removeChild(v); });
