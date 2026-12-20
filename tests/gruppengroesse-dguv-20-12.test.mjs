@@ -24,3 +24,10 @@ test('keine nackte Obergrenze 20 ohne Ausbildungshelfer im Umfeld', () => {
 test('Kursseite Erste-Hilfe-Ausbildung nennt 10 bis 15 und Ausbildungshelfer', () => {
   assert.match(text('kurse/erste-hilfe-ausbildung/index.html'), /10 bis 15 Personen teil, mit Ausbildungshelfer höchstens 20/);
 });
+test('Betriebssanitäter-Kursseiten nennen höchstens 15 Teilnehmende (DGUV 304-002, Jurist Nr. 398)', () => {
+  for (const p of ['grundkurs', 'aufbau', 'fortbildung']) {
+    const t = text(`kurse/betriebssanitaeter-${p}/index.html`);
+    assert.match(t, /Gruppe höchstens 15 Teilnehmende/, p);
+    assert.doesNotMatch(t, /höchstens 15 Teilnehmende[^.]{0,40}Ausbildungshelfer/, p);
+  }
+});
