@@ -20,11 +20,20 @@ test('jeder Wissensartikel hat genau einen Kurs-Kasten mit festgelegtem Wortlaut
 });
 
 test('Kasten-CSS: nur Tokens, Knopf und Telefon mind. 44 px', () => {
-  const css = readFileSync(root + 'assets/styles.css', 'utf8');
+  const css = readFileSync(root + 'assets/site.css', 'utf8');
   const regeln = css.match(/\.kurs-kasten[^{]*\{[^}]*\}/g) || [];
   assert.ok(regeln.length >= 4);
   const alle = regeln.join('');
   assert.ok(!/#[0-9a-f]{3,6}|rgb|oklch/i.test(alle));
   assert.match(alle, /\.kurs-kasten \.btn\{[^}]*min-height:44px/);
   assert.match(alle, /\.kk-tel a\{[^}]*min-height:44px/);
+});
+
+test('Artikel binden site.css mit aktuellem Hash ein', async () => {
+  const { createHash } = await import('node:crypto');
+  const h = createHash('sha1').update(readFileSync(root + 'assets/site.css')).digest('hex').slice(0, 8);
+  for (const d of artikel) {
+    const s = readFileSync(`${root}wissen/${d}/index.html`, 'utf8');
+    assert.ok(s.includes(`/assets/site.css?v=${h}"`), d);
+  }
 });
