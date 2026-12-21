@@ -7,3 +7,4 @@
   html:root:root:root body .privacy-note a{display:inline!important;min-height:0!important}
   html:root:root:root body .privacy-note button{flex:0 0 auto;min-height:44px;min-width:44px;padding:.35rem .9rem}
 }
+.kurs-kasten{background:var(--cream);border:1px solid var(--line);border-left:4px solid var(--green);border-radius:var(--r-m);padding:1.2rem 1.4rem;margin:2rem 0 0}.kurs-kasten h2{font-size:var(--t-2);margin:0 0 .5rem;color:var(--ink)}.kurs-kasten p{color:var(--ink);margin:0 0 1rem}.kurs-kasten .btn{min-height:44px;width:auto}.kurs-kasten .kk-tel{margin:1rem 0 0;font-size:var(--t-s);color:var(--muted)}.kurs-kasten .kk-tel a{display:inline-flex;align-items:center;min-height:44px;color:var(--green);font-weight:800}
