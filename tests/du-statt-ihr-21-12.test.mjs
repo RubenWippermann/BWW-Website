@@ -42,3 +42,28 @@ test("Rot-Kontrolle: Wächter erkennt ihr-Anrede", () => {
   assert.ok(ihrTreffer("Bringt euer Wissen in die Praxis. Findet den Kurs bei euch.").length >= 3);
   assert.equal(ihrTreffer("Bring dein Wissen in die Praxis. Die Qualifikation bleibt ihr erhalten.").length, 0);
 });
+
+// Nachtrag 21.12.: Plural-Imperative an Leser (schreibt/ruft/meldet/bucht/versucht/prüft …),
+// auch in Skript-Texten (Formular-Meldungen). 3. Person („Wer … bucht, prüft daher“) bleibt erlaubt.
+export function pluralImperativ(text) {
+  const re = /\b(?:schreibt an|ruft (?:uns )?an|ruft zuerst|[Ss]onst wählt|meldet euch|[Bb]itte (?:versucht|prüft|meldet|ruft|schreibt|bucht)|und versucht es|bucht deshalb|bei euch|eure (?:Anfrage|Eingaben|Internetverbindung))\b/g;
+  return [...text.matchAll(re)].map((m) => m[0]);
+}
+
+const alle = walk(SITE).filter((f) => { const r = relative(SITE, f); return !RECHT.test(r) && /\.(html|js)$/.test(r); });
+
+test("keine Plural-Imperative an Leser (inkl. Skript-Meldungen) außerhalb der Rechtstexte", () => {
+  const fehler = [];
+  for (const f of alle) for (const p of pluralImperativ(readFileSync(f, "utf8"))) fehler.push(`${relative(SITE, f)}: ${p}`);
+  assert.deepEqual(fehler, [], fehler.slice(0, 20).join("\n"));
+});
+
+test("Standortseite Kassel: schreib an … oder ruf an", () => {
+  const t = readFileSync(join(SITE, "standorte/erste-hilfe-kurs-kassel/index.html"), "utf8");
+  assert.match(t, /schreib an <a href="mailto:info@multiplikatorenstelle\.de">info@multiplikatorenstelle\.de<\/a> oder ruf an:/);
+});
+
+test("Rot-Kontrolle: Wächter erkennt Plural-Imperativ, lässt 3. Person stehen", () => {
+  assert.equal(pluralImperativ("schreibt an info@ oder ruft an: Bitte versucht es erneut.").length, 3);
+  assert.equal(pluralImperativ("Wer eine Ausbildung bucht, prüft daher zuerst die Liste. Schreib an uns oder ruf an:").length, 0);
+});

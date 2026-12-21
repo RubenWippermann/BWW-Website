@@ -22,11 +22,11 @@ function zdSubmit(e){e.preventDefault();
     .then(function(r){return r.json().catch(function(){return{};}).then(function(j){return{status:r.status,ok:r.ok,j:j};});})
     .then(function(res){var d=res.j||{};
       if(res.ok&&d.checkout_url){st.textContent='Weiterleitung zur sicheren Zahlung …';window.location.href=d.checkout_url;return;}
-      if(res.ok&&d.ok){btn.disabled=false;st.className='form-status';st.textContent=d.hinweis||('Wir haben eure Anfrage erhalten'+(d.ticket_id?' (Vorgang '+d.ticket_id+')':'')+'. Das Büro bearbeitet sie persönlich und meldet sich per E-Mail bei euch.');return;}
+      if(res.ok&&d.ok){btn.disabled=false;st.className='form-status';st.textContent=d.hinweis||('Wir haben deine Anfrage erhalten'+(d.ticket_id?' (Vorgang '+d.ticket_id+')':'')+'. Das Büro bearbeitet sie persönlich und meldet sich per E-Mail bei dir.');return;}
       btn.disabled=false;st.className='form-status is-error';
-      if(res.status===404||d.error==='not_found'){st.textContent='Wir konnten zu diesen Angaben keinen Nachweis finden. Bitte prüft Name, Geburtsdatum und Kursdatum – oder meldet euch bei uns.';return;}
-      if(d.error==='invalid_input'){st.textContent='Bitte prüft eure Eingaben und versucht es erneut.';return;}
-      st.textContent='Es ist ein Fehler aufgetreten. Bitte versucht es später erneut oder meldet euch bei uns.';})
-    .catch(function(){btn.disabled=false;var s=document.getElementById('zd-status');s.className='form-status is-error';s.textContent='Verbindung fehlgeschlagen. Bitte prüft eure Internetverbindung.';});
+      if(res.status===404||d.error==='not_found'){st.textContent='Wir konnten zu diesen Angaben keinen Nachweis finden. Bitte prüf Name, Geburtsdatum und Kursdatum – oder meld dich bei uns.';return;}
+      if(d.error==='invalid_input'){st.textContent='Bitte prüf deine Eingaben und versuch es erneut.';return;}
+      st.textContent='Es ist ein Fehler aufgetreten. Bitte versuch es später erneut oder meld dich bei uns.';})
+    .catch(function(){btn.disabled=false;var s=document.getElementById('zd-status');s.className='form-status is-error';s.textContent='Verbindung fehlgeschlagen. Bitte prüf deine Internetverbindung.';});
   return false;}
 </script><script src="/assets/site.js?v=2900f588" defer></script><script src="/assets/fx.js?v=f77193e9" defer></script></body></html>

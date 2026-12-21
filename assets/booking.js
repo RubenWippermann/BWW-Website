@@ -361,7 +361,7 @@ function cleanLabel(t) { return anzeigeTitel(t).replace(/\s*\([^)]*\)/g, '').tri
 
   /* ---------- Formulare (Inhouse, Dozent, Kurs-Buchung) ---------- */
   function successHTML(ticketId) {
-    return '<div class="form-success"><span class="form-success-ic">✓</span><h3>Danke – wir haben eure Anfrage erhalten!</h3><p>Wir melden uns zeitnah persönlich bei euch.' + (ticketId ? ' Vorgangsnummer: <b>' + esc(ticketId) + '</b>.' : '') + '</p></div>';
+    return '<div class="form-success"><span class="form-success-ic">✓</span><h3>Danke – wir haben deine Anfrage erhalten!</h3><p>Wir melden uns zeitnah persönlich bei dir.' + (ticketId ? ' Vorgangsnummer: <b>' + esc(ticketId) + '</b>.' : '') + '</p></div>';
   }
   // Client-seitiger Dublettenschutz, unabhängig vom Server: verhindert, dass derselbe
   // Formularinhalt (auch nach Neuladen der Seite) einen zweiten Vorgang erzeugt.
@@ -446,11 +446,11 @@ function cleanLabel(t) { return anzeigeTitel(t).replace(/\s*\([^)]*\)/g, '').tri
           }
           var msg;
           if (httpStatus === 429 || (res && res.error === 'too_many_requests')) {
-            msg = 'Zu viele Anfragen in kurzer Zeit. Bitte in etwa einer Stunde erneut versuchen – oder ruft uns an: ' + TEL + '.';
+            msg = 'Zu viele Anfragen in kurzer Zeit. Bitte in etwa einer Stunde erneut versuchen – oder ruf uns an: ' + TEL + '.';
           } else if (res && res.error === 'invalid_input') {
-            msg = 'Bitte prüft eure Eingaben (Pflichtfelder, gültige E-Mail) und versucht es erneut.';
+            msg = 'Bitte prüf deine Eingaben (Pflichtfelder, gültige E-Mail) und versuch es erneut.';
           } else {
-            msg = 'Das hat leider nicht geklappt. Bitte versucht es erneut oder ruft uns an: ' + TEL + '.';
+            msg = 'Das hat leider nicht geklappt. Bitte versuch es erneut oder ruf uns an: ' + TEL + '.';
           }
           if (status) { status.className = 'form-status is-error'; status.textContent = msg; }
           if (btn) { btn.disabled = false; btn.textContent = origTxt; }
