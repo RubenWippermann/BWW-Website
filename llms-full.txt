@@ -8,23 +8,23 @@ Stand: 02.12.2026
 URL: https://www.multiplikatorenstelle.de/
 BWW schult Unternehmen, Schulen, Kitas und Vereine in Erster Hilfe, Brandschutz, AED und Notfallmedizin – als Inhouse-Kurs oder offener Kurs.
 Hauptüberschrift: Leben retten – leicht gemacht.
-- Frage: Kommt ihr auch zu uns vor Ort?
-  Antwort: Unsere Inhouse-Kurse führen wir direkt bei euch vor Ort durch (Orte nach Absprache) – im Betrieb, in der Schule, Kita, Verwaltung oder im Verein.
+- Frage: Kommst du auch zu uns vor Ort?
+  Antwort: Unsere Inhouse-Kurse führen wir direkt bei dir vor Ort durch (Orte nach Absprache) – im Betrieb, in der Schule, Kita, Verwaltung oder im Verein.
 - Frage: Ab wie vielen Teilnehmenden lohnt sich ein Inhouse-Kurs?
-  Antwort: Das stimmen wir individuell mit euch ab. Meist rechnet sich ein Inhouse-Kurs schon für kleinere Teams, weil ihr Anfahrt und Ausfallzeiten spart. Fragt einfach unverbindlich an.
+  Antwort: Das stimmen wir individuell mit dir ab. Meist rechnet sich ein Inhouse-Kurs schon für kleinere Teams, weil du Anfahrt und Ausfallzeiten sparst. Frag einfach unverbindlich an.
 - Frage: Ist der Erste-Hilfe-Kurs für den Führerschein geeignet?
   Antwort: Ja. Unsere Erste-Hilfe-Ausbildung (9 UE) ist für die Führerscheinzulassung geeignet und zugleich als betrieblicher Erste-Hilfe-Kurs anerkannt.
-- Frage: Bringt ihr das Material mit?
-  Antwort: Ja. Übungspuppen, AED-Trainer, Verbandmaterial und alles Weitere bringen wir mit. Ihr braucht nur einen geeigneten Raum.
+- Frage: Bringst du das Material mit?
+  Antwort: Ja. Übungspuppen, AED-Trainer, Verbandmaterial und alles Weitere bringen wir mit. Du brauchst nur einen geeigneten Raum.
 - Frage: Bekommen alle Teilnehmenden einen Nachweis?
   Antwort: Ja. Jede Teilnehmerin und jeder Teilnehmer erhält eine Bescheinigung über den absolvierten Kurs.
 - Frage: Wie schnell bekommen wir einen Termin?
-  Antwort: Je nach Region und Format oft kurzfristig. Nennt uns euren Wunschzeitraum – wir melden uns mit konkreten Vorschlägen.
+  Antwort: Je nach Region und Format oft kurzfristig. Nenn uns deinen Wunschzeitraum – wir melden uns mit konkreten Vorschlägen.
 
 ## Inhouse-Erste-Hilfe-Kurse (Orte nach Absprache) | BWW
 URL: https://www.multiplikatorenstelle.de/inhouse-kurse/
 BWW bietet Inhouse-Kurse in Erster Hilfe, Brandschutz, Evakuierung, AED und Notfallmedizin für Unternehmen, Schulen, Kitas und Vereine.
-Hauptüberschrift: Wir kommen zu euch — mit Kursen, die zu eurem Alltag passen.
+Hauptüberschrift: Wir kommen zu dir — mit Kursen, die zu deinem Alltag passen.
 
 URL: https://www.multiplikatorenstelle.de/abrechnung/
 Hauptüberschrift: Kostenübernahme für Erste-Hilfe-Kurse verständlich erklärt.
@@ -95,7 +95,7 @@ Hauptüberschrift: Notfalltraining und Erste Hilfe für Pflegeteams.
 - Frage: Wie oft muss die Erste-Hilfe-Fortbildung erfolgen?
   Antwort: Betriebliche Ersthelferinnen und Ersthelfer frischen ihre Ausbildung in der Regel alle zwei Jahre mit einer Fortbildung (9 UE) auf.
 - Frage: Kann ich den Kurs online machen?
-  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei euch oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
+  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei dir oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
 
 ## Brandschutzhelfer, Betriebssanitäter, Erste Hilfe: Kurse | BWW
 URL: https://www.multiplikatorenstelle.de/kurse/
@@ -111,9 +111,9 @@ Hauptüberschrift: AED-Einweisung & Inbetriebnahme
 - Frage: Ersetzt die Einweisung eine Erste-Hilfe-Ausbildung?
   Antwort: Nein. Die Einweisung macht mit dem konkreten Gerät vertraut; die lebensrettenden Basismaßnahmen inklusive Wiederbelebung werden in der Erste-Hilfe-Ausbildung gelernt. Beides ergänzt sich.
 - Frage: Wie läuft ein Inhouse-Kurs ab?
-  Antwort: Wir kommen direkt zu euch (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Ihr stellt einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
+  Antwort: Wir kommen direkt zu dir (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Du stellst einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
 - Frage: Kann ich den Kurs online machen?
-  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei euch oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
+  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei dir oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
 
 ## Betriebssanitäter Aufbaukurs (BSA) – inhouse & offen | BWW
 URL: https://www.multiplikatorenstelle.de/kurse/betriebssanitaeter-aufbau/
@@ -125,9 +125,9 @@ Hauptüberschrift: Betriebssanitäter Aufbaukurs
   Antwort: Auf dem Betriebssanitäter-Grundkurs. Er vertieft und trainiert die berufsbezogenen Inhalte und schließt die Ausbildung zur Betriebssanitäterin oder zum Betriebssanitäter ab.
   Antwort: Ja. Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026.
 - Frage: Wie läuft ein Inhouse-Kurs ab?
-  Antwort: Wir kommen direkt zu euch (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Ihr stellt einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
+  Antwort: Wir kommen direkt zu dir (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Du stellst einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
 - Frage: Kann ich den Kurs online machen?
-  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei euch oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
+  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei dir oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
 
 ## Betriebssanitäter Fortbildung – inhouse & offen | BWW
 URL: https://www.multiplikatorenstelle.de/kurse/betriebssanitaeter-fortbildung/
@@ -137,9 +137,9 @@ Hauptüberschrift: Betriebssanitäter Fortbildung
   Antwort: Betriebssanitäterinnen und Betriebssanitäter halten ihre Qualifikation durch regelmäßige Fortbildung aufrecht – in der Regel innerhalb von drei Jahren. Die Fortbildung umfasst 16 Unterrichtseinheiten.
   Antwort: Ja. Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026.
 - Frage: Wie läuft ein Inhouse-Kurs ab?
-  Antwort: Wir kommen direkt zu euch (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Ihr stellt einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
+  Antwort: Wir kommen direkt zu dir (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Du stellst einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
 - Frage: Kann ich den Kurs online machen?
-  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei euch oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
+  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei dir oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
 
 ## Betriebssanitäter Ausbildung: Grundkurs 63 UE | BWW
 URL: https://www.multiplikatorenstelle.de/kurse/betriebssanitaeter-grundkurs/
@@ -153,9 +153,9 @@ Hauptüberschrift: Betriebssanitäter Grundkurs
   Antwort: Eine Erste-Hilfe-Ausbildung oder -Fortbildung, die zu Beginn des Lehrgangs nicht länger als zwei Jahre zurückliegt. Der Grundkurs vermittelt die erweiterte Versorgung; darauf baut der Aufbaukurs auf.
   Antwort: Ja. Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026.
 - Frage: Wie läuft ein Inhouse-Kurs ab?
-  Antwort: Wir kommen direkt zu euch (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Ihr stellt einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
+  Antwort: Wir kommen direkt zu dir (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Du stellst einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
 - Frage: Kann ich den Kurs online machen?
-  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei euch oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
+  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei dir oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
 
 ## Brandschutzhelfer Ausbildung: 4 UE nach ASR A2.2 | BWW
 URL: https://www.multiplikatorenstelle.de/kurse/brandschutzhelfer/
@@ -168,14 +168,14 @@ Hauptüberschrift: Brandschutzhelfer-Ausbildung
 - Frage: Wie oft sollte aufgefrischt werden?
   Antwort: Als Orientierung wird eine Wiederholung etwa alle drei bis fünf Jahre empfohlen – abhängig von der Gefährdungsbeurteilung.
 - Frage: Wie läuft ein Inhouse-Kurs ab?
-  Antwort: Wir kommen direkt zu euch (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Ihr stellt einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
+  Antwort: Wir kommen direkt zu dir (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Du stellst einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
 - Frage: Kann ich den Kurs online machen?
-  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei euch oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
+  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei dir oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
 
-## Betriebliche Ersthelfer ausbilden: Inhouse-Kurse bei euch vor Ort (Orte nach Absprache) | BWW
+## Betriebliche Ersthelfer ausbilden: Inhouse-Kurse bei dir vor Ort (Orte nach Absprache) | BWW
 URL: https://www.multiplikatorenstelle.de/kurse/erste-hilfe-ausbildung/
-Wir kommen zu euch (Orte nach Absprache). Jetzt Inhouse-Angebot anfragen.
-Hauptüberschrift: Betriebliche Ersthelfer ausbilden – Inhouse-Kurs bei euch vor Ort
+Wir kommen zu dir (Orte nach Absprache). Jetzt Inhouse-Angebot anfragen.
+Hauptüberschrift: Betriebliche Ersthelfer ausbilden – Inhouse-Kurs bei dir vor Ort
 - Frage: Weitere Kurse hinzufügen (Erste-Hilfe-Ausbildung ist vorausgewählt) Kursart(en) * (mindestens eine auswählen) Erste-Hilfe-Ausbildung Erste-Hilfe-Fortbildung Erste Hilfe am Kind (Baby/Kleinkind) Erste-Hilfe-Schulung in Bildungs- und Betreuungseinrichtungen Reanimation & AED-Training AED-Einweisung Brandschutzhelfer Evakuierungshelfer Betriebssanitäter Grundausbildung Betriebssanitäter Aufbaulehrgang Betriebssanitäter Fortbildung Notfalltraining (Gesundheitswesen) Schulsanitäter-Ausbildung Sanitätshelfer-Ausbildung Lehrkräfte-Ausbildung (Themenbereich I & II) Lehrkräfte-Fortbildung Sonstiges / Beratung Nachricht Abweichende Rechnungsadresse angeben (optional) Rechnungsadresse Bitte frei lassen Ja, schickt mir gelegentlich Kurs-Infos & Neuigkeiten per E-Mail (jederzeit abbestellbar). Ich habe die Datenschutzerklärung gelesen und stimme der Verarbeitung meiner Daten zur Bearbeitung der Anfrage zu. Anfrage senden Wir melden uns i. d. R. innerhalb eines Werktags. Am Telefon hilft auch Bella, unsere KI-Assistentin. Häufige Fragen Häufige Fragen zur Ersthelfer-Ausbildung im Betrieb Wie viele Ersthelfer braucht ein Betrieb?
   Antwort: Nach § 26 DGUV Vorschrift 1 ist bei 2 bis zu 20 anwesenden Versicherten 1 Ersthelfer nötig. Bei mehr als 20 anwesenden Versicherten sind es 5 % in Verwaltungs- und Handelsbetrieben und 10 % in sonstigen Betrieben. Quelle: DGUV, Betriebliche Ersthelfer.
 - Frage: Wie lange dauert die Erste-Hilfe-Ausbildung?
@@ -187,11 +187,11 @@ Hauptüberschrift: Betriebliche Ersthelfer ausbilden – Inhouse-Kurs bei euch v
 - Frage: Wie viele Personen können an einem Kurs teilnehmen?
   Antwort: Nach dem DGUV Grundsatz 304-001 nehmen in der Regel 10 bis 15 Personen teil, mit Ausbildungshelfer höchstens 20 – so bleibt genug Zeit für die praktischen Übungen.
 - Frage: Zählt der Kurs auch für den Führerschein?
-  Antwort: Ja. Die Erste-Hilfe-Ausbildung nach § 26 DGUV Vorschrift 1 ist gleichwertig zur Schulung in Erster Hilfe nach § 19 Fahrerlaubnis-Verordnung. Achtet darauf, dass der entsprechende Vermerk auf eurer Teilnahmebescheinigung steht.
+  Antwort: Ja. Die Erste-Hilfe-Ausbildung nach § 26 DGUV Vorschrift 1 ist gleichwertig zur Schulung in Erster Hilfe nach § 19 Fahrerlaubnis-Verordnung. Achte darauf, dass der entsprechende Vermerk auf deiner Teilnahmebescheinigung steht.
 - Frage: Was müssen wir für einen Inhouse-Kurs bereitstellen?
-  Antwort: Ihr braucht nur einen geeigneten Raum mit mindestens 50 m² freier Fläche. Übungspuppen, AED-Trainer, Beatmungsmasken und Verbandmaterial bringen wir mit.
+  Antwort: Du brauchst nur einen geeigneten Raum mit mindestens 50 m² freier Fläche. Übungspuppen, AED-Trainer, Beatmungsmasken und Verbandmaterial bringen wir mit.
 - Frage: Kann ich den Kurs online machen?
-  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei euch oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
+  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei dir oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
 
 ## Erste-Hilfe-Kurs Baby & Kind – inhouse & offen | BWW
 URL: https://www.multiplikatorenstelle.de/kurse/erste-hilfe-baby-kind/
@@ -202,9 +202,9 @@ Hauptüberschrift: Erste-Hilfe-Kurs Baby & Kind
 - Frage: Was ist bei Kindern anders als bei Erwachsenen?
   Antwort: Bei Kindern ist Sauerstoffmangel die häufigste Ursache eines Notfalls, deshalb spielt die Beatmung eine größere Rolle: Die Wiederbelebung beginnt mit fünf initialen Beatmungen, danach im Wechsel Herzdruckmassage und Beatmung.
 - Frage: Wie läuft ein Inhouse-Kurs ab?
-  Antwort: Wir kommen direkt zu euch (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Ihr stellt einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
+  Antwort: Wir kommen direkt zu dir (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Du stellst einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
 - Frage: Kann ich den Kurs online machen?
-  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei euch oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
+  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei dir oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
 
 ## Erste-Hilfe-Schulung für Kita & Schule (EHB) | BWW
 URL: https://www.multiplikatorenstelle.de/kurse/erste-hilfe-bildungseinrichtungen/
@@ -217,9 +217,9 @@ Hauptüberschrift: Erste-Hilfe-Schulung für Kita & Schule (Bildungs- und Betreu
 - Frage: Wer trägt die Kosten?
   Antwort: Ob und in welcher Höhe dein Unfallversicherungsträger (Berufsgenossenschaft, Unfallkasse) die Kosten übernimmt, entscheidet der Träger. Wir sagen keine Kostenübernahme zu; bitte klär das vor der Buchung mit deinem Träger. Kontakt für Fragen: Telefon 05527 7487518, E-Mail info@multiplikatorenstelle.de.
 - Frage: Wie läuft ein Inhouse-Kurs ab?
-  Antwort: Wir kommen direkt zu euch (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Ihr stellt einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
+  Antwort: Wir kommen direkt zu dir (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Du stellst einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
 - Frage: Kann ich den Kurs online machen?
-  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei euch oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
+  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei dir oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
 
 ## Erste-Hilfe-Fortbildung für Betriebe – inhouse & offen | BWW
 URL: https://www.multiplikatorenstelle.de/kurse/erste-hilfe-fortbildung/
@@ -228,26 +228,26 @@ Hauptüberschrift: Erste-Hilfe-Fortbildung
 - Frage: Wie oft muss die Erste-Hilfe-Fortbildung absolviert werden?
   Antwort: Betriebliche Ersthelfende frischen ihre Ausbildung in der Regel alle zwei Jahre auf. Die Fortbildung umfasst 9 Unterrichtseinheiten; danach gilt der Nachweis wieder für zwei Jahre.
 - Frage: Was passiert, wenn die zwei Jahre überschritten sind?
-  Antwort: Für benannte betriebliche Ersthelfer gilt: Nach Überschreiten der Zweijahresfrist wird nach der DGUV Regel 100-001 (Ziff. 4.8.3) in der Regel eine erneute Teilnahme an einer Erste-Hilfe-Ausbildung notwendig. Plant die Auffrischung deshalb rechtzeitig vor Fristablauf.
+  Antwort: Für benannte betriebliche Ersthelfer gilt: Nach Überschreiten der Zweijahresfrist wird nach der DGUV Regel 100-001 (Ziff. 4.8.3) in der Regel eine erneute Teilnahme an einer Erste-Hilfe-Ausbildung notwendig. Plane die Auffrischung deshalb rechtzeitig vor Fristablauf.
 - Frage: Wer trägt die Kosten?
   Antwort: Ob und in welcher Höhe dein Unfallversicherungsträger (Berufsgenossenschaft, Unfallkasse) die Kosten übernimmt, entscheidet der Träger. Wir sagen keine Kostenübernahme zu; bitte klär das vor der Buchung mit deinem Träger. Kontakt für Fragen: Telefon 05527 7487518, E-Mail info@multiplikatorenstelle.de.
 - Frage: Wie läuft ein Inhouse-Kurs ab?
-  Antwort: Wir kommen direkt zu euch (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Ihr stellt einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
+  Antwort: Wir kommen direkt zu dir (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Du stellst einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
 - Frage: Kann ich den Kurs online machen?
-  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei euch oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
+  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei dir oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
 
 ## Evakuierungshelfer für Betriebe – inhouse & offen | BWW
 URL: https://www.multiplikatorenstelle.de/kurse/evakuierungshelfer/
 Evakuierungshelfer-Ausbildung (4 UE): Räumung, Sammelstelle, Verhalten im Alarmfall – in Präsenz, Bescheinigung digital danach. Ideal inhouse.
 Hauptüberschrift: Evakuierungshelfer
 - Frage: Wie viele Evakuierungshelfer sind vorgeschrieben?
-  Antwort: Die ASR A2.3 verlangt Räumungshelfer, nennt aber keine feste Quote. Die konkrete Zahl ergibt sich aus eurer Gefährdungsbeurteilung – aus Gebäudegröße, Fluchtwegen, Schichtbetrieb und ortsunkundigen Personen.
+  Antwort: Die ASR A2.3 verlangt Räumungshelfer, nennt aber keine feste Quote. Die konkrete Zahl ergibt sich aus deiner Gefährdungsbeurteilung – aus Gebäudegröße, Fluchtwegen, Schichtbetrieb und ortsunkundigen Personen.
 - Frage: Was ist der Unterschied zum Brandschutzhelfer?
   Antwort: Brandschutzhelfer bekämpfen Entstehungsbrände; Evakuierungshelfer sorgen für die geordnete Räumung, lotsen Personen zu Sammelstellen und behalten den Überblick. Beide Rollen ergänzen sich.
 - Frage: Wie läuft ein Inhouse-Kurs ab?
-  Antwort: Wir kommen direkt zu euch (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Ihr stellt einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
+  Antwort: Wir kommen direkt zu dir (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Du stellst einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
 - Frage: Kann ich den Kurs online machen?
-  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei euch oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
+  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei dir oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
 
 ## Lehrbeauftragten-Fortbildung (LBEHF) – 24 UE | BWW
 URL: https://www.multiplikatorenstelle.de/kurse/lehrbeauftragten-fortbildung/
@@ -274,12 +274,12 @@ Hauptüberschrift: Lehrkräfte-Ausbildung LK1
 - Frage: Für wen ist die Lehrkräfte-Ausbildung gedacht?
   Antwort: Für angehende Erste-Hilfe-Ausbilderinnen und -Ausbilder, die künftig selbst Erste-Hilfe-Kurse durchführen möchten.
 - Frage: Welche Voraussetzungen brauche ich?
-  Antwort: Eine Erste-Hilfe-Ausbildung (mindestens 9 UE) und eine Sanitätsausbildung (mindestens 48 UE). Stattdessen zählt auch eine abgeschlossene Ausbildung im Gesundheitswesen mit mindestens 48 UE notfallmedizinischen Inhalten oder die ärztliche Approbation. Ist die Qualifikation älter als 3 Jahre, ist in der Regel vorher eine Fortbildung (16 UE) nötig. Außerdem: Mindestalter 18 und sichere Deutschkenntnisse in Wort und Schrift. Weitere Fragen zum Zugang klären wir vor der Anmeldung mit euch. BWW bildet auch Lehrkräfte aus.
+  Antwort: Eine Erste-Hilfe-Ausbildung (mindestens 9 UE) und eine Sanitätsausbildung (mindestens 48 UE). Stattdessen zählt auch eine abgeschlossene Ausbildung im Gesundheitswesen mit mindestens 48 UE notfallmedizinischen Inhalten oder die ärztliche Approbation. Ist die Qualifikation älter als 3 Jahre, ist in der Regel vorher eine Fortbildung (16 UE) nötig. Außerdem: Mindestalter 18 und sichere Deutschkenntnisse in Wort und Schrift. Weitere Fragen zum Zugang klären wir vor der Anmeldung mit dir. BWW bildet auch Lehrkräfte aus.
   Antwort: Ja. Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026.
 - Frage: Wie läuft ein Inhouse-Kurs ab?
-  Antwort: Wir kommen direkt zu euch (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Ihr stellt einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
+  Antwort: Wir kommen direkt zu dir (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Du stellst einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
 - Frage: Kann ich den Kurs online machen?
-  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei euch oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
+  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei dir oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
 
 ## Lehrkräfte-Ausbildung LK2 – inhouse & offen | BWW
 URL: https://www.multiplikatorenstelle.de/kurse/lehrkraefte-ausbildung-lk2/
@@ -289,9 +289,9 @@ Hauptüberschrift: Lehrkräfte-Ausbildung LK2
   Antwort: Sie richtet sich an Lehrkräfte mit abgeschlossenem Themenbereich I bzw. angehende Ausbilderinnen und Ausbilder und vertieft die didaktisch-methodischen und fachlichen Inhalte der Erste-Hilfe-Ausbildung.
   Antwort: Ja. Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026.
 - Frage: Wie läuft ein Inhouse-Kurs ab?
-  Antwort: Wir kommen direkt zu euch (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Ihr stellt einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
+  Antwort: Wir kommen direkt zu dir (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Du stellst einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
 - Frage: Kann ich den Kurs online machen?
-  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei euch oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
+  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei dir oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
 
 ## Lehrkräfte-Ausbildung Sanitätsdienst – inhouse | BWW
 URL: https://www.multiplikatorenstelle.de/kurse/lehrkraefte-ausbildung-sanitaetsdienst/
@@ -301,9 +301,9 @@ Hauptüberschrift: Lehrkräfte-Ausbildung Sanitätsdienst
   Antwort: An Lehrkräfte und Leiterinnen und Leiter von Sanitätsdiensten, die andere in Sanitäts- und Erste-Hilfe-Themen ausbilden. BWW führt sie durch.
   Antwort: Ja. Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026.
 - Frage: Wie läuft ein Inhouse-Kurs ab?
-  Antwort: Wir kommen direkt zu euch (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Ihr stellt einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
+  Antwort: Wir kommen direkt zu dir (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Du stellst einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
 - Frage: Kann ich den Kurs online machen?
-  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei euch oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
+  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei dir oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
 
 ## Lehrkräfte-Fortbildung (LKF) – inhouse & offen | BWW
 URL: https://www.multiplikatorenstelle.de/kurse/lehrkraefte-fortbildung/
@@ -312,12 +312,12 @@ Hauptüberschrift: Lehrkräfte-Fortbildung LKF1 / LKF2 / LKF3
 - Frage: Wie oft müssen sich Erste-Hilfe-Lehrkräfte fortbilden?
   Antwort: Innerhalb der Gültigkeit der Lehrberechtigung, mindestens alle drei Jahre, im Umfang von mindestens 16 Unterrichtseinheiten – davon 8 medizinisch-fachlich und 8 pädagogisch (DGUV Grundsatz 304-003).
 - Frage: Was passiert, wenn die Lehrberechtigung abgelaufen ist?
-  Antwort: Dann reichen die 16 Unterrichtseinheiten nicht: Bei abgelaufener Lehrberechtigung ist eine Fortbildung im Umfang von mindestens 32 Unterrichtseinheiten zu absolvieren. Plant die Fortbildung deshalb mit Puffer.
+  Antwort: Dann reichen die 16 Unterrichtseinheiten nicht: Bei abgelaufener Lehrberechtigung ist eine Fortbildung im Umfang von mindestens 32 Unterrichtseinheiten zu absolvieren. Plane die Fortbildung deshalb mit Puffer.
   Antwort: Ja. Für Lehrkräfte des betrieblichen Sanitätsdienstes und Betriebssanitäter gilt dies seit 29.10.2026.
 - Frage: Wie läuft ein Inhouse-Kurs ab?
-  Antwort: Wir kommen direkt zu euch (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Ihr stellt einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
+  Antwort: Wir kommen direkt zu dir (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Du stellst einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
 - Frage: Kann ich den Kurs online machen?
-  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei euch oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
+  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei dir oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
 
 ## Notfalltraining für Pflege, Praxis & Betrieb – inhouse | BWW
 URL: https://www.multiplikatorenstelle.de/kurse/notfalltraining/
@@ -328,9 +328,9 @@ Hauptüberschrift: Notfalltraining
 - Frage: Ersetzt das Notfalltraining die Erste-Hilfe-Ausbildung?
   Antwort: Nein. Das Notfalltraining vertieft und trainiert praxisnah; die anerkannte Erste-Hilfe-Ausbildung als Nachweis für betriebliche Ersthelfende ist ein eigenes Format.
 - Frage: Wie läuft ein Inhouse-Kurs ab?
-  Antwort: Wir kommen direkt zu euch (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Ihr stellt einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
+  Antwort: Wir kommen direkt zu dir (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Du stellst einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
 - Frage: Kann ich den Kurs online machen?
-  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei euch oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
+  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei dir oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
 
 URL: https://www.multiplikatorenstelle.de/kurse/offene-kurse-worbis/
 Offene Erste-Hilfe-Kurse und Einzelplätze in Leinefelde-Worbis online buchen – für Führerschein, Betriebe und private Sicherheit. Alle freien Termine.
@@ -338,13 +338,13 @@ Hauptüberschrift: Einzelplätze einfach online buchen.
 - Frage: Wo finden die offenen Kurse statt?
   Antwort: Die offenen Kurse finden in Präsenz in Leinefelde-Worbis (Eichsfeld) statt. Die genaue Veranstaltungsadresse steht oben im Hinweis, bei jedem Termin auf der Buchungsseite und in deiner Buchungsbestätigung.
 - Frage: Wer kann an den offenen Kursen teilnehmen?
-  Antwort: Alle Interessierten – ob für den Führerschein, als betriebliche Ersthelfende oder privat. Ihr bucht einzelne Plätze zu festen Terminen, ohne selbst eine Gruppe zusammenstellen zu müssen.
+  Antwort: Alle Interessierten – ob für den Führerschein, als betriebliche Ersthelfende oder privat. Du buchst einzelne Plätze zu festen Terminen, ohne selbst eine Gruppe zusammenstellen zu müssen.
 - Frage: Worin liegt der Unterschied zum Inhouse-Kurs?
-  Antwort: Bei offenen Kursen bucht ihr einzelne Plätze an unseren Terminen in Worbis. Beim Inhouse-Kurs kommen wir für eine geschlossene Gruppe direkt zu euch vor Ort (Orte nach Absprache).
+  Antwort: Bei offenen Kursen buchst du einzelne Plätze an unseren Terminen in Worbis. Beim Inhouse-Kurs kommen wir für eine geschlossene Gruppe direkt zu dir vor Ort (Orte nach Absprache).
 - Frage: Kann ich den Kurs online machen?
-  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei euch oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
+  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei dir oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
 - Frage: Was gilt, wenn die letzte Fortbildung länger als zwei Jahre zurückliegt?
-  Antwort: Nach Überschreiten der Zweijahresfrist wird nach der DGUV Regel 100-001 (Ziff. 4.8.3) in der Regel eine erneute Teilnahme an einer Erste-Hilfe-Ausbildung notwendig. Ob in eurem Fall eine Fortbildung genügt, klärt ihr vorab mit eurem Unfallversicherungsträger oder der zuständigen Stelle; wir beraten euch gern bei der Kurswahl.
+  Antwort: Nach Überschreiten der Zweijahresfrist wird nach der DGUV Regel 100-001 (Ziff. 4.8.3) in der Regel eine erneute Teilnahme an einer Erste-Hilfe-Ausbildung notwendig. Ob in deinem Fall eine Fortbildung genügt, klärst du vorab mit deinem Unfallversicherungsträger oder der zuständigen Stelle; wir beraten dich gern bei der Kurswahl.
 
 ## Sanitätshelfer werden: Ausbildung (SanH), 48 UE | BWW
 URL: https://www.multiplikatorenstelle.de/kurse/sanitaetshelfer-ausbildung/
@@ -357,7 +357,7 @@ Hauptüberschrift: Sanitätshelfer-Ausbildung
 - Frage: Was kostet die Sanitätshelfer-Ausbildung?
   Antwort: Der offene Kurs kostet 300 Euro je Teilnehmer:in. Für Gruppen ist eine Inhouse-Schulung über die Anfrage möglich.
 - Frage: Kann ich den Kurs online machen?
-  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei euch oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
+  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei dir oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
 
 ## Schulsanitätsdienst AG (SSD) – inhouse & offen | BWW
 URL: https://www.multiplikatorenstelle.de/kurse/schulsanitaetsdienst/
@@ -368,9 +368,9 @@ Hauptüberschrift: Schulsanitätsdienst AG
 - Frage: Ersetzt der Schulsanitätsdienst die Erste-Hilfe-Ausstattung der Schule?
   Antwort: Nein. Er ergänzt die Erste-Hilfe-Organisation und -Ausstattung der Schule, ersetzt sie aber nicht. Verantwortlich für die Grundausstattung bleibt der Schulträger.
 - Frage: Wie läuft ein Inhouse-Kurs ab?
-  Antwort: Wir kommen direkt zu euch (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Ihr stellt einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
+  Antwort: Wir kommen direkt zu dir (Orte nach Absprache) – in Betrieb, Schule, Kita oder Verein. Du stellst einen geeigneten Raum, das gesamte Übungsmaterial bringen wir mit.
 - Frage: Kann ich den Kurs online machen?
-  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei euch oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
+  Antwort: Nein. Der Kurs lebt von praktischen Übungen und findet in Präsenz statt – vor Ort bei dir oder an unseren Terminen. Digital sind bei uns Buchung, Nachweise und Zertifikate, nicht die Ausbildung selbst.
 
 ## Kursformate und Preise (offene Termine)
 Quelle: öffentliche Terminliste der BWW-Buchung, Stand 31.10.2026. Preise gelten je Person für offene Kurse; Inhouse-Kurse (bei dir vor Ort) auf Anfrage.
