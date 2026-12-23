@@ -117,6 +117,7 @@ function cleanLabel(t) { return anzeigeTitel(t).replace(/\s*\([^)]*\)/g, '').tri
   }
 
   function rowHTML(k) {
+    stilEinfuegen(); // auch ohne Filterleiste (Startseite): sonst belegt der Farbstreifen eine Rasterspalte
     var tags = [];
     if (k.fuehrerschein_geeignet) tags.push('Führerschein');
     if (bgUk(k)) tags.push('BG/UK abrechenbar');
