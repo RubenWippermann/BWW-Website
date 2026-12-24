@@ -43,7 +43,7 @@ BWW eignet sich für Unternehmen, Schulen, Kindertagesstätten, Verwaltungen, Ve
 <!-- BWW-FEED-LLMS:START (auto-generiert) -->
 ## Offene Kurse in Leinefelde-Worbis
 
-Stand: 2026-12-23 (aus dem Buchungssystem). Buchbare Termine: 76.
+Stand: 2026-12-24 (aus dem Buchungssystem). Buchbare Termine: 76.
 Kursort: Nordhäuser Straße 38, 37339 Leinefelde-Worbis
 
 - Betriebliche Erste Hilfe Ausbildung: nächster Termin 16.01.2027, 09:00 Uhr, ab 30 €
