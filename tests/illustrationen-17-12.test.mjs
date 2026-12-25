@@ -8,8 +8,8 @@ test('keine Fotos (m1612, B-BWW, S2-BWW, hero-loop) auf BWW-Seiten', () => {
   const treffer = seiten.filter(p => !p.includes(`${path.sep}shop${path.sep}`) && /m1612|B-BWW-|S2-BWW-|hero-loop/.test(fs.readFileSync(p,'utf8')));
   assert.deepStrictEqual(treffer.map(p=>path.relative(root,p)), []);
 });
-test('Startseite: Illustrations-Hero hero-uebungsraum mit illustriertem Film', () => {
+test('Startseite: Illustrations-Hero, vorgeladen, ohne Foto', () => {
   const h = fs.readFileSync(`${root}/index.html`,'utf8');
-  assert.match(h, /<img class="bww-ill hero-illu" data-film="\/media\/video-uebungsraum\.mp4" src="\/media\/illustrations\/bww\/hero-uebungsraum-1024\.webp"/);
-  assert.match(h, /rel="preload" as="image" href="\/media\/illustrations\/bww\/hero-uebungsraum-1024\.webp"/);
+  assert.match(h, /<img src="\/media\/illustrations\/bww\/start\/hero\.webp" [^>]*alt="Zeichnung: [^"]+" fetchpriority="high">/);
+  assert.match(h, /rel="preload" as="image" href="\/media\/illustrations\/bww\/start\/hero\.webp"/);
 });
