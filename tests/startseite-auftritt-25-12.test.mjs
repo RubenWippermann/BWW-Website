@@ -11,6 +11,13 @@ test('höchstens 8 Abschnitte, eine H1, Skripte mit aktuellem Stand, start.js vo
   for (const p of ['assets/start.js', 'assets/site.js']) assert.ok(H.includes(`/${p}?v=${h8(p)}`), p);
   assert.ok(H.indexOf('/assets/start.js') < H.indexOf('/assets/site.js'));
 });
+test('ausgeblendeter Datenschutzhinweis hält keinen Platz unter dem Fuß frei (site.js setzt sonst eine Fensterhöhe Innenabstand)', () => {
+  assert.ok(H.includes('.privacy-note{display:none!important}body{padding-bottom:0!important}'));
+});
+test('Rollenbilder halten ihre Höhe schon vor dem Nachladen frei: Seitenverhältnis im Stil = Bildmaße', () => {
+  const m = [...H.matchAll(/<div class="buehne"><img [^>]*width="(\d+)" height="(\d+)"/g)]; assert.equal(m.length, 4);
+  m.forEach(([, b, h], i) => assert.ok(H.includes(`.rollen>li:nth-child(${i + 1}){--r:${b}/${h}}`), `Bild ${i + 1}`));
+});
 test('Marker des Terminlaufs vorhanden und gefüllt, kein alter Aufbau (id="live-termine", termin-row)', () => {
   for (const m of ['BWW-START-TERMINE', 'BWW-START-WEG-LK1', 'BWW-START-WEG-LK2', 'BWW-START-WEG-LKF']) assert.ok(zwischen(m), m);
   assert.ok(H.includes('<!-- BWW-START-STIMMEN:START')); assert.ok(!/id="live-termine"|termin-row/.test(H));
