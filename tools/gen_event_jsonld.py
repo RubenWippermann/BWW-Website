@@ -239,8 +239,11 @@ def _fail_closed(args, reason, n_days):
         grund = f"Block {age:.2f}d alt (>= {n_days}d)"
     else:
         grund = "generated_at fehlt/unlesbar (Alter nicht messbar)"
+    ohne = strip(html)
+    if ist_neue_startseite(ohne):
+        ohne = startseite_anwenden(ohne, [], leer=START_LEER)   # auch die sichtbaren Termine nicht veraltet stehen lassen
     with open(target, "w", encoding="utf-8") as f:
-        f.write(strip(html))
+        f.write(ohne)
     if "--stamp" in args:
         sp = args[args.index("--stamp") + 1]
         for p in (sp, os.path.join(os.path.dirname(sp) or ".", "termine-bewegung.json")):
@@ -588,6 +591,107 @@ def llms_nachziehen(target, upcoming):
 def ist_llms(target):
     return os.path.basename((target or "").replace("\\", "/")) == "llms.txt"
 
+# ---- Startseite (Auftritt 25.12.2026): Terminzeilen, naechster Termin je Ausbildungsstufe, eine Rueckmeldung.
+# Eigene Marker statt id="live-termine": Die Terminzeilen haben einen anderen Aufbau als auf den Unterseiten.
+# assets/start.js baut dieselben Zeilen im Browser aus dem Live-Feed (Gleichstand prueft tests/startseite-auftritt-25-12.test.mjs
+# auf gh-pages). Aendert sich hier der Aufbau, dort mitziehen.
+SSTERMINE = ("<!-- BWW-START-TERMINE:START (auto-generiert) -->", "<!-- BWW-START-TERMINE:END -->")
+SSSTIMMEN = ("<!-- BWW-START-STIMMEN:START (auto-generiert) -->", "<!-- BWW-START-STIMMEN:END -->")
+START_WEG = {"LK1": ("LK1",), "LK2": ("LK2",), "LKF": ("LKF", "LKFK")}
+START_LEER = ('<li class="leer">Die Termine lassen sich gerade nicht laden. Ruf uns an: <a href="tel:+4955277487518">05527 7487518</a></li>')
+START_KEINE = '<li class="leer">Gerade steht kein freier Termin fest. <a href="/inhouse-kurse/#anfrage">Frag einen Wunschtermin an.</a></li>'
+FEED_STIMMEN = os.environ.get("BWW_FEED_STIMMEN") or "https://software-wippermann.de/api/bewertungen?org=bww"
+_MON = ["Jan.", "Feb.", "März", "Apr.", "Mai", "Juni", "Juli", "Aug.", "Sep.", "Okt.", "Nov.", "Dez."]
+_WOT = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]
+
+def weg_marker(stufe):
+    return f"<!-- BWW-START-WEG-{stufe}:START (auto-generiert) -->", f"<!-- BWW-START-WEG-{stufe}:END -->"
+
+def ist_neue_startseite(html):
+    return SSTERMINE[0] in html and SSTERMINE[1] in html
+
+def zwischen(html, marker, inhalt):
+    return re.sub(re.escape(marker[0]) + r".*?" + re.escape(marker[1]), lambda _: marker[0] + inhalt + marker[1], html, flags=re.S)
+
+def freie_termine(upcoming):
+    """Kuenftige, buchbare Termine (nicht ausgebucht, nicht abgesagt), nach Datum und Uhrzeit sortiert."""
+    frei = [k for k in upcoming if k.get("buchungs_url") and k.get("datum") and not k.get("ausgebucht")
+            and k.get("eventStatus") in (None, "scheduled")]
+    return sorted(frei, key=lambda x: (x["datum"], x.get("uhrzeit") or ""))
+
+def _tm(d):
+    return f"{int(d[8:10])}. {_MON[int(d[5:7]) - 1]}"
+
+def start_zeitraum(k):
+    """'16. Jan. 2027', '13.–21. März 2027', '31. Jan. – 21. Feb. 2027'"""
+    a, b = k["datum"], k.get("datum_ende") or k["datum"]
+    if a == b:
+        return f"{_tm(a)} {a[:4]}"
+    if a[:7] == b[:7]:
+        return f"{int(a[8:10])}.–{_tm(b)} {b[:4]}"
+    return f"{_tm(a)}{'' if a[:4] == b[:4] else ' ' + a[:4]} – {_tm(b)} {b[:4]}"
+
+def start_unterzeile(k):
+    """Kurstage (bis 4 einzeln, sonst von bis), Uhrzeit, Ort."""
+    tage = sorted({t["datum"] for t in (k.get("termine") or []) if t and t.get("datum")}) or [k["datum"]]
+    ende = k.get("datum_ende") or k["datum"]
+    kurz = lambda d: f"{d[8:10]}.{d[5:7]}."
+    if ende == k["datum"]:
+        wann = f"{_WOT[date.fromisoformat(k['datum']).weekday()]}, {_de(k['datum'])}"
+    elif 1 < len(tage) <= 4 and tage[0][:4] == tage[-1][:4]:
+        wann = ", ".join(kurz(d) for d in tage[:-1]) + " und " + _de(tage[-1])
+    else:
+        wann = f"{_de(k['datum'])} bis {_de(ende)}"
+    teile = [wann]
+    if k.get("uhrzeit"):
+        teile.append(k["uhrzeit"] + (f"–{k['uhrzeit_ende']}" if k.get("uhrzeit_ende") else "") + " Uhr")
+    if k.get("stadt"):
+        teile.append(k["stadt"])
+    frei = k.get("plaetze_frei")
+    if isinstance(frei, int) and frei > 0:
+        teile.append("1 Platz frei" if frei == 1 else f"{frei} Plätze frei")
+    return ", ".join(teile)
+
+def start_preis(k):
+    return f"{int(k['preis'])}\u00a0€" if k.get("preis") is not None else ""
+
+def start_zeilen(frei, limit=4):
+    import html as H
+    e = lambda s: H.escape(s, quote=True).replace("&#x27;", "'")
+    return "".join(
+        f'<li><b class="dat">{_tm(k["datum"])}</b><div class="was"><h3>{e(termin_titel(k))}</h3><p>{e(start_unterzeile(k))}</p></div>'
+        f'<b class="preis">{start_preis(k)}</b><a class="kn2 klein" href="{e(mit_quelle(k["buchungs_url"]))}" '
+        f'aria-label="Platz buchen: {e(termin_titel(k))}, {_tm(k["datum"])}">Platz buchen</a></li>' for k in frei[:limit])
+
+def start_weg(frei, arten):
+    k = next((x for x in frei if x.get("kursart") in arten and x.get("preis") is not None), None)
+    return f"<b>{start_preis(k)} je Person</b><br>{start_zeitraum(k)}" if k else "Termine auf Anfrage"
+
+def start_stimme():
+    """Die aussagekraeftigste (laengste, 60 bis 280 Zeichen) freigegebene Rueckmeldung im Wortlaut; '' wenn keine passt.
+    None = Abruf fehlgeschlagen, dann bleibt der letzte Stand (start.js nimmt eine zurueckgezogene Stimme sofort heraus)."""
+    import html as H
+    try:
+        req = urllib.request.Request(FEED_STIMMEN, headers={"User-Agent": "BWW-Deploy-JSONLD/1.0 (+multiplikatorenstelle.de)"})
+        with urllib.request.urlopen(req, timeout=25) as r:
+            liste = json.load(r)["bewertungen"]
+    except Exception as e:
+        sys.stderr.write(f"[startseite] Rueckmeldungen nicht abrufbar ({e}), letzter Stand bleibt\n")
+        return None
+    texte = [(" ".join(str(b.get("text") or "").split()), str(b.get("name") or "").strip()) for b in liste]
+    texte = [t for t in texte if 60 <= len(t[0]) <= 280]
+    if not texte:
+        return ""
+    text, name = max(texte, key=lambda t: len(t[0]))
+    return (f'<figure class="stimmen"><blockquote>„{H.escape(text, quote=False)}“</blockquote>'
+            f'<figcaption>{H.escape(name or "Teilnehmer:in", quote=False)}, Auszug aus den Rückmeldungen. <a href="/inhouse-kurse/#stimmen">Weitere Rückmeldungen</a></figcaption></figure>')
+
+def startseite_anwenden(html, frei, stimme=None, limit=4, leer=START_KEINE):
+    html = zwischen(html, SSTERMINE, start_zeilen(frei, limit) or leer)
+    for stufe, arten in START_WEG.items():
+        html = zwischen(html, weg_marker(stufe), start_weg(frei, arten))
+    return html if stimme is None else zwischen(html, SSSTIMMEN, stimme)
+
 # Seiten, die KEINE sichtbare Terminliste tragen: dort kein Event-Graph (siehe main). Pfadende, "/"-getrennt.
 OHNE_SICHTBARE_TERMINE = ("kurse/offene-kurse-worbis/index.html",)
 
@@ -649,6 +753,11 @@ def main():
 
     with open(target, encoding="utf-8") as f:
         html = f.read()
+    neue_startseite = ist_neue_startseite(html)
+    if neue_startseite:   # Auszeichnung = genau die sichtbaren Zeilen
+        zeilen = int(args[args.index("--max") + 1]) if "--max" in args else 4
+        frei = freie_termine(LETZTE_UPCOMING)
+        graph["@graph"] = [to_event(k, LETZTE_ORG) for k in frei[:zeilen]]
     global SEITENBILD
     SEITENBILD = seitenbild_aus(html)
     for ev in graph["@graph"]:
@@ -676,7 +785,9 @@ def main():
         out = preis_anwenden(out, fuehrerschein_preis(LETZTE_UPCOMING), naechster_fuehrerschein_termin(LETZTE_UPCOMING))
         out = termine_anwenden(out, LETZTE_UPCOMING, LETZTE_ORG)
     ziel = target.replace("\\", "/")
-    if ziel.endswith("kurse/index.html") or ziel in ("index.html", "site/index.html"):
+    if neue_startseite:
+        out = startseite_anwenden(out, frei, start_stimme(), zeilen)
+    elif ziel.endswith("kurse/index.html") or ziel in ("index.html", "site/index.html"):
         # Kursuebersicht und Startseite ohne Skript: die naechsten Termine mit freien Plaetzen stehen im HTML
         frei = [k for k in LETZTE_UPCOMING if k.get("buchungs_url") and k.get("datum") and not k.get("ausgebucht")
                 and (k.get("eventStatus") in (None, "scheduled"))]

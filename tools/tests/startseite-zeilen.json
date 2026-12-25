@@ -1,0 +1,188 @@
+{
+ "kurse": [
+  {
+   "id": "a2",
+   "eventStatus": "scheduled",
+   "kursart": "EHA",
+   "titel": "Betriebliche Erste Hilfe Ausbildung",
+   "datum": "2027-03-28",
+   "datum_ende": "2027-03-28",
+   "termine": [],
+   "uhrzeit": "09:00",
+   "uhrzeit_ende": "16:30",
+   "stadt": "Leinefelde-Worbis",
+   "ausgebucht": false,
+   "plaetze_frei": 7,
+   "preis": 30,
+   "buchungs_url": "https://software-wippermann.de/buchen/?termin=a2&org=bww"
+  },
+  {
+   "id": "a1",
+   "eventStatus": "scheduled",
+   "kursart": "EHA",
+   "titel": "Betriebliche Erste Hilfe Ausbildung",
+   "datum": "2027-01-16",
+   "datum_ende": "2027-01-16",
+   "termine": [],
+   "uhrzeit": "09:00",
+   "uhrzeit_ende": "16:30",
+   "stadt": "Leinefelde-Worbis",
+   "ausgebucht": false,
+   "plaetze_frei": null,
+   "preis": 30,
+   "buchungs_url": "https://software-wippermann.de/buchen/?termin=a1&org=bww"
+  },
+  {
+   "id": "voll",
+   "eventStatus": "scheduled",
+   "kursart": "EHA",
+   "titel": "Betriebliche Erste Hilfe Ausbildung",
+   "datum": "2027-01-16",
+   "datum_ende": "2027-01-16",
+   "termine": [],
+   "uhrzeit": "09:00",
+   "uhrzeit_ende": "16:30",
+   "stadt": "Leinefelde-Worbis",
+   "ausgebucht": true,
+   "plaetze_frei": null,
+   "preis": 30,
+   "buchungs_url": "https://software-wippermann.de/buchen/?termin=voll&org=bww"
+  },
+  {
+   "id": "weg",
+   "eventStatus": "cancelled",
+   "kursart": "EHA",
+   "titel": "Betriebliche Erste Hilfe Ausbildung",
+   "datum": "2027-01-16",
+   "datum_ende": "2027-01-16",
+   "termine": [],
+   "uhrzeit": "09:00",
+   "uhrzeit_ende": "16:30",
+   "stadt": "Leinefelde-Worbis",
+   "ausgebucht": false,
+   "plaetze_frei": null,
+   "preis": 30,
+   "buchungs_url": "https://software-wippermann.de/buchen/?termin=weg&org=bww"
+  },
+  {
+   "id": "lk1",
+   "eventStatus": "scheduled",
+   "kursart": "LK1",
+   "titel": "Lehrkräfte-Ausbildung – Themenbereich 1 (24 UE) · Kunde GmbH",
+   "datum": "2027-01-31",
+   "datum_ende": "2027-02-21",
+   "termine": [
+    {
+     "datum": "2027-01-31"
+    },
+    {
+     "datum": "2027-02-20"
+    },
+    {
+     "datum": "2027-02-21"
+    }
+   ],
+   "uhrzeit": "09:00",
+   "uhrzeit_ende": "16:30",
+   "stadt": "Leinefelde-Worbis",
+   "ausgebucht": false,
+   "plaetze_frei": null,
+   "preis": 150,
+   "buchungs_url": "https://software-wippermann.de/buchen/?termin=lk1&org=bww"
+  },
+  {
+   "id": "lkf",
+   "eventStatus": "scheduled",
+   "kursart": "LKFK",
+   "titel": "Fortbildung \"Kinder\" & <Praxis>",
+   "datum": "2027-02-06",
+   "datum_ende": "2027-02-07",
+   "termine": [
+    {
+     "datum": "2027-02-06"
+    },
+    {
+     "datum": "2027-02-07"
+    }
+   ],
+   "uhrzeit": "09:00",
+   "uhrzeit_ende": "16:30",
+   "stadt": "Leinefelde-Worbis",
+   "ausgebucht": false,
+   "plaetze_frei": 1,
+   "preis": 100,
+   "buchungs_url": "https://software-wippermann.de/buchen/?termin=lkf&org=bww"
+  },
+  {
+   "id": "901bb0f8779245ad7fd666845d05ad2f",
+   "eventStatus": "scheduled",
+   "kursart": "LBEH",
+   "titel": "Lehrbeauftragter",
+   "datum": "2027-04-17",
+   "datum_ende": "2027-09-19",
+   "termine": [
+    {
+     "datum": "2027-04-17"
+    },
+    {
+     "datum": "2027-04-18"
+    },
+    {
+     "datum": "2027-05-17"
+    },
+    {
+     "datum": "2027-05-18"
+    },
+    {
+     "datum": "2027-06-17"
+    },
+    {
+     "datum": "2027-06-18"
+    }
+   ],
+   "uhrzeit": "09:00",
+   "uhrzeit_ende": "16:30",
+   "stadt": "Leinefelde-Worbis",
+   "ausgebucht": false,
+   "plaetze_frei": null,
+   "preis": 700,
+   "buchungs_url": "https://software-wippermann.de/buchen/?termin=901bb0f8779245ad7fd666845d05ad2f&org=bww"
+  },
+  {
+   "id": "jahr",
+   "eventStatus": "scheduled",
+   "kursart": "LK3",
+   "titel": "Betriebliche Erste Hilfe Ausbildung",
+   "datum": "2027-12-30",
+   "datum_ende": "2028-01-02",
+   "termine": [
+    {
+     "datum": "2027-12-30"
+    },
+    {
+     "datum": "2028-01-02"
+    }
+   ],
+   "uhrzeit": null,
+   "uhrzeit_ende": "16:30",
+   "stadt": "Leinefelde-Worbis",
+   "ausgebucht": false,
+   "plaetze_frei": null,
+   "preis": 30,
+   "buchungs_url": "https://software-wippermann.de/buchen/?termin=jahr&org=bww"
+  }
+ ],
+ "zeilen": [
+  "<li><b class=\"dat\">16. Jan.</b><div class=\"was\"><h3>Betriebliche Erste Hilfe Ausbildung</h3><p>Samstag, 16.01.2027, 09:00–16:30 Uhr, Leinefelde-Worbis</p></div><b class=\"preis\">30 €</b><a class=\"kn2 klein\" href=\"https://software-wippermann.de/buchen/?termin=a1&amp;org=bww&amp;quelle=multiplikatorenstelle\" aria-label=\"Platz buchen: Betriebliche Erste Hilfe Ausbildung, 16. Jan.\">Platz buchen</a></li>",
+  "<li><b class=\"dat\">31. Jan.</b><div class=\"was\"><h3>Lehrkräfte-Ausbildung – Themenbereich 1 (24 UE)</h3><p>31.01., 20.02. und 21.02.2027, 09:00–16:30 Uhr, Leinefelde-Worbis</p></div><b class=\"preis\">150 €</b><a class=\"kn2 klein\" href=\"https://software-wippermann.de/buchen/?termin=lk1&amp;org=bww&amp;quelle=multiplikatorenstelle\" aria-label=\"Platz buchen: Lehrkräfte-Ausbildung – Themenbereich 1 (24 UE), 31. Jan.\">Platz buchen</a></li>",
+  "<li><b class=\"dat\">6. Feb.</b><div class=\"was\"><h3>Fortbildung &quot;Kinder&quot; &amp; &lt;Praxis&gt;</h3><p>06.02. und 07.02.2027, 09:00–16:30 Uhr, Leinefelde-Worbis, 1 Platz frei</p></div><b class=\"preis\">100 €</b><a class=\"kn2 klein\" href=\"https://software-wippermann.de/buchen/?termin=lkf&amp;org=bww&amp;quelle=multiplikatorenstelle\" aria-label=\"Platz buchen: Fortbildung &quot;Kinder&quot; &amp; &lt;Praxis&gt;, 6. Feb.\">Platz buchen</a></li>",
+  "<li><b class=\"dat\">28. März</b><div class=\"was\"><h3>Betriebliche Erste Hilfe Ausbildung</h3><p>Sonntag, 28.03.2027, 09:00–16:30 Uhr, Leinefelde-Worbis, 7 Plätze frei</p></div><b class=\"preis\">30 €</b><a class=\"kn2 klein\" href=\"https://software-wippermann.de/buchen/?termin=a2&amp;org=bww&amp;quelle=multiplikatorenstelle\" aria-label=\"Platz buchen: Betriebliche Erste Hilfe Ausbildung, 28. März\">Platz buchen</a></li>",
+  "<li><b class=\"dat\">17. Apr.</b><div class=\"was\"><h3>Lehrbeauftragter (berufsbegleitend an Wochenenden)</h3><p>17.04.2027 bis 19.09.2027, 09:00–16:30 Uhr, Leinefelde-Worbis</p></div><b class=\"preis\">700 €</b><a class=\"kn2 klein\" href=\"https://software-wippermann.de/buchen/?termin=901bb0f8779245ad7fd666845d05ad2f&amp;org=bww&amp;quelle=multiplikatorenstelle\" aria-label=\"Platz buchen: Lehrbeauftragter (berufsbegleitend an Wochenenden), 17. Apr.\">Platz buchen</a></li>",
+  "<li><b class=\"dat\">30. Dez.</b><div class=\"was\"><h3>Betriebliche Erste Hilfe Ausbildung</h3><p>30.12.2027 bis 02.01.2028, Leinefelde-Worbis</p></div><b class=\"preis\">30 €</b><a class=\"kn2 klein\" href=\"https://software-wippermann.de/buchen/?termin=jahr&amp;org=bww&amp;quelle=multiplikatorenstelle\" aria-label=\"Platz buchen: Betriebliche Erste Hilfe Ausbildung, 30. Dez.\">Platz buchen</a></li>"
+ ],
+ "weg": {
+  "LK1": "<b>150 € je Person</b><br>31. Jan. – 21. Feb. 2027",
+  "LK2": "Termine auf Anfrage",
+  "LKF": "<b>100 € je Person</b><br>6.–7. Feb. 2027"
+ }
+}
