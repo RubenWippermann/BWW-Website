@@ -3,7 +3,8 @@
 (function () {
   "use strict";
   var mm = window.matchMedia, cn = navigator.connection;
-  if (!mm || mm("(prefers-reduced-motion: reduce)").matches || (cn && cn.saveData) || !("IntersectionObserver" in window)) return;
+  /* dunkel: Die Filme haben einen weißen Grund, dort bleibt die freigestellte Zeichnung stehen */
+  if (!mm || mm("(prefers-reduced-motion: reduce)").matches || mm("(prefers-color-scheme: dark)").matches || (cn && cn.saveData) || !("IntersectionObserver" in window)) return;
 
   Array.prototype.forEach.call(document.querySelectorAll("img[data-film]"), function (img) {
     var box = document.createElement("span");

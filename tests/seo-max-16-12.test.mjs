@@ -20,7 +20,7 @@ test('jede Kursseite hat oben einen Antwortabsatz (40–60 Wörter) und eine Fak
   const kurse = seiten.filter((r) => r.startsWith('/kurse/') && r !== '/kurse/');
   assert.ok(kurse.length >= 20);
   for (const r of kurse) {
-    const h = lies(r);
+    const h = lies(r).replace(/<svg.*?<\/svg>/gs, '').replace(/&nbsp;/g, ' ');
     const m = h.match(/<p class="aeo-antwort">([^<]*)<\/p>/);
     assert.ok(m, `${r}: Antwortabsatz fehlt`);
     const w = unescape(m[1]).trim().split(/\s+/).length;

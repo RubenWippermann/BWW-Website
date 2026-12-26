@@ -7,7 +7,7 @@ const R = new URL('..', import.meta.url).pathname;
 const dateien = ['llms-full.txt', 'llms.txt'];
 for (const d of ['kurse', 'wissen', 'standorte']) for (const n of readdirSync(join(R, d))) if (existsSync(join(R, d, n, 'index.html'))) dateien.push(`${d}/${n}/index.html`);
 dateien.push('wissen/index.html');
-const text = (f) => readFileSync(join(R, f), 'utf8').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+const text = (f) => readFileSync(join(R, f), 'utf8').replace(/&shy;|<span class="fest">(.*?)<\/span>/g, '$1').replace(/&nbsp;/g, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
 // verbotene Formulierungen: 20 als nackte Obergrenze ohne Ausbildungshelfer im selben Satz
 const nackt = /(?:höchstens|maximal|max\.|bis zu|keinesfalls über) 20 (?:Teilnehmende|Personen|Plätze)/gi;
 test('keine nackte Obergrenze 20 ohne Ausbildungshelfer im Umfeld', () => {

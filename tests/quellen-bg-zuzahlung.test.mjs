@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-const lies = (p) => readFileSync(new URL('../' + p, import.meta.url), 'utf8');
+const lies = (p) => readFileSync(new URL('../' + p, import.meta.url), 'utf8').replace(/&shy;|<span class="fest">(.*?)<\/span>/g, '$1').replace(/&nbsp;/g, ' ');
 test('Zuzahlung Krankentransport: Höhe und Quelle § 60/61 SGB V', () => {
   const s = lies('wissen/kosten-rettungsdienst-krankenwagen/index.html');
   const notfall = s.split('<h2>Der medizinische Notfall</h2>')[1].split('<h2>')[0];

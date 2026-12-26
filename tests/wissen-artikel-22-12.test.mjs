@@ -4,7 +4,7 @@ import { readFileSync, existsSync } from 'node:fs';
 // Zwei neue Wissensartikel 22.12. (Suchanfragen ohne passende Seite, Zielgruppe Betriebe/Ausbilder/Lehrkräfte)
 const root = process.env.ROOT ?? new URL('..', import.meta.url).pathname;
 const slugs = ['ersthelfer-und-brandschutzhelfer', 'erste-hilfe-material-kostenlos'];
-const lies = p => readFileSync(`${root}/${p}`, 'utf8');
+const lies = p => readFileSync(`${root}/${p}`, 'utf8').replace(/&shy;|<span class="fest">(.*?)<\/span>/g, '$1').replace(/&nbsp;/g, ' ');
 for (const s of slugs) {
   test(`${s}: Seite mit FAQ, JSON-LD, Kurs-Kasten, BWW-Telefon, Illustration`, () => {
     assert.ok(existsSync(`${root}/wissen/${s}/index.html`));
@@ -18,8 +18,8 @@ for (const s of slugs) {
     assert.match(h, new RegExp(`<link rel="canonical" href="https://www.multiplikatorenstelle.de/wissen/${s}/">`));
     assert.match(h, /<aside class="kurs-kasten"[\s\S]*tel:\+4955277487518[\s\S]*05527 7487518/);
     assert.doesNotMatch(h, /7488495|personal-paramedic\.de|erstehilfe-duderstadt|erstehilfekurse\.online/);
-    assert.match(h, /<img class="bww-ill" src="\/media\/illustrations\/bww\/[a-z0-9-]+\.webp"/);
-    const img = h.match(/src="(\/media\/illustrations\/bww\/[a-z0-9-]+\.webp)"/)[1];
+    assert.match(h, /<img [^>]*class="bww-ill" src="\/media\/illustrations\/bww\/(?:frei\/)?[a-z0-9-]+\.webp"/);
+    const img = h.match(/src="(\/media\/illustrations\/bww\/(?:frei\/)?[a-z0-9-]+\.webp)"/)[1];
     assert.ok(existsSync(`${root}${img}`), img);
     assert.doesNotMatch(h, /\b(beste[nrs]?|führende[nr]?|Nr\. ?1)\b/i);
     const t = h.match(/<title>(.*?)<\/title>/)[1];

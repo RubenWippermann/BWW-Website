@@ -74,50 +74,8 @@ function cleanLabel(t) { return anzeigeTitel(t).replace(/\s*\([^)]*\)/g, '').tri
   };
   function artFarbe(code) { var e = KURS_STIL[code]; return e ? e[0] : '#4b5563'; }
   function artKurz(k) { var e = KURS_STIL[k.kursart]; return e ? e[1] : cleanLabel(k.titel).slice(0, 22); }
-  var ANSICHT_CSS = '' +
-    '.termin-row{position:relative}' +
-    'html:root:root:root body main .termin-item .termin-art{color:var(--kc)!important;font-weight:700}' +
-    '.termin-streifen{position:absolute;left:0;top:0;bottom:0;width:6px;border-radius:var(--glas-radius,12px) 0 0 var(--glas-radius,12px);pointer-events:none}' +
-    '.termin-item{display:block}.termin-item.has-hosp .termin-row{padding-bottom:3.2rem}' +
-    '.termin-item.has-hosp{position:relative}' +
-    '.termin-item .termin-hospitieren{position:absolute;left:1.2rem;bottom:.35rem;margin:0;min-height:44px;z-index:1;font-weight:600;text-decoration:underline;text-underline-offset:3px}' +
-    '.termin-item .termin-hospitieren:hover{text-decoration-thickness:2px}' +
-    '.tf-ansicht{display:inline-flex;border:1px solid var(--bww-line,#d9e5dd);border-radius:var(--r-m,10px);overflow:hidden;background:#fff}' +
-    '.tf-ansicht button{font:inherit;font-weight:600;min-height:44px;min-width:44px;padding:.5rem 1rem;border:0;background:#fff;color:#16321f;cursor:pointer}' +
-    '.tf-ansicht button[aria-pressed=true]{background:#16321f;color:#fff}' +
-    '.tf-ansicht button:focus-visible,.tk-nav button:focus-visible,.tk-tag-btn:focus-visible{outline:3px solid #25704e;outline-offset:2px}' +
-    '.termine-filter.tf-v2 .tf-ansicht{grid-column:1/-1;justify-self:start}' +
-    '.tk-leg{margin:0 0 .8rem}.tk-leg summary{display:flex;align-items:center;min-height:44px;cursor:pointer;font-weight:600;font-size:.9rem;color:#16321f}.tk-leg summary:focus-visible{outline:3px solid #25704e;outline-offset:2px}.tk-legende{display:flex;flex-wrap:wrap;gap:.2rem .7rem;margin:0 0 .7rem;padding:0;list-style:none;font-size:.8rem;color:#16321f}' +
-    '.tk-legende li{display:inline-flex;align-items:center;gap:.4rem}' +
-    '.tk-punkt{width:12px;height:12px;border-radius:3px;flex:none}' +
-    '.tk-hinweis{margin:0 0 .9rem;font-size:var(--t-s,.9rem);color:#3b4a43}' +
-    '.tk{margin:0 0 1rem}.tk[hidden],html:root .termine-rows[hidden]{display:none!important}' +
-    '.tk-nav{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-bottom:.5rem}' +
-    '.tk-nav button{font:inherit;font-weight:600;min-height:44px;min-width:44px;border:1px solid var(--bww-line,#d9e5dd);border-radius:var(--r-m,10px);background:#fff;color:#16321f;cursor:pointer}' +
-    '.tk-nav button:disabled{opacity:.4;cursor:default}' +
-    '.tk-monat{margin:0;font-size:1.1rem;font-weight:700;color:#16321f}' +
-    '.tk-grid{width:100%;border-collapse:separate;border-spacing:3px;table-layout:fixed}' +
-    '.tk-grid th{font-size:.78rem;font-weight:600;color:#3b4a43;padding:.2rem 0;text-align:center}' +
-    '.tk-grid td{padding:0;height:58px;vertical-align:top}' +
-    '.tk-tag-btn,.tk-tag-leer{display:flex;flex-direction:column;align-items:stretch;gap:2px;width:100%;height:100%;min-height:58px;padding:3px;border-radius:8px;box-sizing:border-box;font:inherit;text-align:left}' +
-    '.tk-tag-btn{border:1px solid var(--bww-line,#d9e5dd);background:#fff;color:#16321f;cursor:pointer}' +
-    '.tk-tag-btn[aria-pressed=true]{border:2px solid #16321f;padding:2px;background:#f3f7f5}' +
-    '.tk-tag-leer{color:#5b6a63;border:1px solid transparent}' +
-    '.tk-nr{font-size:.78rem;font-weight:700;line-height:1}' +
-    '.tk-m{display:block;font-size:10px;font-weight:700;line-height:1.25;color:#fff;border-radius:4px;padding:1px 3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}' +
-    '.tk-m.voll{background:#fff!important;border:1px dashed currentColor}' +
-    '.tk-k,.tk-v{display:none}.tk-mehr{font-size:10px;font-weight:700;color:#3b4a43}' +
-    '.tk-tag-kopf{margin:1rem 0 .6rem;font-size:1.05rem;font-weight:700;color:#16321f}' +
-    '.tk-tag-liste{display:grid;gap:.8rem}' +
-    '@media(min-width:720px){.tk-grid td{height:92px}.tk-tag-btn,.tk-tag-leer{min-height:92px;padding:4px}.tk-c{display:none}.tk-k,.tk-v{display:inline}.tk-m{font-size:11.5px}.tk-grid th{font-size:.85rem}}' +
-    '@media(prefers-reduced-motion:reduce){.termin-item *{transition:none!important}}';
-  function stilEinfuegen() {
-    if (document.getElementById('termin-ansicht-css')) return;
-    var st = document.createElement('style'); st.id = 'termin-ansicht-css'; st.appendChild(document.createTextNode(ANSICHT_CSS)); document.head.appendChild(st);
-  }
 
   function rowHTML(k) {
-    stilEinfuegen(); // auch ohne Filterleiste (Startseite): sonst belegt der Farbstreifen eine Rasterspalte
     var tags = [];
     if (k.fuehrerschein_geeignet) tags.push('Führerschein');
     if (bgUk(k)) tags.push('BG/UK abrechenbar');
@@ -134,7 +92,7 @@ function cleanLabel(t) { return anzeigeTitel(t).replace(/\s*\([^)]*\)/g, '').tri
     var ort = (k.adresse || k.stadt || '');                                   // Feed-Adresse, Fallback auf Stadt
     var inner =
       '<span class="termin-date"><b>' + fmtBlocks(k) + '</b>' + (zeit ? '<small>' + zeit + '</small>' : '') + '</span>' +
-      '<span class="termin-info"><b>' + esc(anzeigeTitel(k.titel)) + '</b><small>' + tags.filter(Boolean).map(esc).join(' · ') + '</small>' + (ort ? '<small class="termin-ort" style="display:block;margin-top:.15rem"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> ' + esc(ort) + '</small>' : '') + '</span>' +
+      '<span class="termin-info"><b>' + esc(anzeigeTitel(k.titel)) + '</b><small>' + tags.filter(Boolean).map(esc).join(' · ') + '</small>' + (ort ? '<small class="termin-ort"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> ' + esc(ort) + '</small>' : '') + '</span>' +
       '<span class="termin-meta"><b>' + preis + '</b><small>' + (voll ? 'Ausgebucht' : 'Termin ansehen / buchen') + '</small></span>';
     // Hospitation: eigenes Feld im Feed, noch nicht im Software-Deploy — fehlt es, erscheint
     // hier nichts (kein Rückfall, kein geratener Link), bis der Software-Branch live ist.
@@ -152,11 +110,11 @@ function cleanLabel(t) { return anzeigeTitel(t).replace(/\s*\([^)]*\)/g, '').tri
     if (voll) {
       // Ausgebucht: echte Warteliste (POST /api/warteliste), kein Link zur Buchung, keine Hospitation
       return '<div class="termin-item" data-kid="' + esc(k.id || '') + '"><div class="termin-row is-full">' + inner +
-        '<button type="button" class="termin-cta waitlist-toggle" data-termin="' + esc(k.id) + '" data-titel="' + esc(anzeigeTitel(k.titel)) + '" data-datum="' + esc(fmtRange(k)) + (k.stadt ? ' · ' + esc(k.stadt) : '') + '">Warteliste →</button></div></div>';
+        '<button type="button" class="termin-cta waitlist-toggle" data-termin="' + esc(k.id) + '" data-titel="' + esc(anzeigeTitel(k.titel)) + '" data-datum="' + esc(fmtRange(k)) + (k.stadt ? ' · ' + esc(k.stadt) : '') + '">Warteliste</button></div></div>';
     }
     return '<div class="termin-item' + (hosp ? ' has-hosp' : '') + '" data-kid="' + esc(k.id || '') + '"><a class="termin-row" href="' + esc(burl) + '"' +
       ' data-termin-id="' + esc(k.id || '') + '" data-titel="' + esc(cleanLabel(k.titel) || '') + '">' + inner +
-      '<span class="termin-cta">Buchen →</span></a>' + hosp + '</div>';
+      '<span class="termin-cta">Platz buchen</span></a>' + hosp + '</div>';
   }
 
   var EMPTY_MSG = '<p class="termine-empty">Aktuell sind hier keine offenen Termine gelistet. Fragt gern einen Wunschtermin oder <a href="/inhouse-kurse/">Inhouse-Kurs</a> an.</p>';
@@ -296,7 +254,6 @@ function cleanLabel(t) { return anzeigeTitel(t).replace(/\s*\([^)]*\)/g, '').tri
         (showStadt ? '<select class="tf-stadt' + (showArt ? '' : ' tf-full') + '" aria-label="Nach Ort filtern"><option value="">Alle Orte</option>' + stadtKeys.map(function (s) { return '<option value="' + esc(s) + '">' + esc(s) + '</option>'; }).join('') + '</select>' : '') +
         (hasBg ? '<label class="tf-bg"><input type="checkbox" class="tf-bgchk"> Nur BG/UK-abrechenbar</label>' : '') + '<span class="tf-ansicht" role="group" aria-label="Ansicht wählen"><button type="button" data-ansicht="liste" aria-pressed="true">Liste</button><button type="button" data-ansicht="kalender" aria-pressed="false">Kalender</button></span><span class="tf-count" aria-live="polite"></span></div>';
     }
-    stilEinfuegen();
     el.innerHTML = bar + '<details class="tk-leg"><summary>Farben erklären</summary><ul class="tk-legende" aria-label="Farben der Kursarten"></ul></details>' +
       '<p class="tk-hinweis">Hospitieren für angehende Ausbilder:innen: bei freien Terminen über den Link „Hospitieren“.</p>' +
       '<div class="termine-rows"></div><div class="tk" hidden></div>';
@@ -309,7 +266,7 @@ function cleanLabel(t) { return anzeigeTitel(t).replace(/\s*\([^)]*\)/g, '').tri
       var f = all.filter(function (k) { return passtArt(k, a) && (!s || k.stadt === s) && (!bg || bgUk(k)); });
       var tok = rowsEl.__tok = (rowsEl.__tok || 0) + 1;
       if (f.length) fillRows(rowsEl, f, tok);
-      else rowsEl.innerHTML = '<p class="termine-empty">Für diese Auswahl sind aktuell keine Termine frei. <a href="/inhouse-kurse/">Wunschtermin anfragen →</a></p>';
+      else rowsEl.innerHTML = '<p class="termine-empty">Für diese Auswahl sind aktuell keine Termine frei. <a href="/inhouse-kurse/">Wunschtermin anfragen</a></p>';
       if (countEl) countEl.textContent = f.length + (f.length === 1 ? ' Termin' : ' Termine');
       legendeBauen(el.querySelector('.tk-legende'), f);
       kalFilter = f; if (ansicht === 'kalender') kalBauen(el.querySelector('.tk'), f);
@@ -346,7 +303,7 @@ function cleanLabel(t) { return anzeigeTitel(t).replace(/\s*\([^)]*\)/g, '').tri
       var all = (data && data.kurse) ? data.kurse : [];
       if (art.length) {
         all = all.filter(function (k) { return art.indexOf(String(k.kursart || '')) !== -1; });
-        if (!all.length) { el.innerHTML = '<p class="termine-empty">Für dieses Format sind aktuell keine offenen Termine gelistet. Als Inhouse-Kurs jederzeit buchbar — <a href="#anfrage">Wunschtermin anfragen →</a></p>'; return; }
+        if (!all.length) { el.innerHTML = '<p class="termine-empty">Für dieses Format sind aktuell keine offenen Termine gelistet. Als Inhouse-Kurs jederzeit buchbar — <a href="#anfrage">Wunschtermin anfragen</a></p>'; return; }
         var shown = limit > 0 ? all.slice(0, limit) : all;
         if (shown.length > CHUNK_FIRST) { el.innerHTML = '<div style="display:contents"></div>'; var box = el.firstChild; fillRows(box, shown, box.__tok = 1); }
         else el.innerHTML = shown.map(rowHTML).join('');
@@ -356,7 +313,7 @@ function cleanLabel(t) { return anzeigeTitel(t).replace(/\s*\([^)]*\)/g, '').tri
       if (limit > 0) { el.innerHTML = all.slice(0, limit).map(rowHTML).join(''); return; }
       renderWithFilter(el, all);
     }).catch(function () {
-      el.innerHTML = '<p class="termine-empty">Termine konnten gerade nicht geladen werden. Bitte später erneut versuchen oder <a href="/inhouse-kurse/">Wunschtermin anfragen →</a></p>';
+      el.innerHTML = '<p class="termine-empty">Termine konnten gerade nicht geladen werden. Bitte später erneut versuchen oder <a href="/inhouse-kurse/">Wunschtermin anfragen</a></p>';
     });
   }
 

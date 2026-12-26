@@ -1,17 +1,3 @@
-
-// Mobil-Menü per Escape schliessen — der Öffnen/Schliessen-Knopf selbst ist über
-// den Klick (inline onclick im HTML, siehe Header) erreichbar, aber ein Tastatur-
-// Mensch, der das geöffnete Menü verlassen will, musste bisher komplett durch alle
-// Nav-Links zurücktabben. Beide bestehenden Modals (Warteliste, Formular-Erfolg)
-// haben diesen Escape-Handler längst — dem Menü fehlte er als einzigem Overlay.
-document.addEventListener('keydown', function (e) {
-  if (e.key === 'Escape' && document.body.classList.contains('menu-open')) {
-    document.body.classList.remove('menu-open');
-    var btn = document.querySelector('.menu-toggle');
-    if (btn) { btn.setAttribute('aria-expanded', 'false'); btn.setAttribute('aria-label', 'Menü öffnen'); btn.focus(); }
-  }
-});
-
 function escapeHtml(s){return String(s||'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));}
 function asInt(id, fallback=0){const el=document.getElementById(id);const n=parseInt(el?.value||fallback,10);return Number.isFinite(n)?n:fallback;}
 
@@ -71,7 +57,7 @@ function calculateDguv(){
   el.innerHTML=`
     <div class="metric"><span>Betriebliche Ersthelfer</span>${tag('Pflicht','is-pflicht')}<b>${firstAid}</b><small>gesetzliches Minimum nach DGUV Vorschrift 1 § 26 – bis 20 anwesende Versicherte 1 Person, darüber ${industry==='admin'?'5':'10'} %</small></div>
     <div class="metric"><span>Ersthelfer einplanen</span>${tag('Empfehlung','is-tipp')}<b>${firstAidPlan}</b><small>damit die geforderte Zahl in jeder Schicht bzw. jedem getrennten Bereich wirklich anwesend ist – zusätzlich Reserve für Urlaub und Krankheit einplanen</small></div>
-    <div class="metric"><span>Verbandkästen</span>${tag('Pflicht','is-pflicht')}<b class="is-text">${kastenText(kits)}</b><small>nach ASR A4.3 / DGUV Information 204-022, gestaffelt nach Betriebsart. Ein großer Kasten (DIN 13169) ist durch zwei kleine (DIN 13157) ersetzbar.</small></div>
+    <div class="metric"><span>Verbandkästen</span>${tag('Pflicht','is-pflicht')}<b class="is-text">${kastenText(kits)}</b><small>nach ASR A4.3 / DGUV Information <span class="fest">204-022</span>, gestaffelt nach Betriebsart. Ein großer Kasten (DIN 13169) ist durch zwei kleine (DIN 13157) ersetzbar.</small></div>
     <div class="metric"><span>Betriebssanitäter</span>${tag(bsan?'Pflicht':(bsanBedingt?'Bedingte Pflicht':'Keine Pflicht'),bsanBedingt?'is-richtwert':'is-pflicht')}<b class="${bsan?'':'is-text'}">${bsan?bsan:(bsanBedingt?'prüfen':'nein')}</b><small>${bsan?'erforderlich nach DGUV Vorschrift 1 § 27':(bsanBedingt?'§ 27 verlangt Sanitätspersonal auch bei 1500 oder weniger, aber mehr als 250 anwesenden Versicherten – <strong>wenn Art, Schwere und Zahl der Unfälle den Einsatz erfordern</strong>. Das ist anhand eures Unfallgeschehens zu beurteilen.':'nach DGUV Vorschrift 1 § 27 nicht gefordert – Baustellen ab mehr als 100, sonstige Betriebsstätten ab mehr als 1500 Versicherten, dazwischen ab mehr als 250 abhängig vom Unfallgeschehen.')}</small></div>
     <div class="metric"><span>Brandschutzhelfer</span>${tag('Richtwert','is-richtwert')}<b>${fire}</b><small>ASR A2.2: bei normaler Brandgefährdung sind in der Regel 5 % ausreichend – maßgeblich ist die Gefährdungsbeurteilung</small></div>
     <div class="metric"><span>Evakuierungshelfer</span>${tag('Richtwert','is-richtwert')}<b>${evac}</b><small>Orientierungswert, <strong>keine gesetzliche Quote</strong>. Die ASR A2.3 verlangt Räumungshelfer, nennt aber keine Prozentzahl – die konkrete Zahl folgt aus eurer Gefährdungsbeurteilung (Gebäudegröße, Fluchtwege, Schichtbetrieb, ortsunkundige Personen).</small></div>
@@ -165,114 +151,6 @@ function applyKnowledgeFilter(){var si=document.getElementById('kbSearch');var q
 
 document.addEventListener('DOMContentLoaded',()=>{if(document.getElementById('calcResult'))calculateDguv();initCompliance();renderGame();renderNotruf();if(document.querySelector('.filter-bar')){try{var _q=new URLSearchParams(location.search).get('q');var _si=document.getElementById('kbSearch');if(_q&&_si)_si.value=_q;}catch(e){}filterKnowledge('all');}});
 
-/* Dezenter Datenschutz-Hinweis (keine Tracking-Cookies; merkt Dismiss via localStorage).
-   DESIGN-NACHTAUDIT-5 (29.09.): fest positioniert (.privacy-note, styles.css) — bei
-   Kursseiten mit langem Hero-Text rutscht der zweite Hero-Button (.hero-actions .btn.ghost)
-   auf schmalen Screens (≤560px) noch in den ersten Bildschirm und wird vom Hinweis
-   überlappt. Die Position selbst NICHT angefasst (mehrfach vorsichtig nachjustiert,
-   deckt bereits den Sticky-Bar-Fall bottom:130px ab — ein weiterer Zahlendreh riskiert,
-   den gelösten Fall wieder aufzureißen). Stattdessen: der Hinweis ist rein informativ
-   (keine Cookie-EINWILLIGUNG nötig, die Seite setzt ohnehin keine Tracking-Cookies) und
-   verschwindet jetzt von selbst nach 8 Sekunden, statt dauerhaft im Weg zu stehen — ohne
-   `localStorage`-Vermerk, damit er beim nächsten Besuch wieder kurz erscheint. */
-(function(){try{if(localStorage.getItem('bww-privacy-ok'))return;}catch(e){}
-var b=document.createElement('div');b.className='privacy-note';b.setAttribute('role','region');b.setAttribute('aria-label','Datenschutzhinweis');
-b.innerHTML='<span>Diese Website nutzt <b>keine Tracking-Cookies</b>. Mehr in der <a href="/datenschutz/">Datenschutzerklärung.</a></span><button type="button">Verstanden</button>';
-var bd=document.body,ro=null,auto=null;
-/* Layout 20.12.: Gibt es die Buchungsleiste, wird der Hinweis Teil davon (eine Leiste statt zwei gestapelter); unten bleibt Platz frei. */
-var sb=document.querySelector('.sticky-book');
-function pad(){var r=(sb||b).getBoundingClientRect();bd.style.paddingBottom=Math.max(0,Math.ceil(window.innerHeight-r.top))+'px';}
-function gone(){clearTimeout(auto);if(ro)ro.disconnect();if(sb){sb.classList.remove('mit-hinweis');}else{window.removeEventListener('resize',pad);bd.style.paddingBottom='';}b.remove();}
-function arm(){auto=setTimeout(function(){if(b.contains(document.activeElement)){arm();return;}gone();},8000);}
-b.querySelector('button').addEventListener('click',function(){gone();try{localStorage.setItem('bww-privacy-ok','1');}catch(e){}});
-function zeige(){if(bd){if(sb){sb.classList.add('mit-hinweis');sb.insertBefore(b,sb.firstChild);}else bd.insertBefore(b,bd.firstChild);pad();if(window.ResizeObserver){ro=new ResizeObserver(pad);ro.observe(sb||b);}window.addEventListener('resize',pad);arm();}}
-/* erst nach load + Leerlauf: sonst erzwingt getBoundingClientRect beim Parsen ein frühes Layout (Ladezeit mobil 16.12.) */
-function spaet(){(window.requestIdleCallback||function(f){setTimeout(f,300)})(zeige,{timeout:2500});}
-if(document.readyState==='complete')spaet();else window.addEventListener('load',spaet,{once:true});})();
-
-/* Dezente Scroll-Reveals (progressive Enhancement, respektiert reduce-motion, Sicherheits-Fallback) */
-(function(){
-  var root=document.documentElement;
-  if(!('IntersectionObserver' in window))return;                 // ohne Support: Inhalt bleibt sichtbar
-  try{if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;}catch(e){}
-  function start(){
-    var targets=document.querySelectorAll('main .section, main .section-soft');
-    if(!targets.length)return;
-    if(location.hash && location.hash.length>1)return;   // Deep-Link (#anker): nichts ausblenden, Inhalt sofort sichtbar
-    root.classList.add('reveal-on');
-    var io=new IntersectionObserver(function(entries){
-      entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-visible');io.unobserve(e.target);}});
-    },{rootMargin:'0px 0px -8% 0px',threshold:0.04});
-    targets.forEach(function(t){io.observe(t);});
-    setTimeout(function(){targets.forEach(function(t){t.classList.add('is-visible');});},2000); // Fallback: nie dauerhaft ausgeblendet
-  }
-  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
-})();
-
-/* Mobile-Nav: flache Links in aufklappbare Gruppen (Progressive Enhancement).
-   Desktop bleibt via CSS (display:contents) flach; ohne JS bleibt das flache Menü. */
-(function(){
-  var MQ='(min-width: 1201px)';                                   // >1200 = Desktop-Nav (Burger ist ≤1200 aktiv)
-  function isDesktop(){try{return matchMedia(MQ).matches;}catch(e){return true;}}
-  /* Auf Desktop MÜSSEN die <details> offen sein: ein geschlossenes <details> blendet in WebKit/Safari
-     seine Nicht-<summary>-Kinder aus (display:contents hebt das NICHT auf) — sonst fehlt die Nav.
-     Auf Mobil bleibt das Akkordeon: geschlossen, nur die aktive Gruppe offen. */
-  function syncOpen(){
-    var d=isDesktop(),g=document.querySelectorAll('.site-header nav .nav-group');
-    for(var i=0;i<g.length;i++){g[i].open = d ? true : !!g[i].querySelector('a.active');}
-  }
-  function groupNav(){
-    var nav=document.querySelector('.site-header nav');
-    if(!nav||nav.dataset.grouped)return;
-    var groups=[
-      {label:'Kursangebot',hrefs:['/kurse/','/inhouse-kurse/','/kurse/offene-kurse-worbis/','/standorte/']},
-      {label:'Service',hrefs:['/arbeitsschutz-check/','/wissen/','/dozent-werden/']}
-    ];
-    groups.forEach(function(g){
-      var links=[];
-      g.hrefs.forEach(function(h){var a=nav.querySelector('a[href="'+h+'"]');if(a)links.push(a);});
-      if(links.length<2)return;
-      var d=document.createElement('details');d.className='nav-group';
-      var sm=document.createElement('summary');sm.textContent=g.label;d.appendChild(sm);
-      nav.insertBefore(d,links[0]);
-      links.forEach(function(a){if(a.classList.contains('active'))sm.classList.add('is-active');d.appendChild(a);});
-    });
-    nav.dataset.grouped='1';
-    syncOpen();                                                   // Startzustand je Viewport
-    try{matchMedia(MQ).addEventListener('change',syncOpen);}catch(e){try{matchMedia(MQ).addListener(syncOpen);}catch(e2){}}
-  }
-  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',groupNav);else groupNav();
-})();
-
-/* Buchungsleiste auf Tablet/kleinem Desktop erst nach etwas Scrollen zeigen (überdeckt sonst beim Laden Inhalte, SW3/SW5 04.10.) */
-(function(){function f(){document.body.classList.toggle('sb-scrolled',(window.scrollY||0)>240);}window.addEventListener('scroll',f,{passive:true});f();})();
-/* Schwebende Leiste "Freie Termine / Inhouse anfragen" ausblenden, solange die Terminliste
-   im Bild ist — sonst liegt sie auf dem "Buchen"-Pill der gerade unten stehenden Karte. */
-(function(){
-  var l=document.getElementById('live-termine');
-  if(!l||!('IntersectionObserver' in window))return;
-  new IntersectionObserver(function(e){document.body.classList.toggle('sb-in-list',e[0].isIntersecting);}).observe(l);
-})();
-
-/* anim3: Bilder unterhalb des ersten Bildschirms blenden nach dem Laden ein; ohne JS/bei reduced-motion unveraendert sichtbar */
-(function(){
-  var r=document.documentElement;
-  try{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;}catch(e){return;}
-  function go(){
-    var vh=window.innerHeight,sk='.hero,.page-hero,.carousel,.course-carousel,[class*=slider],[class*=logo],.brand,header,footer',
-        imgs=[].filter.call(document.querySelectorAll('main img[loading="lazy"][width][height]'),function(i){
-          return !i.closest(sk)&&!(i.complete&&i.naturalWidth)&&i.getBoundingClientRect().top>vh;});
-    imgs.forEach(function(i){
-      i.classList.add('a3-img');
-      var f=function(){i.classList.add('a3-loaded');};
-      i.addEventListener('load',f);i.addEventListener('error',f);
-    });
-    r.classList.add('a3-ready');
-    setTimeout(function(){imgs.forEach(function(i){i.classList.add('a3-loaded');});},3000);
-  }
-  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
-})();
-
 /* Herkunftsauswertung: utm_* nur WEITERREICHEN (nie eigene setzen) an Links zur Buchungs-/Inhouse-Seite der Software.
    Werte nur a-z 0-9 und - (utm <= 80 Zeichen); Software speichert utm sticky. */
 (function(){
@@ -307,20 +185,3 @@ if(document.readyState==='complete')spaet();else window.addEventListener('load',
     var t; new MutationObserver(function () { clearTimeout(t); t = setTimeout(f, 150); }).observe(document.body, { childList: true, subtree: true });
   }
 })();
-
-;(function(){/* Keine Textwände (Ruben 11.12.): lange Absatzfolgen klappen unter „Mehr Infos“ ein; Text bleibt im HTML. */
-function los(){var m=document.querySelector("main")||document.body;
-if(/(agb|datenschutz|impressum|widerruf|barriere)/i.test(location.pathname)||m.__mehr)return;m.__mehr=1;
-var st=document.createElement("style");st.textContent="details.mehr{margin:.25em 0 1em;text-align:inherit}details.mehr>summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center;gap:.4em;text-decoration:underline;text-underline-offset:3px}";document.head.appendChild(st);
-function passt(e){return e&&/^(P|UL|OL|H3|H4|TABLE|BLOCKQUOTE)$/.test(e.tagName)&&!e.querySelector("input,button,select,textarea,img,[data-termine]")&&!/(^| )(btn|knopf|stand|status|btn-row)/.test(e.className)}
-function w(e){return e.textContent.trim().split(/\s+/).length}
-m.querySelectorAll("h2").forEach(function(h){if(h.closest("details,form,nav,footer,aside,[role=dialog]"))return;
-var r=[],e=h.nextElementSibling;while(passt(e)){r.push(e);e=e.nextElementSibling}
-/* T-1934: unter der Überschrift bleibt immer der erste Inhalt sichtbar (Zwischenüberschriften und kurze Einleitungen zählen nicht allein); nur Listen über 120 Wörter klappen ganz ein und sagen, was dahinter steckt. */
-var start=0,sicht=0;while(start<r.length&&(sicht<15||/^H/.test(r[start-1].tagName))){if(!/^H/.test(r[start].tagName))sicht+=w(r[start]);start++}
-var lang=r.length&&/^(UL|OL)$/.test(r[0].tagName)&&w(r[0])>120;if(lang)start=0;
-var rest=r.slice(start),n=rest.reduce(function(s,x){return s+w(x)},0);if(n<60)return;
-var d=document.createElement("details"),s=document.createElement("summary");d.className="mehr";s.textContent=lang?"Alle "+r[0].children.length+" Punkte anzeigen":"Mehr Infos";d.appendChild(s);h.parentNode.insertBefore(d,rest[0]);rest.forEach(function(x){d.appendChild(x)})});
-function auf(){var t=location.hash&&document.getElementById(location.hash.slice(1));var d=t&&t.closest("details.mehr");if(d){d.open=true;t.scrollIntoView()}}
-auf();addEventListener("hashchange",auf);addEventListener("beforeprint",function(){document.querySelectorAll("details.mehr").forEach(function(d){d.open=true})})}
-document.readyState==="loading"?document.addEventListener("DOMContentLoaded",los):los()})();
