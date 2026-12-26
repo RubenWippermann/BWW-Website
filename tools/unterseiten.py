@@ -7,7 +7,7 @@ werden nur Kopf, Fuss und Versionsstempel aus der Startseite nachgezogen. Ein zw
 Unangetastet: Titel, Beschreibung, Canonical, Robots, JSON-LD, Linkziele, Formulare, alle BWW-FEED-Bereiche des Terminlaufs
 (tools/gen_event_jsonld.py). Startseite, Weiterleitungen und agb-fassung/ bleiben, wie sie sind.
 """
-import glob, hashlib, html as H, os, re, sys
+import glob, hashlib, html as H, json, os, re, sys
 
 RECHT = re.compile(r"^(agb|datenschutz|impressum|widerruf|barrierefreiheit|404\.html)")
 KLAPPEN_AUS = re.compile(r"agb|datenschutz|impressum|widerruf|barriere")
@@ -19,6 +19,10 @@ MENUE = [("/inhouse-kurse/", r"^inhouse-kurse/"), ("/fuer-ausbilder/", r"^(fuer-
 # Ausbildungsweg: ein Gang der Kornaehre steht fuer vier Unterrichtseinheiten (wie auf der Startseite)
 WEG = {"fuer-ausbilder/": [("Themenbereich I", 6), ("Themenbereich II", 8), ("Fortbildung", 4)], "ausbilder-werden/erste-hilfe-lehrkraft/": [("Themenbereich I", 6), ("Themenbereich II", 8)],
        "kurse/lehrkraefte-ausbildung-lk1/": [("Themenbereich I", 6)], "kurse/lehrkraefte-ausbildung-lk2/": [("Themenbereich II", 8)], "kurse/lehrkraefte-fortbildung/": [("Fortbildung", 4)]}
+# Was site.js beim Laden in leere Bereiche schreibt, steht schon im HTML, damit nichts springt. Aendert sich der Startzustand in site.js, hier nachziehen.
+START = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "startzustand.json"), encoding="utf-8"))
+# Zwei Karten der Wissensuebersicht zeigten dieselbe Zeichnung wie eine andere Karte
+TAUSCH = {"wissen/": {"/wissen/erste-hilfe-material-kostenlos/": ("teacher-training", "bww-01-lehrkraft-ausbildung-800"), "/wissen/ersthelfer-und-brandschutzhelfer/": ("fire-safety", "course-eh-fortbildung-v2")}}
 LEER = set("area base br col embed hr img input link meta source track wbr".split())
 STAEMME = ("Arbeitsschutz Arbeitszeit Arbeitsstätten Arbeits Arbeitgeber Absturz Alleinarbeit| Ausbildungs Auftrags Augen Baustellen Berufs Bescheinigungs Beschäftigungs Betreuungs Betriebssanitäts "
            "Betriebssicherheits Betriebs Bevölkerungs Bewusst Bildschirm Bildungs Brandschutz Chemikalien Datenschutz Dokumentations Drogen Durchgangsarzt Durchsetzungs Eignungs Eingliederungs Einsatz "
@@ -98,9 +102,9 @@ def _texte(t, f, fest):
 def norm(t):
     nb = "\\1&nbsp;"
     t = re.sub(r"(§§?) (?=\d)", nb, t)
-    t = re.sub(r"\b(DIN(?: EN)?(?: ISO)?|ASR|Vorschrift|Regel|Information|Grundsatz(?:es)?|Abschnitt|Anlage|Absatz|Abs\.|Art\.|Nr\.|Kennziffer|Themenbereich) (?=A?[\dIV])", nb, t)
+    t = re.sub(r"\b(DIN(?: EN)?(?: ISO)?|(?:EN )?ISO|ASR|Vorschrift|Regel|Information|Grundsatz(?:es)?|Abschnitt|Anlage|Absatz|Abs\.|Art\.|Nr\.|Kennziffer|Themenbereich) (?=A?[\dIV])", nb, t)
     t = re.sub(r"(?<![\d.])(\d[\d.,]*) (?=(?:%|€|UE|Euro|Prozent|Unterrichtseinheiten|Minuten|Stunden|Tage?n?|Jahren?|Monaten?|Wochen|Personen|Teilnehmende|Ersthelfer|km|cm|mm|m²|m|kg|ml|l|°C)(?![\w-]))", nb, t)
-    return re.sub(r"(?<![\w&;/-])(\d{3}-\d{3}|\d{4,5}-\d)(?![\w-])", '<span class="fest">\\1</span>', t)
+    return re.sub(r"(?:(?<=&nbsp;)|(?<![\w&;/-]))(\d{3}-\d{3}|\d{4,5}-\d)(?![\w-])", '<span class="fest">\\1</span>', t)
 
 
 def trennen(t):
@@ -234,6 +238,16 @@ def frei(img, site):
     return neu
 
 
+def luft(bild, site):
+    """Filmfassungen haben unten einen leeren Rand: sein Anteil an der Bildhoehe, damit die Figuren auf der Binde stehen."""
+    m = re.search(r'<img[^>]*data-film[^>]*>', "".join(bild)); m = m and re.search(r'src="([^"]+)"', m.group(0))
+    if not m:
+        return ""
+    from PIL import Image
+    a = Image.open(site + m.group(1)).convert("RGBA").getchannel("A")
+    return f' style="--luft:{1 - a.point(lambda v: 255 * (v > 40)).getbbox()[3] / a.height:.3f}"'
+
+
 NEBEN = {"article-stand", "form-hint", "hero-note", "small-note", "img-hint", "preis-hinweis"}
 
 
@@ -281,7 +295,7 @@ def seitenkopf(main, rel, art, site):
     band = "" if rel in WEG or art == "recht" and bild else '<i class="binde" aria-hidden="true"></i>'
     if "eco-hero-card" in "".join(bild):
         band = ""
-    figur = f'<div class="figur">{band}{"".join(bild)}</div>' if bild or band else ""
+    figur = f'<div class="figur"{luft(bild, site)}>{band}{"".join(bild)}</div>' if bild or band else ""
     kopfteil = (f'<section class="page-hero{"" if bild else " ohne"}"><div class="kt"><h1 class="{groesse(h1)}">{h1}</h1>' + (f'<p class="eyebrow">{dach}</p>' if dach else "") + "".join(satz) + tat + f"</div>{figur}</section>")
     return vor.rstrip() + (krumen or "") + kopfteil + (weg(WEG[rel]) if rel in WEG else "") + (f'<div class="beleg">{"".join(neben)}</div>' if neben else "") + nach
 
@@ -325,6 +339,19 @@ def rahmen(start):
     return k, f
 
 
+WIDERRUF = '<a href="https://software-wippermann.de/widerruf?org=%s#vertrag-widerrufen">Vertrag widerrufen%s</a>'
+
+
+def fuss(f, rel):
+    """Shopseiten: Verkaeufer ist Personal Paramedic e.K., deshalb stehen dort beide Widerrufslinks mit ihrer Unterscheidung."""
+    if not re.match(r"(shop|danke)/", rel):
+        return f
+    alt = WIDERRUF % ("bww", "")
+    if alt not in f:
+        raise ValueError("Widerrufslink im Fuss der Startseite nicht gefunden")
+    return f.replace(alt, WIDERRUF % ("bww", " – Kurse der BWW") + WIDERRUF % ("personal-paramedic", " – Shop (Personal Paramedic)"))
+
+
 def stempel(site, name):
     return f"/assets/{name}?v=" + hashlib.sha1(open(os.path.join(site, "assets", name), "rb").read()).hexdigest()[:8]
 
@@ -337,7 +364,7 @@ def aktiv(k, rel):
 
 
 def umbau(t, rel, start, site):
-    k, f = rahmen(start); k = aktiv(k, rel)
+    k, f = rahmen(start); k = aktiv(k, rel); f = fuss(f, rel)
     if "/assets/seiten.css" in t:      # schon umgestellt: Rahmen nachziehen
         t = re.sub(r'<a class="sprung".*?</header>', lambda m: k, t, count=1, flags=re.S)
         t = re.sub(r'<p class="mass hinweis">.*?</footer>', lambda m: f, t, count=1, flags=re.S)
@@ -346,6 +373,10 @@ def umbau(t, rel, start, site):
     main = re.sub(r"</?head>|</?body>", "", t[b:e])
     main = re.sub(r"<h3>([^<]*)</h2>", r"<h2>\1</h2>", main.replace("&amp;amp;", "&amp;"))      # zwei Schreibfehler im Bestand (404, fuer-kitas)
     main = re.sub(r'^\s*<section class="section compact"[^>]*><div class="section-head"[^>]*>(.*?)</div>(<div class="hero-actions"[^>]*>.*?</div>)', r'<section class="page-hero">\1\2</section><section class="section">', main, count=1, flags=re.S)      # 404
+    for ziel, (alt, bild) in TAUSCH.get(rel, {}).items():
+        main, n = re.subn(rf'(<a class="knowledge-card"[^>]*href="{ziel}"[^>]*><img[^>]*src="/media/illustrations/bww/){alt}\.webp', lambda m: m[1] + bild + ".webp", main)
+        if n != 1:
+            raise ValueError(f"Bildtausch {ziel}: {n}")
     art = vorlage(rel, main)
     main = inhalt(seitenkopf(main, rel, art, site), site)
     if not KLAPPEN_AUS.search(rel):
@@ -365,6 +396,10 @@ def umbau(t, rel, start, site):
     schluss = re.sub(r'\s*<script[^>]*src="/assets/(?:fx|smooth)\.js[^>]*></script>', "", schluss)
     schluss = schluss.replace("</body>", '<script src="/assets/kopf.js" defer></script></body>', 1)
     haupt = '<main id="hauptinhalt" tabindex="-1">'
+    for i, x in START.get(rel, {}).items():
+        main, n = re.subn(rf'(id="{i}"[^>]*>)\s*(?=</)', lambda m: m[1] + x, main, count=1)
+        if not n:
+            raise ValueError(f"#{i} fehlt")
     return marken(kopfteil + f'</head><body class="v-{art}">' + k + zwischen.strip() + haupt + main + "</main>" + f + leiste + schluss.lstrip(), site)
 
 
