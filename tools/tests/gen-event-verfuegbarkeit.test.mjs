@@ -24,7 +24,7 @@ test('Event-Offer traegt availability aus ausgebucht, Liste zeigt Knopf', () => 
   const av = Object.fromEntries(ev.map((e) => [e.offers.url.match(/termin=(\w+)/)[1], e.offers.availability]));
   assert.equal(av.a1, 'https://schema.org/InStock');
   assert.equal(av.a2, 'https://schema.org/SoldOut');
-  assert.match(out, /class="termin-cta">Buchen/);
+  assert.match(out, /class="termin-cta">Platz buchen/);
 });
 test('freie Plaetze erscheinen nur, wenn der Feed eine Zahl liefert', () => {
   assert.doesNotMatch(lauf([k('b1')]).out, /Plätze? frei/);

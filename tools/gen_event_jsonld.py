@@ -379,9 +379,9 @@ def termin_zeilen(termine, limit=4):
         preis = f"<b>{int(k['preis'])} €</b>" if k.get("preis") is not None else "<b></b>"
         ort = f"<small class=\"termin-ort\">{H.escape(k['stadt'])}</small>" if k.get("stadt") else ""
         # Ausgebucht (SEO-Pruefung 10.12.): kein Buchungslink, sondern Warteliste
-        ziel, hinweis, knopf = k["buchungs_url"], "Termin ansehen / buchen", "Buchen →"
+        ziel, hinweis, knopf = k["buchungs_url"], "Termin ansehen / buchen", "Platz buchen"
         if k.get("ausgebucht"):
-            ziel, hinweis, knopf = f"https://software-wippermann.de/warteliste?org=bww&termin={k['id']}", "Ausgebucht", "Warteliste →"
+            ziel, hinweis, knopf = f"https://software-wippermann.de/warteliste?org=bww&termin={k['id']}", "Ausgebucht", "Warteliste"
         frei = k.get("plaetze_frei")
         if isinstance(frei, int) and frei > 0 and not k.get("ausgebucht"):
             hinweis += f" · {frei} Platz frei" if frei == 1 else f" · {frei} Plätze frei"   # nur wenn der Feed die Zahl liefert
