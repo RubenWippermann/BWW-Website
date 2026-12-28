@@ -198,7 +198,7 @@ body .lern-toc{display:block;border-top:1px solid var(--a);padding:0}body .lern-
 .film{display:block;position:relative;width:fit-content;isolation:isolate}.film>video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;opacity:0;pointer-events:none}.film.film-on>video{opacity:1}.film.film-on>img{opacity:0}.film>.film-toggle{position:absolute;z-index:2;right:0;bottom:0;width:44px;height:44px;border:1px solid var(--rand);border-radius:6px;background:var(--g);cursor:pointer}.film-toggle::before{content:"";position:absolute;left:14px;top:14px;width:4px;height:14px;background:var(--a);box-shadow:9px 0 0 var(--a)}.film-toggle.is-paused::before{left:17px;width:0;height:0;background:none;box-shadow:none;border-style:solid;border-width:7px 0 7px 11px;border-color:transparent transparent transparent var(--a)}
 
 /* Shop-Einbau bringt seinen eigenen Stil mit */
-#pepa-shop :is(p,li,dd){max-width:none}main #pepa-shop select:not(.x){display:inline-block;width:auto;margin:0 6px 6px 0}
+.js #pepa-shop{display:flow-root;min-height:100vh}/* Platz für den Einbau: Hinweiszeile und Fuß liegen von Anfang an unter dem sichtbaren Bereich */#pepa-shop :is(p,li,dd){max-width:none}main #pepa-shop select:not(.x){display:inline-block;width:auto;margin:0 6px 6px 0}
 /* Schnellzugriff: nur mobil, bleibt unten stehen, solange kein Formular bedient wird */
 .sticky-book{display:none}
 
@@ -223,7 +223,7 @@ html{scroll-padding-top:80px;scroll-padding-bottom:84px}body{--seite:20px}h1{fon
 :root{--seite:20px}.mass{padding-left:20px;padding-right:20px}.kopf .mass{min-height:64px}.logo img{height:38px}.js .kopf nav{padding:0 20px 16px}
 main>.section,main>.section-soft,main>section:not(.page-hero),main>.section.home-final{padding-top:64px}main>.badge-strip{padding-top:32px}.hinweis{margin-top:72px}
 .spalten{grid-template-columns:1fr;gap:20px}footer ul{display:flex;flex-wrap:wrap;gap:0 22px}
-.page-hero,.v-recht .page-hero{grid-template-columns:minmax(0,1fr);gap:0;min-height:0;padding-top:12px}.breadcrumbs{flex-wrap:wrap}.breadcrumbs+.page-hero{padding-top:4px}.kt{padding-bottom:0}.kt>p{font-size:17px;margin-top:12px}.kt>.eyebrow{margin-top:10px;font-size:15px}
+.page-hero,.v-recht .page-hero{grid-template-columns:minmax(0,1fr);gap:0;min-height:0;padding-top:12px}.breadcrumbs{flex-wrap:wrap}.breadcrumbs a{white-space:normal}.breadcrumbs+.page-hero{padding-top:4px}.kt{padding-bottom:0}.kt>p{font-size:17px;margin-top:12px}.kt>.eyebrow{margin-top:10px;font-size:15px}
 .hero-actions{margin-top:20px;gap:10px}.hero-actions .btn,.bww-form>.btn,.form-actions .btn{flex:1 1 100%;width:100%}
 .figur{margin-top:28px;min-height:0}.figur img{height:200px}.v-werkzeug .figur{margin-top:20px}.v-werkzeug .figur img{height:150px}.v-werkzeug .binde{top:-14px}.binde{right:-20px;left:18%}.binde,.binde::after,.v-ort .binde{height:32px}.v-artikel .figur{padding-bottom:28px}.v-kurs .figur{padding-bottom:44px}.v-kurs .binde{bottom:16px}.v-kurs .binde::after{top:16px;left:48px}.v-ort .figur{padding-bottom:58px}.v-ort .binde::after{bottom:38px;left:36px;height:24px}
 .v-uebersicht .binde{left:0}.v-uebersicht .figur:has([data-film]),.v-artikel .figur:has([data-film]){padding-bottom:32px}.v-kurs .figur:has([data-film]){padding-bottom:48px}.v-recht .figur,.page-hero.ohne .figur{margin-top:16px;min-height:32px}.v-recht .binde,.page-hero.ohne .binde{left:55%;right:-20px;height:32px}
