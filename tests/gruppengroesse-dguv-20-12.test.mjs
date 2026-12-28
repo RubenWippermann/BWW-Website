@@ -49,3 +49,10 @@ test('Obergrenze 30 steht nur beim Kurs für Babys und Kleinkinder, höhere Grup
   }
   assert.deepEqual(falsch, []);
 });
+test('Übersicht offene Kurse Worbis: Gruppe 20, Erste-Hilfe-Kurse ab 16 mit Ausbildungshelfer, Babys und Kleinkinder 30', () => {
+  assert.ok(text('kurse/offene-kurse-worbis/index.html').includes('höchstens 20 Teilnehmende je Kurs, in Erste-Hilfe-Kursen ab 16 mit Ausbildungshelfer, beim Kurs Erste Hilfe für Babys und Kleinkinder höchstens 30'));
+});
+test('Wissensübersicht: Karten ohne geschätzte Höhe, sonst springt die Seite beim Scrollen', () => {
+  const css = readFileSync(join(R, 'assets/seiten.css'), 'utf8');
+  for (const regel of css.match(/\.knowledge-card\{[^}]*\}/g)) assert.doesNotMatch(regel, /content-visibility|contain-intrinsic/);
+});
