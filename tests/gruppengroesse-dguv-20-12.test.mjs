@@ -35,7 +35,7 @@ test('Jede Kursseite mit Kursfakten nennt die Gruppe: EHBK 30, sonst 20, Erste-H
     n++;
     const t = text(f), zahl = k === 'erste-hilfe-baby-kind' ? 30 : 20;
     assert.deepEqual([...t.matchAll(/Gruppe höchstens (\d+) Teilnehmende/g)].map((m) => +m[1]), [zahl], k);
-    if (/^erste-hilfe-(ausbildung|fortbildung|bildungseinrichtungen)$/.test(k)) assert.match(t, /Gruppe höchstens 20 Teilnehmende, ab 16 mit Ausbildungshelfer/, k);
+    if (/^(erste-hilfe-(ausbildung|fortbildung|bildungseinrichtungen)|betriebssanitaeter-(grundkurs|aufbau|fortbildung))$/.test(k)) assert.match(t, /Gruppe höchstens 20 Teilnehmende, ab 16 mit Ausbildungshelfer/, k);
   }
   assert.ok(n >= 18, `nur ${n} Kursseiten geprüft`);
 });
